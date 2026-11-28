@@ -143,3 +143,6 @@ h1,h2,h3,.card h2,.entry h1{font-family:var(--serif);font-weight:400;color:var(-
 .langs a{color:var(--accent)}
 .langs [aria-current]{font-weight:700;color:var(--fg)}
 .fewnote{color:var(--muted)}
+/* What we know and what we don't (28 November 2026): the label stands where an entry's trust badge stands. */
+.wwk-label{border-left:4px solid var(--muted);padding:6px 12px;background:var(--card);margin:6px 0 8px}
+.wwk-dates{color:var(--muted);font-size:.9rem;margin:0 0 14px}

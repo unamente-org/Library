@@ -1,0 +1,16 @@
+{{ define "main" }}
+{{- $ps := .RegularPages -}}
+{{- if not site.Params.testBuild }}{{ $ps = where $ps "Params.status" "published" }}{{ end -}}
+<article class="wwk-list">
+  <h1>{{ T "wwk_name" }}</h1>
+  <p class="wwk-label"><strong>{{ T "wwk_name" }}: {{ T "wwk_label" }}</strong></p>
+  {{ .Content }}
+  {{ with $ps }}
+  <ul class="wwk-pages">
+    {{ range .ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.last_searched }} <span class="count">({{ T "wwk_last_searched" }}: {{ time.Format "2 January 2006" . }})</span>{{ end }}</li>{{ end }}
+  </ul>
+  {{ else }}
+  <p>{{ T "wwk_none_yet" }}</p>
+  {{ end }}
+</article>
+{{ end }}

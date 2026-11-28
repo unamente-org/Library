@@ -1,0 +1,38 @@
+{{ define "main" }}
+{{- /* "What we know and what we don't" page type (Verus's rules and template, 28 November 2026; Daniela's yes 10:17, name and label 10:18).
+     A summary of studies, not a method: no lane, no trust badge, no maturity. The label stands where an entry's trust badge stands.
+     Fields: question, last_searched, review_by, languages_searched, languages_out_of_reach, related, cam_questions, revisions, safety_figures. */ -}}
+<article class="entry wwk">
+  {{ partial "translation-notice.html" . }}
+  <h1>{{ .Title }}</h1>
+  <p class="wwk-label"><strong>{{ T "wwk_name" }}: {{ T "wwk_label" }}</strong></p>
+  <p class="wwk-dates">
+    {{ with .Params.last_searched }}<strong>{{ T "wwk_last_searched" }}:</strong> {{ time.Format "2 January 2006" . }}{{ end }}
+    {{ with .Params.review_by }} · <strong>{{ T "wwk_review_by" }}:</strong> {{ time.Format "January 2006" . }}{{ end }}
+    · <strong>{{ T "wwk_summarized_by" }}:</strong> UnaMente
+  </p>
+  {{- /* Part 7: once review_by has passed without a new search, the page says so. Checked at build time and again in the reader's browser, so it appears even if nothing has been rebuilt. */ -}}
+  {{ with .Params.review_by }}
+  {{ $stale := lt (time.AsTime .) now }}
+  <p class="testnote wwk-stale" data-review-by="{{ time.Format "2006-01-02" . }}"{{ if not $stale }} hidden{{ end }}>{{ T "wwk_stale" }}</p>
+  <script>(function(){var p=document.querySelector('.wwk-stale');if(p&&new Date(p.dataset.reviewBy+'T23:59:59')<new Date()){p.hidden=false;}})();</script>
+  {{ end }}
+
+  {{ .Content }}
+
+  {{- $rel := slice }}{{ range (.Params.related | default slice) }}{{ with where (where site.RegularPages "Section" "entries") "Params.id" . }}{{ with index . 0 }}{{ if or site.Params.testBuild (eq .Params.status "published") }}{{ $rel = $rel | append . }}{{ end }}{{ end }}{{ end }}{{ end }}
+  {{- with $rel }}
+  <section class="related" aria-label="{{ T "related" }}">
+    <h2>{{ T "related" }}</h2>
+    <ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+  </section>
+  {{- end }}
+
+  {{ with .Params.revisions }}
+  <section class="wwk-changes">
+    <h2>{{ T "wwk_changes" }}</h2>
+    <ul>{{ range . }}<li>{{ time.Format "2 January 2006" .date }}: {{ .note }}</li>{{ end }}</ul>
+  </section>
+  {{ end }}
+</article>
+{{ end }}

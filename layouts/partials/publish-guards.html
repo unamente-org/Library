@@ -25,7 +25,7 @@
 {{ end }}
 {{- /* Unpublished entries never go live by accident: outside the test build, any entry whose status is not
      "published" must also say build: {render: never, list: never}, or the build stops. */ -}}
-{{ if and (not site.Params.testBuild) (ne .Params.status "published") (or (and (eq .Kind "page") (in (slice "entries" "calling-all-minds") .Section)) (and (eq .Kind "section") (eq .Section "calling-all-minds"))) }}
+{{ if and (not site.Params.testBuild) (ne .Params.status "published") (or (and (eq .Kind "page") (in (slice "entries" "calling-all-minds" "what-we-know") .Section)) (and (eq .Kind "section") (eq .Section "calling-all-minds"))) }}
   {{ errorf "Unpublished entry %q (status %q) would get a public page. Add  build: {render: never, list: never}  to its header, or set its status to published once it has passed the gates." .File.Path .Params.status }}
 {{ end }}
 {{- /* Calling All Minds rules (proposal 20b, Daniela 20 November 2026). Each one stops the build with a message. */ -}}
@@ -81,4 +81,11 @@
   {{ with .Params.trust }}
     {{ errorf "Lane 2 entry %q has a trust value. Preserved Knowledge has no trust tier; use custodian_voice instead, and remove the trust line." $.File.Path }}
   {{ end }}
+{{ end }}
+{{- /* "What we know and what we don't" pages (Verus, 28 November 2026): a published one must carry its dates and its open questions, and must say whether it holds safety figures. */ -}}
+{{ if and (eq .Kind "page") (eq .Section "what-we-know") (eq .Params.status "published") (eq .Language.Lang site.Params.defaultLang) }}
+  {{ range (slice "question" "last_searched" "review_by" "cam_questions" "languages_searched") }}{{ if not (index $.Params .) }}{{ errorf "What we know page %q: %s is missing." $.File.Path . }}{{ end }}{{ end }}
+  {{ if eq .Params.safety_figures nil }}{{ errorf "What we know page %q: say safety_figures: true or false." .File.Path }}{{ end }}
+  {{ if gt (time.AsTime .Params.review_by).Unix ((time.AsTime .Params.last_searched).AddDate 1 0 1).Unix }}{{ errorf "What we know page %q: review_by is more than twelve months after last_searched." .File.Path }}{{ end }}
+  {{ if strings.Contains (lower .RawContent) "nobody has studied" }}{{ errorf "What we know page %q: write \"we looked for it and did not find it\", with the date, never \"nobody has studied this\" (Verus, Part 3)." .File.Path }}{{ end }}
 {{ end }}
