@@ -1,5 +1,5 @@
 ---
-# Published by Umbral from claude/UnaMente_Entry_Qochas_Lane1_WEBDRAFT_2026-11-26 (Alba), passed by Verus 17 November 2026 and 26 November 2026 08:39
+# Published by Umbral from claude/UnaMente_Entry_Qochas_Lane1_WEBDRAFT_2026-11-26 (Alba), updated 28 November 2026 from its revision 26b (Sources only: source 2 "(we found no archived copy)", Verus 0949; entry date set to 28 November, the day 26b went onto the preview), passed by Verus 17 November 2026 and 26 November 2026 08:39
 # (handoff 2026-11-26_0926). Header values from the draft's "set in the editor" block. Source 6's two archive links added at publishing,
 # on Verus's ask for one Wayback try each (both saved 26 November 2026); source 1's try was refused again (HTTP 520), so it stays live-only.
 # Picture, card and `related` (Crianza del Agua, both ways) are Cimiento's.
@@ -16,9 +16,9 @@ maturity: "Scaled"
 setting: "Rural"
 entry_type: "Technical"
 safety_figures: true
-entry_date: "2026-11-26"
+entry_date: "2026-11-28"
 documented_by: "UnaMente"
-published_on: "2026-11-26"
+published_on: "2026-11-28"
 place:
   country: "Peru"
   region: "Peruvian Andes"
@@ -26,7 +26,7 @@ place:
 credits: []
 sources: []   # the entry's Sources list is in the body
 ---
-**Category:** Water and soil · **Origin:** highland communities of the Peruvian Andes · **Maturity:** Scaled · **Trust tier:** Moderate, with one weaker claim marked below · **License:** Build manual free to download from desco · **Entry date:** 26 November 2026 · **Documented by:** UnaMente
+**Category:** Water and soil · **Origin:** highland communities of the Peruvian Andes · **Maturity:** Scaled · **Trust tier:** Moderate, with one weaker claim marked below · **License:** Build manual free to download from desco · **Entry date:** 28 November 2026 · **Documented by:** UnaMente
 
 ### The story
 
@@ -128,7 +128,7 @@ The desco manual is free to download. It carries no license statement, so UnaMen
 ### Sources
 
 1. Yordy Santa Cruz Cárdenas, Pablo Ordóñez Sánchez, Urbano Jacobo Huamaní and Fernando Camiloaga Jiménez, *Cosecha de agua, una práctica ancestral: manejo sostenible de las praderas naturales*, desco, Programa Regional Sur, Arequipa, 2008, 48 pages, ISBN 978-9972-670-82-4. Free copy in the CLACSO library: <https://biblioteca-repositorio.clacso.edu.ar/libreria_cm_archivos/pdf_870.pdf> — the build manual; dike sizes, the conditions and the fencing figures.
-2. Ronal Cervantes Zavala and Victor Bustinza Urviola, "Sistemas de afianzamiento hídrico en microcuencas altoandinas del sur del Perú: una tecnología ancestral para la seguridad hídrica en tiempos de cambio climático", InfoBrief PACC Perú N° 02, November 2014: <https://www.helvetas.org/Publications-PDFs/Latin-America/Peru/Cambio%20clim%C3%A1tico/infobriefs_02_espanol.pdf> (archived: <https://web.archive.org/web/20250926134643/https://www.helvetas.org/Publications-PDFs/Latin-America/Peru/Cambio%20clim%C3%A1tico/infobriefs_02_espanol.pdf>) — the 146 qochas, their volume, cost and labor, the three kinds, and the springs.
+2. Ronal Cervantes Zavala and Victor Bustinza Urviola, "Sistemas de afianzamiento hídrico en microcuencas altoandinas del sur del Perú: una tecnología ancestral para la seguridad hídrica en tiempos de cambio climático", InfoBrief PACC Perú N° 02, November 2014: <https://www.helvetas.org/Publications-PDFs/Latin-America/Peru/Cambio%20clim%C3%A1tico/infobriefs_02_espanol.pdf> (we found no archived copy) — the 146 qochas, their volume, cost and labor, the three kinds, and the springs.
 3. Ley N° 30989, "Ley que declara de interés nacional y necesidad pública la implementación de la siembra y cosecha de agua", *El Peruano*, 23 July 2019. Copy of the official page held by FAOLEX: <https://faolex.fao.org/docs/pdf/per188416.pdf> (archived: <https://web.archive.org/web/20260423163753/https://faolex.fao.org/docs/pdf/per188416.pdf>)
 4. IDEASS, "Recuperando la práctica ancestral de las lagunas en la región de Ayacucho en Perú": <https://www.ideassonline.org/public/pdf/LagunasAndinasPeru-ESP.pdf> (archived: <https://web.archive.org/web/20250506161157/https://www.ideassonline.org/public/pdf/LagunasAndinasPeru-ESP.pdf>) — ABA's founding and the Machaca sisters. English edition: <https://www.ideassonline.org/public/pdf/LagunasAndinasPeru-ENG.pdf>
 5. Carolina Martín, "Criadoras de lagunas", *Somos*, 5 December 2015, pages 34–39: <https://www.actualidadambiental.pe/wp-content/uploads/2015/12/Somos-05-12-2015-pp.34-39.pdf> (archived: <https://web.archive.org/web/20240518052202/https://www.actualidadambiental.pe/wp-content/uploads/2015/12/Somos-05-12-2015-pp.34-39.pdf>)
