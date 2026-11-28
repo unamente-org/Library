@@ -15,7 +15,7 @@ The library has three kinds of entry:
 
 - **The whole library as one file:** https://library.unamente.org/library.json. It holds every published entry and every Calling All Minds question, with their sources.
 - **Every entry's history** is in this repository: every change, when it was made, and why.
-- **Licence:** UnaMente's own text is CC BY-SA 4.0. Linked guides, images and quoted material belong to their authors, and traditional knowledge belongs to its custodians. The details are in [LICENSE.md](LICENSE.md).
+- **Licence:** UnaMente's own text is CC BY-SA 4.0. Linked guides and quoted material belong to their authors, our AI-generated illustrations carry no rights claim, and traditional knowledge belongs to its custodians. The details are in [LICENSE.md](LICENSE.md).
 
 ### Corrections and suggestions
 
