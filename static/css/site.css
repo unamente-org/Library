@@ -143,3 +143,8 @@ h1,h2,h3,.card h2,.entry h1{font-family:var(--serif);font-weight:400;color:var(-
 .langs a{color:var(--accent)}
 .langs [aria-current]{font-weight:700;color:var(--fg)}
 .fewnote{color:var(--muted)}
+/* Translated-page banner (Alba 28b, Verus 0821): the English beneath is never hidden and never tiny. */
+.tbanner{border-left:4px solid var(--warn);background:var(--card);padding:8px 14px;margin:0 0 16px}
+.tbanner p{margin:4px 0}
+.tb-head{font-size:1.05rem}
+.tb-en{border-top:1px solid var(--muted);margin-top:8px;padding-top:6px;font-size:.95rem}
