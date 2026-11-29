@@ -169,6 +169,14 @@ beehive-fences-keeping-elephants-out-with-bees:
   status: current
   alt: "Two views of a fence of hanging beehives and dummy hives linked by a wire along the edge of a farm: an elephant approaches, then turns away when the wire disturbs the bees; a jar of honey shows the harvest."
 
+changu-changu-moto-a-mud-brick-stove-that-burns-less-firewood:
+  file: "changu-changu-moto-a-mud-brick-stove-that-burns-less-firewood.jpg"
+  card_file: "cards/changu-changu-moto-a-mud-brick-stove-that-burns-less-firewood.jpg"   # CHANGU_CHANGU_MOTO_card_2026-11-27.jpg, passed by Verus 27 November 10:50; SHA-256 61b165be…900c6 matches Lente's E: copy (Lente 29 November 09:23)
+  original_file: "CHANGU_CHANGU_MOTO_2026-11-19b.jpg"   # passed by Verus 19 November; SHA-256 d8c12a28…7b9 matches Lente's E: copy. Moved out of pending/ 29 November 2026.
+  ai_generated: true
+  status: current
+  alt: "A clay cookstove plastered with mud, built against a wall: a small wood fire burns in one of its two arched openings, and two metal pots sit in rings on top, one steaming. A bundle of sticks lies on the floor beside it."
+
 farmer-managed-natural-regeneration-niger:
   file: "farmer-managed-natural-regeneration-niger.jpg"
   card_file: "cards/farmer-managed-natural-regeneration-niger.jpg"   # FMNR_card_2026-11-19.jpg, passed by Verus 19 November 14:57 (all 20 cards)
@@ -199,7 +207,6 @@ za-pits-bringing-dead-soil-back-to-life:
 #   DEEP_BED_FARMING_2026-11-19b.jpg (Verus 19 November, 15:06; no card yet passed),
 #   SPATE_IRRIGATION_2026-11-17b.jpg + card (Verus 17 November, 14:50; card 19 November),
 #   PLINTHS_2026-11-17.jpg + card (Verus 17 November, 12:05; card 19 November),
-#   CHANGU_CHANGU_MOTO_2026-11-19b.jpg (Verus 19 November, passed provisionally; no card yet),
 #   FANYA_JUU_2026-11-21.jpg + card (Verus 21 November, 11:33, PROVISIONAL: the ditch water may need toning down at the entry's gate).
 # Passed by Verus on 17 November 2026, waiting for their pages to be published; files in assets/illustrations/pending/.
 # (FMNR and Qochas both moved in, 27 November 2026.)
