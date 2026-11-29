@@ -146,3 +146,8 @@ h1,h2,h3,.card h2,.entry h1{font-family:var(--serif);font-weight:400;color:var(-
 /* What we know and what we don't (28 November 2026): the label stands where an entry's trust badge stands. */
 .wwk-label{border-left:4px solid var(--muted);padding:6px 12px;background:var(--card);margin:6px 0 8px}
 .wwk-dates{color:var(--muted);font-size:.9rem;margin:0 0 14px}
+/* Translated-page banner (Alba 28b, Verus 0821): the English beneath is never hidden and never tiny. */
+.tbanner{border-left:4px solid var(--warn);background:var(--card);padding:8px 14px;margin:0 0 16px}
+.tbanner p{margin:4px 0}
+.tb-head{font-size:1.05rem}
+.tb-en{border-top:1px solid var(--muted);margin-top:8px;padding-top:6px;font-size:.95rem}

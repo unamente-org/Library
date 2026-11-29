@@ -7,7 +7,9 @@
      Breaking the rule stops the whole build with a message, so it cannot go live by accident. */ -}}
 {{ if and (eq .Kind "page") (ne .Language.Lang site.Params.defaultLang) }}
   {{ $t := .Params.translation | default dict }}
-  {{ if ne $t.status "checked" }}
+  {{- /* Verus 0821 change 4: "checked" counts only while the English is unchanged since the check (translation.from_hash). */ -}}
+  {{ $ok := false }}{{ if eq $t.status "checked" }}{{ range .Translations }}{{ if eq .Language.Lang site.Params.defaultLang }}{{ if eq $t.from_hash (substr (md5 .RawContent) 0 8) }}{{ $ok = true }}{{ end }}{{ end }}{{ end }}{{ end }}
+  {{ if not $ok }}
     {{ $safety := true }}
     {{ range .Translations }}{{ if eq .Language.Lang site.Params.defaultLang }}{{ if eq .Params.safety_figures false }}{{ $safety = false }}{{ end }}{{ end }}{{ end }}
     {{ if $safety }}

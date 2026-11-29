@@ -1,11 +1,42 @@
 {{- /* Shown on every translated page (design B3; label and rule decided by Daniela, 17 November 2026).
-     A translation without a "translation" block is treated as unchecked, so the label can never be missed. */ -}}
+     A translation without a "translation" block is treated as unchecked, so the label can never be missed.
+     Verus 0821, 28 November 2026, change 4: a checked translation counts as checked only while the English it was checked
+     against is unchanged. translation.from_hash must equal the first 8 characters of md5 of the English page's text;
+     if the English has changed since, the page goes back to the unchecked banner (and the build warns with the new hash). */ -}}
 {{ if ne .Language.Lang site.Params.defaultLang }}
   {{ $t := .Params.translation | default dict }}
+  {{ $en := "" }}{{ range .Translations }}{{ if eq .Language.Lang site.Params.defaultLang }}{{ $en = . }}{{ end }}{{ end }}
+  {{ $checked := false }}
+  {{ if eq $t.status "checked" }}
+    {{ with $en }}{{ $h := substr (md5 .RawContent) 0 8 }}{{ if eq $t.from_hash $h }}{{ $checked = true }}{{ else }}{{ warnf "Translation %q (%s) was checked against an older English text: it shows as unchecked until someone looks again (English hash now %s)." $.File.Path $.Language.Lang $h }}{{ end }}{{ else }}{{ $checked = true }}{{ end }}
+  {{ end }}
+  {{ $b := index hugo.Data.translated_banner .Language.Lang }}
+  {{ if $b }}
+    {{- /* The banner from Alba's 28b: the page's language first, the English beneath, always shown. */ -}}
+    {{ $E := hugo.Data.translated_banner.en }}
+    {{ $name := "" }}{{ $nameE := "" }}{{ $date := "" }}
+    {{ if $checked }}{{ $name = $t.checked_by | default $b.checked_anon }}{{ $nameE = $t.checked_by | default $E.checked_anon }}{{ $date = $t.checked_on | default "" }}{{ end }}
+    <section class="tbanner" aria-label="{{ if $checked }}{{ $b.checked_heading }}{{ else }}{{ $b.heading }}{{ end }}">
+      {{ range $i, $x := slice $b $E }}
+      <div class="tb-block{{ if $i }} tb-en{{ end }}"{{ if $i }} lang="en"{{ end }}>
+        {{ if $checked }}
+        <p class="tb-head"><strong>{{ $x.checked_heading }}</strong></p>
+        <p>{{ replace (replace $x.checked_text "{name}" (cond (eq $i 0) $name $nameE)) "{date}" $date | markdownify }}</p>
+        {{ else }}
+        <p class="tb-head"><strong>{{ $x.heading }}</strong></p>
+        <p>{{ $x.p1 }}</p>
+        <p>{{ $x.p2 | markdownify }}</p>
+        {{ end }}
+        <p>{{ with $en }}<a href="{{ .RelPermalink }}" hreflang="en">{{ $x.read_english }}</a> · {{ end }}<a href="https://www.unamente.org/how-we-use-ai">{{ $x.how_ai }}</a></p>
+      </div>
+      {{ end }}
+    </section>
+  {{ else }}
   <p class="translation-notice">
-    {{ if eq $t.status "checked" }}{{ T "tn_checked" }} {{ $t.checked_by }}{{ with $t.checked_on }}, {{ . }}{{ end }}.
+    {{ if $checked }}{{ T "tn_checked" }} {{ $t.checked_by }}{{ with $t.checked_on }}, {{ . }}{{ end }}.
     {{ else }}<strong>{{ T "tn_unchecked" }}</strong> {{ T "tn_unchecked_text" }}{{ end }}
     {{ with $t.from_revision }}{{ T "tn_made_from" }} {{ . }}.{{ end }}
-    {{ range .Translations }}{{ if eq .Language.Lang site.Params.defaultLang }}<a href="{{ .RelPermalink }}" hreflang="en">{{ T "tn_original" }}</a>.{{ end }}{{ end }}
+    {{ with $en }}<a href="{{ .RelPermalink }}" hreflang="en">{{ T "tn_original" }}</a>.{{ end }}
   </p>
+  {{ end }}
 {{ end }}
