@@ -47,7 +47,7 @@
   {{- with $rel }}
   <section class="related" aria-label="{{ T "related" }}">
     <h2>{{ T "related" }}</h2>
-    <p>{{ T "related_line" }}</p>
+    <p>{{ if $l2 }}{{ T "related_line" }}{{ else }}{{ T "related_line_solutions" | default (T "related_line") }}{{ end }}</p>
     <ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
   </section>
   {{- end }}
