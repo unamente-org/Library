@@ -1,7 +1,7 @@
 {
   "title": "UnaMente Library: proven community-scale innovations, checked and given away free",
   "upload_type": "dataset",
-  "description": "<p>The UnaMente Library gathers community-scale innovations from around the world (water, food, energy, soil, health, waste, living alongside wildlife, and traditional knowledge), checks each one against real sources, says openly how strong the evidence is and when the method does not work, and gives it all away free. Each archived version holds every published entry as text, with its sources, and the whole library as one data file (library.json).</p><p>Read the live library at https://library.unamente.org. UnaMente is a Washington State nonprofit; entries are researched and checked by people working with UnaMente's AI helpers (https://www.unamente.org/how-we-use-ai).</p><p><strong>What the license covers.</strong> UnaMente's own text is CC BY-SA 4.0. Linked guides and quoted material belong to their authors. The AI-generated illustrations carry no rights claim. <strong>Entries in Preserved Knowledge describe traditional knowledge that belongs to its custodians: our description is covered by the license, the knowledge itself is not, and nothing here gives anyone a right to take it, package it, or move it somewhere else.</strong> The full terms are in LICENSE.md.</p>",
+  "description": "<p>The UnaMente Library gathers community-scale innovations from around the world (water, food, energy, soil, health, waste, living alongside wildlife, and traditional knowledge), checks each one against real sources, says openly how strong the evidence is and when the method does not work, and gives it all away free. Each archived version holds every published entry as text, with its sources, and the whole library as one data file (library.json).</p><p>Read the live library at https://library.unamente.org. UnaMente is a Washington State nonprofit. UnaMente's AI helpers draft and research the entries; a person decides what goes live (https://www.unamente.org/how-we-use-ai).</p><p><strong>What the license covers.</strong> UnaMente's own text is CC BY-SA 4.0. Linked guides and quoted material belong to their authors. The AI-generated illustrations carry no rights claim. <strong>Entries in Preserved Knowledge describe traditional knowledge that belongs to its custodians: our description is covered by the license, the knowledge itself is not, and nothing here gives anyone a right to take it, package it, or move it somewhere else.</strong> The full terms are in LICENSE.md. The archive also holds the website's own code; what license covers that code has not been decided yet.</p>",
   "creators": [
     { "name": "UnaMente" }
   ],
@@ -20,5 +20,5 @@
   "related_identifiers": [
     { "identifier": "https://library.unamente.org", "relation": "isSupplementTo", "scheme": "url" }
   ],
-  "notes": "Machine-translated pages (Spanish, French, Portuguese) are labeled as such inside the archive and have not all been checked by a person."
+  "notes": "Machine-translated pages are labeled as such inside the archive and have not all been checked by a person."
 }
