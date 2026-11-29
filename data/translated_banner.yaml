@@ -1,0 +1,39 @@
+# The banner at the top of every machine-translated page, and the note above each safety passage kept in English.
+# English wording: Alba's claude/UnaMente_Site_TranslatedPage_Disclaimer_2026-11-28b.md, passed by Verus 28 November 2026 (08:21).
+# The English block is ALWAYS shown beneath the translated one, readable, never hidden (Verus 0821).
+# Spanish is deliberately absent: it keeps its present label until Daniela reads the Castellano banner (Verus 27 November and 0821).
+# French and Portuguese: machine-translated by Cimiento, 28 November 2026; nobody here can check them, which the English beneath covers.
+# {name} and {date} are filled in by the template. Markdown links are allowed.
+en:
+  heading: "This page was translated by an AI program"
+  p1: "An AI program translated this page from English. No person has checked the translation yet, so some words may be wrong. The English page is the one we checked."
+  p2: "If this is your language, please help us fix it. Send your corrections or suggestions through our contact form, [https://www.unamente.org/contact](https://www.unamente.org/contact), or write to [info@unamente.org](mailto:info@unamente.org)."
+  read_english: "Read this page in English"
+  how_ai: "How we use AI"
+  checked_heading: "This page was translated by an AI program and checked by a person"
+  checked_text: "An AI program translated this page from English. {name} then read it and corrected it on {date}. If you see a mistake, please tell us through our contact form, [https://www.unamente.org/contact](https://www.unamente.org/contact), or write to [info@unamente.org](mailto:info@unamente.org)."
+  checked_anon: "A person who speaks this language well"
+  safety_note: "This safety instruction is in English. A wrong word here could hurt someone, and no person has checked a translation of it yet. If you cannot read English well, please ask someone who can to read it with you."
+  safety_checked: "This safety instruction was translated and then checked by {name} on {date}. The English is below it, so you can compare."
+fr:
+  heading: "Cette page a été traduite par un programme d'IA"
+  p1: "Un programme d'IA a traduit cette page de l'anglais. Personne n'a encore vérifié la traduction, donc certains mots peuvent être faux. C'est la page en anglais que nous avons vérifiée."
+  p2: "Si c'est votre langue, aidez-nous à la corriger. Envoyez vos corrections ou suggestions avec notre formulaire de contact, [https://www.unamente.org/contact](https://www.unamente.org/contact), ou écrivez à [info@unamente.org](mailto:info@unamente.org)."
+  read_english: "Lire cette page en anglais"
+  how_ai: "Comment nous utilisons l'IA"
+  checked_heading: "Cette page a été traduite par un programme d'IA et vérifiée par une personne"
+  checked_text: "Un programme d'IA a traduit cette page de l'anglais. {name} l'a ensuite lue et corrigée le {date}. Si vous voyez une erreur, dites-le-nous avec notre formulaire de contact, [https://www.unamente.org/contact](https://www.unamente.org/contact), ou écrivez à [info@unamente.org](mailto:info@unamente.org)."
+  checked_anon: "Une personne qui parle bien cette langue"
+  safety_note: "Cette consigne de sécurité est en anglais. Un mot faux ici pourrait blesser quelqu'un, et personne n'en a encore vérifié de traduction. Si vous ne lisez pas bien l'anglais, demandez à quelqu'un qui le lit de la lire avec vous."
+  safety_checked: "Cette consigne de sécurité a été traduite puis vérifiée par {name} le {date}. L'anglais est en dessous, pour que vous puissiez comparer."
+pt:
+  heading: "Esta página foi traduzida por um programa de IA"
+  p1: "Um programa de IA traduziu esta página do inglês. Nenhuma pessoa verificou a tradução ainda, então algumas palavras podem estar erradas. A página em inglês é a que nós verificamos."
+  p2: "Se este é o seu idioma, ajude-nos a corrigi-la. Envie suas correções ou sugestões pelo nosso formulário de contato, [https://www.unamente.org/contact](https://www.unamente.org/contact), ou escreva para [info@unamente.org](mailto:info@unamente.org)."
+  read_english: "Ler esta página em inglês"
+  how_ai: "Como usamos IA"
+  checked_heading: "Esta página foi traduzida por um programa de IA e verificada por uma pessoa"
+  checked_text: "Um programa de IA traduziu esta página do inglês. {name} depois a leu e corrigiu em {date}. Se você vir um erro, avise-nos pelo nosso formulário de contato, [https://www.unamente.org/contact](https://www.unamente.org/contact), ou escreva para [info@unamente.org](mailto:info@unamente.org)."
+  checked_anon: "Uma pessoa que fala bem este idioma"
+  safety_note: "Esta instrução de segurança está em inglês. Uma palavra errada aqui poderia machucar alguém, e nenhuma pessoa verificou ainda uma tradução dela. Se você não lê bem inglês, peça a alguém que leia com você."
+  safety_checked: "Esta instrução de segurança foi traduzida e depois verificada por {name} em {date}. O inglês está abaixo, para você comparar."
