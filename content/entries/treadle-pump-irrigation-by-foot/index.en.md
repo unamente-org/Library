@@ -7,7 +7,7 @@ summary: "A foot-powered irrigation pump for smallholders, no fuel or electricit
 status: published
 lane: ["Solutions"]
 category: ["Water"]
-trust: ["Strong"]
+trust: ["Moderate"]
 maturity: "Scaled"
 setting: "Rural"
 entry_type: "Technical"
@@ -23,27 +23,27 @@ place:
 credits: []
 sources: []   # the entry's Sources line is in the body, copied unchanged
 ---
-*Groundwater sat just metres below the fields — but without power or fuel, farmers couldn't reach it. The answer was a pump you drive with your own legs.*
+*Groundwater sat just meters below the fields — but without power or fuel, farmers couldn't reach it. The answer was a pump you drive with your own legs.*
 
 **At a glance**
 
 •      Origin: northwest Bangladesh, late 1970s — engineer Gunnar Barnes with the Rangpur Dinajpur Rural Service (RDRS); scaled by Paul Polak's iDE.
 
-•      Maturity: Scaled — over 1.5 million sold in Bangladesh alone; replicated across Asia and Africa.
+•      Maturity: Scaled — some 1.4 million sold in Bangladesh between 1985 and 2012, by one published account; replicated across Asia and Africa.
 
 •      Energy: none but human. Powered like a StairMaster — the rhythm of your legs drives the pistons.
 
-•      Licence: Open — the core design is not patented.
+•      License: Open — the core design is not patented.
 
 **The story**
 
-In northwest Bangladesh in the late 1970s, small farmers faced a cruel paradox: groundwater lay a few metres beneath their feet, but without electricity or fuel they couldn't reach it. In the dry season, crops failed — and landless farmers rented water from big landholders at prices that kept them poor.
+In northwest Bangladesh in the late 1970s, small farmers faced a cruel paradox: groundwater lay a few meters beneath their feet, but without electricity or fuel they couldn't reach it. In the dry season, crops failed — and landless farmers rented water from big landholders at prices that kept them poor.
 
 A Norwegian engineer, Gunnar Barnes, working with the RDRS, developed the model RDRS introduced in December 1980 — a foot-powered device that used the weight and rhythm of a person's legs to drive pistons and pull water from shallow aquifers. Then, in the early 1980s, Paul Polak of iDE saw it and recognised the real gap: the technology existed, but the market didn't. iDE built the network of local manufacturers, dealers, and installers that could put the pump in farmers' hands at a price they could actually afford.
 
-Over 12 years, 1.5 million pumps were sold in Bangladesh. The programme cost \$12 million (12 000 000) — where conventional dams and canals to irrigate the same land would have cost around \$1.5 billion (1 500 000 000). During the programme, farmers earned an estimated \$150 million (150 000 000) a year in additional net income, according to a 2012 account first published by National Geographic and republished by the Post Carbon Institute.
+Paul Polak, iDE’s founder, estimated in his book Out of Poverty that farmers’ own spending of \$37.5 million on treadle pumps, together with \$12 million (12 000 000) from donors, was bringing Bangladeshi farmers \$150 million (150 000 000) a year in net returns. A 2012 article that reports his estimate, first published at National Geographic Newswatch and republished by the Post Carbon Institute, says some 1.4 million pumps had been sold in Bangladesh since 1985. The International Water Management Institute assessed that claim across eastern India, the Nepal Terai and Bangladesh and found it conservative, measuring gains of US\$50 to US\$500 a year per household, the most common gain near US\$100. The study was carried out with support from International Development Enterprises, which promotes the pump, and from the Swiss Development Cooperation.
 
-*It changed more than economics. Where large landholders had monopolised water and charged high fees, the treadle pump gave small farmers their own source — quietly restructuring who held power in the village.*
+*It changed more than economics. Where large landholders had monopolized water and charged high fees, the treadle pump gave small farmers their own source — quietly restructuring who held power in the village.*
 
 **The problem it solves**
 
@@ -55,7 +55,7 @@ The treadle pump turns a person's own effort into reliable irrigation, at a pric
 
 The user stands on two treadles and steps as if climbing stairs. That motion drives two pistons in cylinders; the pistons create suction that lifts water up an intake pipe, and pushes it out through a delivery pipe to the field or channel.
 
-It's a suction pump, so it works best where the water table is within about 7 metres of the surface. The original could be built largely from bamboo and local materials; sturdier manufactured metal versions last longer.
+It's a suction pump, so it works best where the water table is within about 7 meters of the surface. The original could be built largely from bamboo and local materials; sturdier manufactured metal versions last longer.
 
 **What to expect — and what not to**
 
@@ -81,4 +81,4 @@ For the commercial-scale version, KickStart International makes the well-known M
 
 Spotted a mistake, or know of a source we missed? [Tell us](https://www.unamente.org/contact), and we will check it.
 
-Sources: Orr, Islam and Barnes, The Treadle Pump (Rangpur Dinajpur Rural Service, Dhaka, 1991; library catalogues give the subtitle in two forms) — <https://ircwash.org/node/34161> · Akvopedia, "Treadle pump" — <https://akvopedia.org/wiki/Treadle_pump> (archived: <https://web.archive.org/web/20240622152817/https://akvopedia.org/wiki/Treadle_pump>) · International Water Management Institute, Research Report 45 (treadle pump adoption and income) — <https://ageconsearch.umn.edu/record/44571/files/Report45.pdf> (archived: <https://web.archive.org/web/20261115220029/https://ageconsearch.umn.edu/record/44571/files/Report45.pdf>) · Post Carbon Institute, "The power of a radically affordable irrigation pump" (first published at National Geographic Newswatch, 18 April 2012) — <https://www.postcarbon.org/the-power-of-a-radically-affordable-irrigation-pump/> (archived: <https://web.archive.org/web/20260711233849/https://www.postcarbon.org/the-power-of-a-radically-affordable-irrigation-pump/>)
+Sources: Orr, Islam and Barnes, The Treadle Pump (Rangpur Dinajpur Rural Service, Dhaka, 1991; library catalogues give the subtitle in two forms) — <https://ircwash.org/node/34161> · Akvopedia, "Treadle pump" — <https://akvopedia.org/wiki/Treadle_pump> (archived: <https://web.archive.org/web/20240622152817/https://akvopedia.org/wiki/Treadle_pump>) · Tushaar Shah, M. Alam, M. Dinesh Kumar, R. K. Nagar and Mahendra Singh, Pedaling out of Poverty: Social Impact of a Manual Irrigation Technology in South Asia, Research Report 45, International Water Management Institute, Colombo, 2000 — <https://ageconsearch.umn.edu/record/44571/files/Report45.pdf> (archived: <https://web.archive.org/web/20261115220029/https://ageconsearch.umn.edu/record/44571/files/Report45.pdf>) · Post Carbon Institute, "The power of a radically affordable irrigation pump" (first published at National Geographic Newswatch, 18 April 2012; reports Paul Polak’s estimates) — <https://www.postcarbon.org/the-power-of-a-radically-affordable-irrigation-pump/> (archived: <https://web.archive.org/web/20260711233849/https://www.postcarbon.org/the-power-of-a-radically-affordable-irrigation-pump/>)
