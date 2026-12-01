@@ -1,5 +1,5 @@
 ---
-# Traducción automática al castellano (Cimiento, 27 noviembre 2026) de index.en.md, revisión 0813a61. Sin revisar: se muestra con la etiqueta hasta que Daniela la lea.
+# Traducción automática al castellano (Cimiento, 27 noviembre 2026) de index.en.md, revisión 0813a61; actualizada el 1 de diciembre de 2026 a la revisión e5a6475 (nivel Moderado, cifras atribuidas; Verus, 29 noviembre). Sin revisar: se muestra con la etiqueta hasta que Daniela la lea.
 # safety_figures: false en la versión en inglés (Verus, 20 noviembre 2026).
 id: "treadle-pump-irrigation-by-foot"
 url: "/es/library/treadle-pump-irrigation-by-foot/"
@@ -8,13 +8,13 @@ summary: "Una bomba de riego movida con los pies para pequeños agricultores, si
 status: published
 lane: ["Solutions"]
 category: ["Water"]
-trust: ["Strong"]
+trust: ["Moderate"]
 maturity: "Scaled"
 setting: "Rural"
 entry_type: "Technical"
 safety_figures: false
 translation:
-  from_revision: "0813a61"
+  from_revision: "e5a6475"
   status: unchecked
 place:
   country: "not stated"
@@ -29,7 +29,7 @@ sources: []
 
 •      Origen: noroeste de Bangladés, finales de los años setenta: el ingeniero Gunnar Barnes con el Rangpur Dinajpur Rural Service (RDRS); llevada a gran escala por iDE, de Paul Polak.
 
-•      Madurez: a gran escala: más de un millón y medio vendidas solo en Bangladés; replicada en Asia y África.
+•      Madurez: a gran escala: unos 1,4 millones vendidas en Bangladés entre 1985 y 2012, según un relato publicado; replicada en Asia y África.
 
 •      Energía: solo la humana. Funciona como una máquina de escalones: el ritmo de las piernas mueve los pistones.
 
@@ -41,7 +41,7 @@ En el noroeste de Bangladés, a finales de los años setenta, los pequeños agri
 
 Un ingeniero noruego, Gunnar Barnes, que trabajaba con el RDRS, desarrolló el modelo que el RDRS presentó en diciembre de 1980: un aparato movido con los pies que usaba el peso y el ritmo de las piernas de una persona para mover pistones y sacar agua de acuíferos poco profundos. Después, a principios de los años ochenta, Paul Polak, de iDE, lo vio y reconoció el verdadero vacío: la tecnología existía, pero el mercado no. iDE creó la red de fabricantes, vendedores e instaladores locales que podía poner la bomba en manos de los agricultores a un precio que de verdad pudieran pagar.
 
-En 12 años se vendieron un millón y medio de bombas en Bangladés. El programa costó 12 millones de dólares (12 000 000), cuando las presas y canales convencionales para regar la misma tierra habrían costado alrededor de 1500 millones de dólares (1 500 000 000). Durante el programa, los agricultores ganaron unos 150 millones de dólares (150 000 000) al año de ingreso neto adicional, según un relato de 2012 publicado primero por National Geographic y reproducido por el Post Carbon Institute.
+Paul Polak, fundador de iDE, estimó en su libro Out of Poverty que el gasto de los propios agricultores en bombas de pedal, 37,5 millones de dólares, junto con 12 millones de dólares (12 000 000) de donantes, estaba aportando a los agricultores de Bangladés 150 millones de dólares (150 000 000) al año de beneficio neto. Un artículo de 2012 que recoge su estimación, publicado primero en National Geographic Newswatch y reproducido por el Post Carbon Institute, dice que desde 1985 se habían vendido en Bangladés unos 1,4 millones de bombas. El Instituto Internacional de Gestión del Agua (IWMI) evaluó esa afirmación en el este de la India, el Terai de Nepal y Bangladés y la encontró conservadora: midió ganancias de 50 a 500 dólares estadounidenses al año por hogar, y la ganancia más frecuente rondaba los 100 dólares. El estudio se hizo con apoyo de International Development Enterprises, que promueve la bomba, y de la Cooperación Suiza para el Desarrollo.
 
 *Cambió más que la economía. Donde los grandes terratenientes habían acaparado el agua y cobraban caro, la bomba de pedal dio a los pequeños agricultores su propia fuente, y cambió en silencio quién tenía el poder en el pueblo.*
 
@@ -81,4 +81,4 @@ Para la versión comercial a gran escala, KickStart International fabrica la con
 
 ¿Has visto un error, o conoces una fuente que se nos escapó? [Cuéntanos](https://www.unamente.org/contact) (página en inglés) y lo comprobaremos.
 
-Fuentes (en inglés): Orr, Islam y Barnes, The Treadle Pump (Rangpur Dinajpur Rural Service, Daca, 1991; los catálogos de bibliotecas dan el subtítulo de dos formas) — <https://ircwash.org/node/34161> · Akvopedia, "Treadle pump" — <https://akvopedia.org/wiki/Treadle_pump> (archivado: <https://web.archive.org/web/20240622152817/https://akvopedia.org/wiki/Treadle_pump>) · International Water Management Institute, Research Report 45 (adopción de la bomba de pedal e ingresos) — <https://ageconsearch.umn.edu/record/44571/files/Report45.pdf> (archivado: <https://web.archive.org/web/20261115220029/https://ageconsearch.umn.edu/record/44571/files/Report45.pdf>) · Post Carbon Institute, "The power of a radically affordable irrigation pump" (publicado primero en National Geographic Newswatch, 18 de abril de 2012) — <https://www.postcarbon.org/the-power-of-a-radically-affordable-irrigation-pump/> (archivado: <https://web.archive.org/web/20260711233849/https://www.postcarbon.org/the-power-of-a-radically-affordable-irrigation-pump/>)
+Fuentes (en inglés): Orr, Islam y Barnes, The Treadle Pump (Rangpur Dinajpur Rural Service, Daca, 1991; los catálogos de bibliotecas dan el subtítulo de dos formas) — <https://ircwash.org/node/34161> · Akvopedia, "Treadle pump" — <https://akvopedia.org/wiki/Treadle_pump> (archivado: <https://web.archive.org/web/20240622152817/https://akvopedia.org/wiki/Treadle_pump>) · Tushaar Shah, M. Alam, M. Dinesh Kumar, R. K. Nagar y Mahendra Singh, Pedaling out of Poverty: Social Impact of a Manual Irrigation Technology in South Asia, Research Report 45, International Water Management Institute, Colombo, 2000 — <https://ageconsearch.umn.edu/record/44571/files/Report45.pdf> (archivado: <https://web.archive.org/web/20261115220029/https://ageconsearch.umn.edu/record/44571/files/Report45.pdf>) · Post Carbon Institute, "The power of a radically affordable irrigation pump" (publicado primero en National Geographic Newswatch, 18 de abril de 2012; recoge las estimaciones de Paul Polak) — <https://www.postcarbon.org/the-power-of-a-radically-affordable-irrigation-pump/> (archivado: <https://web.archive.org/web/20260711233849/https://www.postcarbon.org/the-power-of-a-radically-affordable-irrigation-pump/>)
