@@ -143,3 +143,22 @@ h1,h2,h3,.card h2,.entry h1{font-family:var(--serif);font-weight:400;color:var(-
 .langs a{color:var(--accent)}
 .langs [aria-current]{font-weight:700;color:var(--fg)}
 .fewnote{color:var(--muted)}
+/* Printing (Daniela, 1 December 2026): fewer pages, less ink. Keeps the trust badge, the translation banner,
+   the limits and the Sources (with their web addresses written out); drops menus, search, footer and colour. */
+@media print{
+:root{--bg:#fff;--card:#fff;--surface-2:#fff;--fg:#000;--heading:#000;--accent:#000;--muted:#333;--line:#999;--shadow:none}
+@page{margin:1.5cm}
+body{background:#fff;color:#000;font:11pt/1.4 Georgia,"Times New Roman",serif}
+.site-header,.site-footer,nav,.mainmenu,.langs,.visit-notice,.testbar,.finder,.filters,.fchip{display:none!important}
+.wrap{max-width:none;padding:0;margin:0}
+*{box-shadow:none!important;background-image:none!important}
+.hero{margin:0 0 8pt;text-align:center}
+.hero img{max-height:5cm;width:auto;max-width:60%;filter:grayscale(1)}
+.hero figcaption{font-size:8pt}
+.b{border:1px solid #000!important;background:#fff!important;color:#000!important}
+.tbanner{border-left:2pt solid #000;padding:4pt 8pt}
+a{color:#000;text-decoration:none}
+a[data-p]::after{content:" (" attr(data-p) ")";font-size:8.5pt;word-break:break-all}
+h1,h2,h3{break-after:avoid;page-break-after:avoid}
+p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
+}
