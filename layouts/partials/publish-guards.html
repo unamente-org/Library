@@ -1,20 +1,39 @@
-{{- /* Safety rule (Daniela, 17 November 2026): an unchecked machine translation may be published only
-     if the English entry is marked safety_figures: false. Any entry with a dose, temperature, ratio or
-     safety limit stays unpublished in a language until someone checks those figures in it.
-     "Safety figures" means (Verus, 20 November 2026): a mistranslated number or a mistranslated "not" could lead
-     to physical harm. That includes plain safety instructions with no number in them.
-     A missing safety_figures counts as true, so an unmarked entry is never published unchecked.
-     Breaking the rule stops the whole build with a message, so it cannot go live by accident. */ -}}
+{{- /* Safety rule. 17 November 2026 (Daniela): an unchecked machine translation of an entry with safety figures
+     may not be published. Changed 27 November 2026 (Daniela) and passed by Verus 28 November 14:40: it may be
+     published if every safety passage stays in English, word for word, inside {{< safety >}} boxes.
+     "Safety figures" (Verus, 20 November 2026): a mistranslated number or "not" could lead to physical harm.
+     A missing safety_figures counts as true. So an unchecked translation of such an entry builds only if:
+       1. the English entry has at least one safety box (Alba marks them, Verus passes each batch);
+       2. the translation has exactly the same boxes, in the same order, identical to the character;
+       3. the English Sources line appears in the translation unchanged (Verus, 4 December 2026, 10:15:
+          Sources lines repeat doses and protocols, so they stay in English on translated pages).
+     Breaking any of these stops the whole build with a message, so it cannot go live by accident. */ -}}
 {{ if and (eq .Kind "page") (ne .Language.Lang site.Params.defaultLang) }}
   {{ $t := .Params.translation | default dict }}
   {{- /* Verus 0821 change 4: "checked" counts only while the English is unchanged since the check (translation.from_hash). */ -}}
   {{ $ok := false }}{{ if eq $t.status "checked" }}{{ range .Translations }}{{ if eq .Language.Lang site.Params.defaultLang }}{{ if eq $t.from_hash (substr (md5 .RawContent) 0 8) }}{{ $ok = true }}{{ end }}{{ end }}{{ end }}{{ end }}
   {{ if not $ok }}
-    {{ $safety := true }}
-    {{ range .Translations }}{{ if eq .Language.Lang site.Params.defaultLang }}{{ if eq .Params.safety_figures false }}{{ $safety = false }}{{ end }}{{ end }}{{ end }}
-    {{ if $safety }}
-      {{ errorf "Translation rule: %q (%s) is an unchecked translation of an entry with safety figures, or of an entry not yet marked safety_figures: false. Have someone check the figures in this language and set translation.status to checked, or leave this language unpublished." .File.Path .Language.Lang }}
-    {{ end }}
+    {{ $me := . }}
+    {{ $box := `(?s)\{\{<\s*safety\s*>\}\}.*?\{\{<\s*/safety\s*>\}\}` }}
+    {{ $src := `(?m)^\**\s*Sources\s*:.*$` }}
+    {{ range .Translations }}{{ if eq .Language.Lang site.Params.defaultLang }}
+      {{ if ne .Params.safety_figures false }}
+        {{ $enBoxes := findRE $box .RawContent }}
+        {{ $myBoxes := findRE $box $me.RawContent }}
+        {{ if eq (len $enBoxes) 0 }}
+          {{ errorf "Translation rule: %q (%s) translates an entry with safety figures whose English has no safety boxes yet. Alba marks the passages and Verus passes them first." $me.File.Path $me.Language.Lang }}
+        {{ else if ne (len $enBoxes) (len $myBoxes) }}
+          {{ errorf "Translation rule: %q (%s) has %d safety boxes; the English has %d. Every box must be copied from the English unchanged." $me.File.Path $me.Language.Lang (len $myBoxes) (len $enBoxes) }}
+        {{ else }}
+          {{ range $i, $b := $enBoxes }}{{ if ne $b (index $myBoxes $i) }}
+            {{ errorf "Translation rule: safety box %d in %q (%s) differs from the English. Safety passages stay in English, identical to the character." (add $i 1) $me.File.Path $me.Language.Lang }}
+          {{ end }}{{ end }}
+        {{ end }}
+        {{ with findRE $src .RawContent 1 }}{{ if not (strings.Contains $me.RawContent (index . 0)) }}
+          {{ errorf "Translation rule: %q (%s) does not carry the English Sources line unchanged. On translated pages of entries with safety figures, the Sources line stays in English, whole." $me.File.Path $me.Language.Lang }}
+        {{ end }}{{ end }}
+      {{ end }}
+    {{ end }}{{ end }}
   {{ end }}
 {{ end }}
 {{- /* A translation must have its own address. If its header repeats the English url, it would silently
