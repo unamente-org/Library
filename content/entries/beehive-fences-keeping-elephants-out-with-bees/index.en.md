@@ -7,7 +7,7 @@ summary: "Fences of living beehives that turn crop-raiding elephants back and gi
 status: published
 lane: ["Solutions"]
 category: ["Human-Wildlife Coexistence"]
-trust: ["Strong"]
+trust: ["Moderate"]
 maturity: "Scaled"
 setting: "Rural"
 entry_type: "Technical"
@@ -31,11 +31,11 @@ sources: []   # the entry's Sources line is in the body, copied unchanged
 
 •      Maturity: Scaled — tested on farms in Kenya over nine years of study.
 
-•      Cost: roughly US\$1.50–5 per metre of fence. A one-acre farm needs ~240m: about 12 real hives + 12 dummy hives, alternated.
+•      Cost: roughly US\$1.50–5 per meter of fence. A one-acre farm needs ~240m: about 12 real hives + 12 dummy hives, alternated.
 
 •      Energy: none — entirely passive.
 
-•      Licence: the technique is free for anyone to use. Save the Elephants' construction manual is free to download, though its author keeps the copyright.
+•      License: the technique is free for anyone to use. Save the Elephants' construction manual is free to download, though its author keeps the copyright.
 
 **The story**
 
@@ -61,7 +61,7 @@ The dummy-hive trick — alternating real and fake — roughly halves the cost a
 
 **What to expect — and what not to**
 
-Across a 9-year Kenyan study of up to 26 farms, beehive fences deterred an annual average of about 76% of elephants — and between about 78% and 86% in peak crop seasons.
+Across a 9-year Kenyan study of up to 26 farms, beehive fences deterred an annual average of about 76% of elephants — and between about 78% and 86% in peak crop seasons. That study was run by Save the Elephants, whose researchers developed the fence.
 
 •      Farmers gain three things at once: crop protection, honey income, and pollination.
 
@@ -75,9 +75,11 @@ Drought and climate stress degrade it: a 2017 drought cut hive occupation by abo
 
 It's not a standalone silver bullet. It performs best on raiding “hotspots” and when layered with other deterrents like chili fences and watchtowers. Elephants are intelligent; no deterrent is permanent, and ongoing maintenance is essential. Communities without a beekeeping tradition may struggle to adopt it.
 
-One hard question, answered honestly: could all these honeybees crowd out native wild bees? Researchers studied it directly and found minimal effect on native bee diversity at the farm scale — worth monitoring, but not a demonstrated harm.
+In a three-month trial in Mozambique, co-written by the fence’s developer, beehive fences at key crossing points cut the odds of elephants leaving the park by up to 95% against unfenced crossings, and were the most effective method tested. But every fence type tested also cut crossings, including control fences with no bees at all, and elephants moved to crossings left unfenced. So part of what works may be the fence rather than the bees, and it protects only where it stands.
 
-**Credit & licence**
+One hard question, answered honestly: could all these honeybees crowd out native wild bees? A 2018 study in Sagalla, Kenya, co-written by the fence’s developer, found little difference in wild bees between farms with and without beehive fences; honeybee numbers were low at the time, because of a severe drought. Worth monitoring, but not a demonstrated harm.
+
+**Credit & license**
 
 Developed by Dr. Lucy King, Elephants and Bees Project — a collaboration of Save the Elephants, the University of Oxford, and Disney's Animal Kingdom — built on the traditional knowledge of northern Kenyan pastoralists. The construction manual is published free.
 
@@ -85,4 +87,4 @@ For training and the free manual, Save the Elephants ([savetheelephants.org](htt
 
 Spotted a mistake, or know of a source we missed? [Tell us](https://www.unamente.org/contact), and we will check it.
 
-Sources: King, Tiller, Mwambingu, Serem and colleagues, "Impact of drought and development on the effectiveness of beehive fences as elephant deterrents over 9 years in Kenya", Conservation Science and Practice 6(11), 2024 — <https://doi.org/10.1111/csp2.13242> · King, "Beehive Fence Construction Manual", 4th edition, The Elephants and Bees Project, Save the Elephants, 2019 — <https://elephantsandbees.com/wp-content/uploads/2019/07/LKING-2019-Beehive-Fence-Construction-Manual-4th-edition.pdf> (archived: <https://web.archive.org/web/20241014112037/https://elephantsandbees.com/wp-content/uploads/2019/07/LKING-2019-Beehive-Fence-Construction-Manual-4th-edition.pdf>) · Save the Elephants, study summary — <https://savetheelephants.org/research/research-library/impact-of-drought-and-development-on-the-effectiveness-of-beehive-fences-as-elephant-deterrents-over-9-years-in-kenya> (archived: <https://web.archive.org/web/20260811202230/https://savetheelephants.org/research/research-library/impact-of-drought-and-development-on-the-effectiveness-of-beehive-fences-as-elephant-deterrents-over-9-years-in-kenya>)
+Sources: King, Tiller, Mwambingu, Serem and colleagues, "Impact of drought and development on the effectiveness of beehive fences as elephant deterrents over 9 years in Kenya", Conservation Science and Practice 6(11), 2024 — <https://doi.org/10.1111/csp2.13242> · King, "Beehive Fence Construction Manual", 4th edition, The Elephants and Bees Project, Save the Elephants, 2019 — <https://elephantsandbees.com/wp-content/uploads/2019/07/LKING-2019-Beehive-Fence-Construction-Manual-4th-edition.pdf> (archived: <https://web.archive.org/web/20241014112037/https://elephantsandbees.com/wp-content/uploads/2019/07/LKING-2019-Beehive-Fence-Construction-Manual-4th-edition.pdf>) · Save the Elephants, study summary — <https://savetheelephants.org/research/research-library/impact-of-drought-and-development-on-the-effectiveness-of-beehive-fences-as-elephant-deterrents-over-9-years-in-kenya> (archived: <https://web.archive.org/web/20260811202230/https://savetheelephants.org/research/research-library/impact-of-drought-and-development-on-the-effectiveness-of-beehive-fences-as-elephant-deterrents-over-9-years-in-kenya>) · Branco, Merkle, Pringle, King, Tindall, Stalmans and Long, "An experimental test of community-based strategies for mitigating human–wildlife conflict around protected areas", Conservation Letters 13(1), 2020 (funders include Save the Elephants) — <https://doi.org/10.1111/conl.12679> · King, Serem and Russo, "Minimal effect of honey beehive fences on native bee diversity and abundance at the farm scale during the dry season in southern Kenya", Apidologie, 2018 — <https://doi.org/10.1007/s13592-018-0608-9> (free copy from Save the Elephants: <https://savetheelephants.org/wp-content/uploads/2024/07/King-et-al_-native-bee-diversity-2018.pdf>)
