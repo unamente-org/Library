@@ -1,5 +1,5 @@
 ---
-# Traducción automática al castellano (Cimiento, 27 noviembre 2026) de index.en.md, revisión 0813a61. Sin revisar: se muestra con la etiqueta hasta que Daniela la lea.
+# Traducción automática al castellano (Cimiento, 27 noviembre 2026) de index.en.md, revisión 0813a61. Sin revisar: se muestra con la etiqueta hasta que Daniela la lea. — Updated by Cimiento, 4 December 2026, to English ad7f7cf (Niger trial figures, Kenya trial, two sources; Verus-passed revision). Unchecked.
 # safety_figures: false en la versión en inglés (Verus, 20 noviembre 2026).
 id: "za-pits-bringing-dead-soil-back-to-life"
 url: "/es/library/za-pits-bringing-dead-soil-back-to-life/"
@@ -14,7 +14,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: false
 translation:
-  from_revision: "0813a61"
+  from_revision: "ad7f7cf"
   status: unchecked
 place:
   country: "not stated"
@@ -29,7 +29,7 @@ sources: []
 
 •      Origen: provincia de Yatenga, norte de Burkina Faso: Yacouba Sawadogo (fallecido el 3 de diciembre de 2023), agricultor. Una técnica antigua que él revivió y mejoró.
 
-•      Madurez: a gran escala: se practica en Burkina Faso, Malí y Níger, con ensayos documentados en Kenia.
+•      Madurez: a gran escala: se practica en Burkina Faso, Malí y Níger, y se ha probado en Kenia, donde un ensayo encontró que el estiércol importaba más que la profundidad del hoyo.
 
 •      Costo: no hace falta dinero. Una azada o un pico, y el estiércol que ya tienes.
 
@@ -61,7 +61,7 @@ Cada hoyo hace cuatro cosas a la vez. Rompe la costra endurecida para que el agu
 
 Dónde funciona: suelo seco degradado y encostrado, en pendientes de menos del 5 %, en la franja de 300 a 800 mm de lluvia, donde hay termitas que viven en el suelo.
 
-Rendimientos: las mejoras que se informan varían mucho según el lugar, el suelo y la temporada. La cifra más citada es un aumento de hasta el 500 % en tierras muy degradadas donde la técnica se aplica bien. Tómala como el mejor caso documentado, no como base para planificar. La mayoría de los agricultores deberían esperar una mejora real, no una de cinco veces.
+Rendimientos: las mejoras varían mucho según el lugar, el suelo y la temporada. En ensayos en fincas sobre tierras degradadas de Níger en 1999 y 2000, investigadores del ICRISAT y de institutos asociados midieron de 3 a 4 veces más grano de mijo en los hoyos zaï que en la siembra plana, sin estiércol en ninguno de los dos, y en un caso 19 veces más. Añadir estiércol subió aún más los rendimientos. Multiplicadores tan grandes se dan donde la siembra plana no produce casi nada, así que tómalos como el mejor caso, no como base para planificar. La mayoría de los agricultores deberían esperar una mejora real, no un multiplicador como estos.
 
 Dónde no funciona: pendientes de más del 5 %, donde los hoyos pueden empeorar la erosión en lugar de evitarla. Climas más húmedos, por encima de unos 800 mm, donde el riesgo pasa a ser el encharcamiento en lugar de la sequía. Y regiones sin termitas que vivan en el suelo, donde los resultados son claramente más débiles.
 
@@ -75,8 +75,8 @@ Cava hoyos de 20 a 30 cm de ancho y de 10 a 20 cm de hondo, separados unos 60 a 
 
 El efecto de las termitas no es una suposición. Investigadores del suelo que trabajaban en Burkina Faso lo midieron directamente en los años noventa: cavaron en tierra encostrada y registraron cuánta más agua entraba donde habían trabajado las termitas. Otros lo han probado desde entonces y encontraron lo mismo. Sus trabajos completos están en las fuentes al final de la entrada, si quieres leerlos por tu cuenta.
 
-La cifra de rendimiento se muestra como el mejor caso y no como algo que esperar, porque los informes varían y preferimos que planifiques con el número honesto.
+Las cifras de rendimiento vienen de una sola serie de ensayos en fincas de Níger. Las mostramos como el mejor caso y no como algo que esperar, porque los resultados varían y preferimos que planifiques con el número honesto.
 
 ¿Has visto un error, o conoces una fuente que se nos escapó? [Cuéntanos](https://www.unamente.org/contact) (página en inglés) y lo comprobaremos.
 
-Fuentes: Sidwaya, "Hommage à Yacouba Sawadogo: le « fou de la forêt de Gourga » s'en est allé", 3 de diciembre de 2023 (en francés) — <https://www.sidwaya.info/hommage-a-yacouba-sawadogo-le-fou-de-la-foret-de-gourga-sen-est-alle/> (archivado: <https://web.archive.org/web/20260719031225/https://www.sidwaya.info/hommage-a-yacouba-sawadogo-le-fou-de-la-foret-de-gourga-sen-est-alle/>) · Right Livelihood Foundation, página de Yacouba Sawadogo como galardonado (en inglés) — <https://rightlivelihood.org/the-change-makers/find-a-laureate/yacouba-sawadogo/> (archivado: <https://web.archive.org/web/20260707150825/https://rightlivelihood.org/the-change-makers/find-a-laureate/yacouba-sawadogo/>) · Mando, Stroosnijder y Brussaard, "Effects of termites on infiltration into crusted soil", Geoderma 74, 1996, pp. 107–113 (en inglés) — <https://doi.org/10.1016/S0016-7061(96)00058-4> · Kaiser, Lepage, Konaté y Linsenmair, "Ecosystem services of termites (Blattoidea : Termitoidae) in the traditional soil restoration and cropping system Zai in northern Burkina Faso", Agriculture, Ecosystems and Environment 236, 2017, pp. 198–211 (en inglés) — <https://www.documentation.ird.fr/hor/fdi:010068943> (archivado: <https://web.archive.org/web/20190910105644/https://www.documentation.ird.fr/hor/fdi:010068943>) · Belemviré, Ouedraogo, Reij y Tappan, "History and impacts of dryland restoration in Yatenga, Burkina Faso", ETFRN News 60, 2020, pp. 51–58 (en inglés) — <https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf> (archivado: <https://web.archive.org/web/20261115220012/https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf>)
+Fuentes: Sidwaya, "Hommage à Yacouba Sawadogo: le « fou de la forêt de Gourga » s'en est allé", 3 de diciembre de 2023 (en francés) — <https://www.sidwaya.info/hommage-a-yacouba-sawadogo-le-fou-de-la-foret-de-gourga-sen-est-alle/> (archivado: <https://web.archive.org/web/20260719031225/https://www.sidwaya.info/hommage-a-yacouba-sawadogo-le-fou-de-la-foret-de-gourga-sen-est-alle/>) · Right Livelihood Foundation, página de Yacouba Sawadogo como galardonado (en inglés) — <https://rightlivelihood.org/the-change-makers/find-a-laureate/yacouba-sawadogo/> (archivado: <https://web.archive.org/web/20260707150825/https://rightlivelihood.org/the-change-makers/find-a-laureate/yacouba-sawadogo/>) · Mando, Stroosnijder y Brussaard, "Effects of termites on infiltration into crusted soil", Geoderma 74, 1996, pp. 107–113 (en inglés) — <https://doi.org/10.1016/S0016-7061(96)00058-4> (no encontramos copia archivada) · Kaiser, Lepage, Konaté y Linsenmair, "Ecosystem services of termites (Blattoidea : Termitoidae) in the traditional soil restoration and cropping system Zai in northern Burkina Faso", Agriculture, Ecosystems and Environment 236, 2017, pp. 198–211 (en inglés) — <https://www.documentation.ird.fr/hor/fdi:010068943> (archivado: <https://web.archive.org/web/20190910105644/https://www.documentation.ird.fr/hor/fdi:010068943>) · Belemviré, Ouedraogo, Reij y Tappan, "History and impacts of dryland restoration in Yatenga, Burkina Faso", ETFRN News 60, 2020, pp. 51–58 (en inglés) — <https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf> (archivado: <https://web.archive.org/web/20261115220012/https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf>) · D. Fatondji, C. Martius, C.L. Bielders, P.L.G. Vlek, A. Bationo y B. Gerard, "Effect of planting technique and amendment type on pearl millet yield, nutrient uptake, and water use on degraded land in Niger", Nutrient Cycling in Agroecosystems 76(2–3), y en A. Bationo (ed.), Advances in Integrated Soil Fertility Management in Sub-Saharan Africa: Challenges and Opportunities, pp. 179–193, Springer, 2007 — <https://core.ac.uk/download/211015009.pdf> (un registro universitario lo fecha en 2006, pp. 203–217) (no encontramos copia archivada) · Matthew J. Bowers, Simon Kasaine y Bruce A. Schulte, "Zai Pits as a Climate-Smart Agriculture Technique in Southern Kenya: Maize Success Is Influenced More by Manure Than Depth", Resources 13(9), 120, 2024 — <https://doi.org/10.3390/resources13090120> (archivado el 30 de agosto de 2026: <https://web.archive.org/web/20260830231226/https://www.mdpi.com/2079-9276/13/9/120>)

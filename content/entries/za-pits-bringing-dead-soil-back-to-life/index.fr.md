@@ -1,5 +1,5 @@
 ---
-# Traduit en français par Contraste, 28 novembre 2026, à partir de content/entries/za-pits-bringing-dead-soil-back-to-life/index.en.md, révision 0813a61.
+# Traduit en français par Contraste, 28 novembre 2026, à partir de content/entries/za-pits-bringing-dead-soil-back-to-life/index.en.md, révision 0813a61. — Updated by Cimiento, 4 December 2026, to English ad7f7cf (Niger trial figures, Kenya trial, two sources; Verus-passed revision). Unchecked.
 id: "za-pits-bringing-dead-soil-back-to-life"
 url: "/fr/library/za-pits-bringing-dead-soil-back-to-life/"
 title: "Les poquets zaï — redonner vie à un sol mort"
@@ -23,7 +23,7 @@ place:
 credits: []
 sources: []   # the entry's Sources line is in the body, copied unchanged
 translation:
-  from_revision: "0813a61"
+  from_revision: "ad7f7cf"
   status: unchecked
 ---
 *De petits trous creusés à la main dans une terre trop dure pour que la pluie y pénètre. Une poignée de fumier dans chacun. Au Sahel, cela a fait revenir des terres que tout le monde avait abandonnées.*
@@ -32,7 +32,7 @@ translation:
 
 •      Origine : province du Yatenga, nord du Burkina Faso — Yacouba Sawadogo (mort le 3 décembre 2023), agriculteur. Une technique ancienne qu'il a fait renaître et améliorée.
 
-•      Maturité : À grande échelle — pratiquée au Burkina Faso, au Mali et au Niger, avec des essais documentés au Kenya.
+•      Maturité : À grande échelle — pratiquée au Burkina Faso, au Mali et au Niger, et essayée au Kenya, où un essai a montré que le fumier comptait plus que la profondeur du poquet.
 
 •      Coût : aucun argent nécessaire. Une houe ou une pioche, et du fumier que vous avez déjà.
 
@@ -64,7 +64,7 @@ Chaque poquet fait quatre choses à la fois. Il brise la croûte durcie pour que
 
 Là où ça marche : sol aride dégradé et encroûté, sur des pentes inférieures à 5 %, dans la tranche de 300 à 800 mm de pluie, en présence de termites vivant dans le sol.
 
-Rendements : les gains rapportés varient beaucoup selon le site, le sol et la saison. Le chiffre le plus souvent cité est une augmentation pouvant aller jusqu'à 500 % sur des terres gravement dégradées, là où la technique est bien exécutée. Prenez-le comme un cas le meilleur documenté, et non comme une base de calcul. La plupart des paysans doivent s'attendre à une amélioration réelle, pas à une multiplication par cinq.
+Rendements : les gains varient beaucoup selon le site, le sol et la saison. Lors d'essais en milieu paysan sur des terres dégradées du Niger en 1999 et 2000, des chercheurs de l'ICRISAT et d'instituts partenaires ont mesuré de 3 à 4 fois plus de grain de mil dans les poquets zaï qu'en semis à plat, sans fumier dans aucun des deux, et dans un cas 19 fois plus. L'ajout de fumier a encore augmenté les rendements. Des multiplications aussi fortes se produisent là où le semis à plat ne donne presque rien ; prenez-les donc comme le meilleur cas, et non comme une base de calcul. La plupart des paysans doivent s'attendre à une amélioration réelle, pas à une multiplication de cet ordre.
 
 Là où ça ne marche pas : les pentes supérieures à 5 %, où les poquets peuvent aggraver l'érosion au lieu de la prévenir. Les climats plus humides, au-delà d'environ 800 mm, où c'est l'engorgement et non la sécheresse qui devient le risque. Et les régions dépourvues de termites vivant dans le sol, où les résultats sont nettement plus faibles.
 
@@ -78,8 +78,8 @@ Creusez des poquets de 20 à 30 cm de large et de 10 à 20 cm de profondeur, esp
 
 L'effet des termites n'est pas une supposition. Des chercheurs en science du sol travaillant au Burkina Faso l'ont mesuré directement dans les années mille neuf cent quatre-vingt-dix : ils ont creusé dans une terre encroûtée et relevé combien d'eau supplémentaire passait là où les termites avaient travaillé. D'autres l'ont testé depuis et ont trouvé la même chose. Leurs publications complètes figurent dans les sources en bas de la fiche, si vous voulez les lire vous-même.
 
-Le chiffre de rendement est présenté comme un cas le meilleur plutôt que comme ce qu'il faut attendre, parce que les rapports varient et que nous préférons que vous fassiez vos calculs sur le chiffre honnête.
+Les chiffres de rendement viennent d'une seule série d'essais en milieu paysan au Niger. Nous les présentons comme le meilleur cas plutôt que comme ce qu'il faut attendre, parce que les résultats varient et que nous préférons que vous fassiez vos calculs sur le chiffre honnête.
 
 Vous avez repéré une erreur, ou vous connaissez une source qui nous a échappé ? [Dites-le-nous](https://www.unamente.org/contact), et nous vérifierons.
 
-Sources : Sidwaya, « Hommage à Yacouba Sawadogo : le "fou de la forêt de Gourga" s'en est allé », 3 décembre 2023 (en français) — <https://www.sidwaya.info/hommage-a-yacouba-sawadogo-le-fou-de-la-foret-de-gourga-sen-est-alle/> (copie archivée : <https://web.archive.org/web/20260719031225/https://www.sidwaya.info/hommage-a-yacouba-sawadogo-le-fou-de-la-foret-de-gourga-sen-est-alle/>) · Right Livelihood Foundation, page du lauréat Yacouba Sawadogo — <https://rightlivelihood.org/the-change-makers/find-a-laureate/yacouba-sawadogo/> (copie archivée : <https://web.archive.org/web/20260707150825/https://rightlivelihood.org/the-change-makers/find-a-laureate/yacouba-sawadogo/>) · Mando, Stroosnijder and Brussaard, "Effects of termites on infiltration into crusted soil", Geoderma 74, 1996, pp. 107–113 — <https://doi.org/10.1016/S0016-7061(96)00058-4> · Kaiser, Lepage, Konaté and Linsenmair, "Ecosystem services of termites (Blattoidea : Termitoidae) in the traditional soil restoration and cropping system Zai in northern Burkina Faso", Agriculture, Ecosystems and Environment 236, 2017, pp. 198–211 — <https://www.documentation.ird.fr/hor/fdi:010068943> (copie archivée : <https://web.archive.org/web/20190910105644/https://www.documentation.ird.fr/hor/fdi:010068943>) · Belemviré, Ouedraogo, Reij and Tappan, "History and impacts of dryland restoration in Yatenga, Burkina Faso", ETFRN News 60, 2020, pp. 51–58 — <https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf> (copie archivée : <https://web.archive.org/web/20261115220012/https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf>)
+Sources : Sidwaya, « Hommage à Yacouba Sawadogo : le "fou de la forêt de Gourga" s'en est allé », 3 décembre 2023 (en français) — <https://www.sidwaya.info/hommage-a-yacouba-sawadogo-le-fou-de-la-foret-de-gourga-sen-est-alle/> (copie archivée : <https://web.archive.org/web/20260719031225/https://www.sidwaya.info/hommage-a-yacouba-sawadogo-le-fou-de-la-foret-de-gourga-sen-est-alle/>) · Right Livelihood Foundation, page du lauréat Yacouba Sawadogo — <https://rightlivelihood.org/the-change-makers/find-a-laureate/yacouba-sawadogo/> (copie archivée : <https://web.archive.org/web/20260707150825/https://rightlivelihood.org/the-change-makers/find-a-laureate/yacouba-sawadogo/>) · Mando, Stroosnijder and Brussaard, "Effects of termites on infiltration into crusted soil", Geoderma 74, 1996, pp. 107–113 — <https://doi.org/10.1016/S0016-7061(96)00058-4> (nous n'avons trouvé aucune copie archivée) · Kaiser, Lepage, Konaté and Linsenmair, "Ecosystem services of termites (Blattoidea : Termitoidae) in the traditional soil restoration and cropping system Zai in northern Burkina Faso", Agriculture, Ecosystems and Environment 236, 2017, pp. 198–211 — <https://www.documentation.ird.fr/hor/fdi:010068943> (copie archivée : <https://web.archive.org/web/20190910105644/https://www.documentation.ird.fr/hor/fdi:010068943>) · Belemviré, Ouedraogo, Reij and Tappan, "History and impacts of dryland restoration in Yatenga, Burkina Faso", ETFRN News 60, 2020, pp. 51–58 — <https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf> (copie archivée : <https://web.archive.org/web/20261115220012/https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf>) · D. Fatondji, C. Martius, C.L. Bielders, P.L.G. Vlek, A. Bationo et B. Gerard, "Effect of planting technique and amendment type on pearl millet yield, nutrient uptake, and water use on degraded land in Niger", Nutrient Cycling in Agroecosystems 76(2–3), et en A. Bationo (ed.), Advances in Integrated Soil Fertility Management in Sub-Saharan Africa: Challenges and Opportunities, pp. 179–193, Springer, 2007 — <https://core.ac.uk/download/211015009.pdf> (une notice universitaire la date de 2006, pp. 203–217) (nous n'avons trouvé aucune copie archivée) · Matthew J. Bowers, Simon Kasaine et Bruce A. Schulte, "Zai Pits as a Climate-Smart Agriculture Technique in Southern Kenya: Maize Success Is Influenced More by Manure Than Depth", Resources 13(9), 120, 2024 — <https://doi.org/10.3390/resources13090120> (copie archivée le 30 août 2026: <https://web.archive.org/web/20260830231226/https://www.mdpi.com/2079-9276/13/9/120>)

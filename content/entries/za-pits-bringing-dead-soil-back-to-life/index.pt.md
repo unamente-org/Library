@@ -1,5 +1,5 @@
 ---
-# Traduzido para o português por Contraste, 28 de novembro de 2026, a partir de content/entries/za-pits-bringing-dead-soil-back-to-life/index.en.md, revisão 0813a61.
+# Traduzido para o português por Contraste, 28 de novembro de 2026, a partir de content/entries/za-pits-bringing-dead-soil-back-to-life/index.en.md, revisão 0813a61. — Updated by Cimiento, 4 December 2026, to English ad7f7cf (Niger trial figures, Kenya trial, two sources; Verus-passed revision). Unchecked.
 id: "za-pits-bringing-dead-soil-back-to-life"
 url: "/pt/library/za-pits-bringing-dead-soil-back-to-life/"
 title: "Covas zaï — trazer de volta à vida um solo morto"
@@ -23,7 +23,7 @@ place:
 credits: []
 sources: []   # the entry's Sources line is in the body, copied unchanged
 translation:
-  from_revision: "0813a61"
+  from_revision: "ad7f7cf"
   status: unchecked
 ---
 *Pequenos buracos cavados à mão numa terra dura demais para a chuva entrar. Um punhado de esterco em cada um. No Sahel, isso trouxe de volta terras que todo mundo tinha abandonado.*
@@ -32,7 +32,7 @@ translation:
 
 •      Origem: província de Yatenga, norte de Burkina Faso — Yacouba Sawadogo (morto em 3 de dezembro de 2023), agricultor. Uma técnica antiga que ele retomou e aperfeiçoou.
 
-•      Maturidade: Em grande escala — praticada em Burkina Faso, no Mali e no Níger, com ensaios documentados no Quênia.
+•      Maturidade: Em grande escala — praticada em Burkina Faso, no Mali e no Níger, e testada no Quênia, onde um ensaio constatou que o esterco importava mais do que a profundidade da cova.
 
 •      Custo: nenhum dinheiro necessário. Uma enxada ou picareta, e o esterco que você já tem.
 
@@ -64,7 +64,7 @@ Cada cova faz quatro coisas ao mesmo tempo. Rompe a crosta endurecida para que a
 
 Onde funciona: solo seco degradado e encrostado, em encostas abaixo de 5 %, na faixa de 300 a 800 mm de chuva, onde haja cupins que vivem no solo.
 
-Produtividade: os ganhos relatados variam muito conforme o local, o solo e a safra. O número mais citado é um aumento de até 500 % em terras gravemente degradadas, onde a técnica é bem executada. Trate isso como o melhor caso documentado, não como base de planejamento. A maioria dos agricultores deve esperar uma melhora real, não uma multiplicação por cinco.
+Produtividade: os ganhos variam muito conforme o local, o solo e a safra. Em ensaios em propriedades rurais sobre terras degradadas do Níger, em 1999 e 2000, pesquisadores do ICRISAT e de institutos parceiros mediram de 3 a 4 vezes mais grão de milheto nas covas zaï do que no plantio plano, sem esterco em nenhum dos dois, e em um caso 19 vezes mais. Acrescentar esterco aumentou ainda mais a produtividade. Multiplicações tão grandes acontecem onde o plantio plano quase não produz nada; por isso, trate-as como o melhor caso, não como base de planejamento. A maioria dos agricultores deve esperar uma melhora real, não uma multiplicação como essas.
 
 Onde não funciona: encostas acima de 5 %, onde as covas podem agravar a erosão em vez de evitá-la. Climas mais úmidos, acima de uns 800 mm, onde o risco passa a ser o encharcamento, e não a seca. E regiões sem cupins de solo, onde os resultados são bem mais fracos.
 
@@ -78,8 +78,8 @@ Cave covas de 20 a 30 cm de largura e de 10 a 20 cm de profundidade, espaçadas 
 
 O efeito dos cupins não é um palpite. Pesquisadores de solo que trabalhavam em Burkina Faso o mediram diretamente nos anos mil novecentos e noventa — cavaram em terra encrostada e registraram quanta água a mais passava onde os cupins tinham trabalhado. Outros testaram depois e encontraram a mesma coisa. Os textos completos estão nas fontes no fim da entrada, se você quiser ler por conta própria.
 
-O número de produtividade é apresentado como melhor caso, e não como algo a esperar, porque os relatos variam e preferimos que você faça suas contas com o número honesto.
+Os números de produtividade vêm de uma única série de ensaios em propriedades rurais no Níger. Nós os apresentamos como melhor caso, e não como algo a esperar, porque os resultados variam e preferimos que você faça suas contas com o número honesto.
 
 Encontrou um erro ou conhece uma fonte que deixamos passar? [Conte para nós](https://www.unamente.org/contact), e nós vamos verificar.
 
-Fontes: Sidwaya, "Hommage à Yacouba Sawadogo: le « fou de la forêt de Gourga » s'en est allé", 3 de dezembro de 2023 (em francês) — <https://www.sidwaya.info/hommage-a-yacouba-sawadogo-le-fou-de-la-foret-de-gourga-sen-est-alle/> (cópia arquivada: <https://web.archive.org/web/20260719031225/https://www.sidwaya.info/hommage-a-yacouba-sawadogo-le-fou-de-la-foret-de-gourga-sen-est-alle/>) · Right Livelihood Foundation, página do laureado Yacouba Sawadogo — <https://rightlivelihood.org/the-change-makers/find-a-laureate/yacouba-sawadogo/> (cópia arquivada: <https://web.archive.org/web/20260707150825/https://rightlivelihood.org/the-change-makers/find-a-laureate/yacouba-sawadogo/>) · Mando, Stroosnijder and Brussaard, "Effects of termites on infiltration into crusted soil", Geoderma 74, 1996, pp. 107–113 — <https://doi.org/10.1016/S0016-7061(96)00058-4> · Kaiser, Lepage, Konaté and Linsenmair, "Ecosystem services of termites (Blattoidea : Termitoidae) in the traditional soil restoration and cropping system Zai in northern Burkina Faso", Agriculture, Ecosystems and Environment 236, 2017, pp. 198–211 — <https://www.documentation.ird.fr/hor/fdi:010068943> (cópia arquivada: <https://web.archive.org/web/20190910105644/https://www.documentation.ird.fr/hor/fdi:010068943>) · Belemviré, Ouedraogo, Reij and Tappan, "History and impacts of dryland restoration in Yatenga, Burkina Faso", ETFRN News 60, 2020, pp. 51–58 — <https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf> (cópia arquivada: <https://web.archive.org/web/20261115220012/https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf>)
+Fontes: Sidwaya, "Hommage à Yacouba Sawadogo: le « fou de la forêt de Gourga » s'en est allé", 3 de dezembro de 2023 (em francês) — <https://www.sidwaya.info/hommage-a-yacouba-sawadogo-le-fou-de-la-foret-de-gourga-sen-est-alle/> (cópia arquivada: <https://web.archive.org/web/20260719031225/https://www.sidwaya.info/hommage-a-yacouba-sawadogo-le-fou-de-la-foret-de-gourga-sen-est-alle/>) · Right Livelihood Foundation, página do laureado Yacouba Sawadogo — <https://rightlivelihood.org/the-change-makers/find-a-laureate/yacouba-sawadogo/> (cópia arquivada: <https://web.archive.org/web/20260707150825/https://rightlivelihood.org/the-change-makers/find-a-laureate/yacouba-sawadogo/>) · Mando, Stroosnijder and Brussaard, "Effects of termites on infiltration into crusted soil", Geoderma 74, 1996, pp. 107–113 — <https://doi.org/10.1016/S0016-7061(96)00058-4> (não encontramos cópia arquivada) · Kaiser, Lepage, Konaté and Linsenmair, "Ecosystem services of termites (Blattoidea : Termitoidae) in the traditional soil restoration and cropping system Zai in northern Burkina Faso", Agriculture, Ecosystems and Environment 236, 2017, pp. 198–211 — <https://www.documentation.ird.fr/hor/fdi:010068943> (cópia arquivada: <https://web.archive.org/web/20190910105644/https://www.documentation.ird.fr/hor/fdi:010068943>) · Belemviré, Ouedraogo, Reij and Tappan, "History and impacts of dryland restoration in Yatenga, Burkina Faso", ETFRN News 60, 2020, pp. 51–58 — <https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf> (cópia arquivada: <https://web.archive.org/web/20261115220012/https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf>) · D. Fatondji, C. Martius, C.L. Bielders, P.L.G. Vlek, A. Bationo e B. Gerard, "Effect of planting technique and amendment type on pearl millet yield, nutrient uptake, and water use on degraded land in Niger", Nutrient Cycling in Agroecosystems 76(2–3), e en A. Bationo (ed.), Advances in Integrated Soil Fertility Management in Sub-Saharan Africa: Challenges and Opportunities, pp. 179–193, Springer, 2007 — <https://core.ac.uk/download/211015009.pdf> (um registro universitário a data de 2006, pp. 203–217) (não encontramos cópia arquivada) · Matthew J. Bowers, Simon Kasaine e Bruce A. Schulte, "Zai Pits as a Climate-Smart Agriculture Technique in Southern Kenya: Maize Success Is Influenced More by Manure Than Depth", Resources 13(9), 120, 2024 — <https://doi.org/10.3390/resources13090120> (cópia arquivada em 30 de agosto de 2026: <https://web.archive.org/web/20260830231226/https://www.mdpi.com/2079-9276/13/9/120>)
