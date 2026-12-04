@@ -187,11 +187,19 @@ farmer-managed-natural-regeneration-niger:
 
 qochas-small-earth-dams-that-save-rain-for-the-dry-season-in-the-andes:
   file: "qochas-small-earth-dams-that-save-rain-for-the-dry-season-in-the-andes.jpg"
-  card_file: "cards/qochas-small-earth-dams-that-save-rain-for-the-dry-season-in-the-andes.jpg"   # QOCHAS_card_2026-11-19.jpg, passed by Verus 19 November 14:57 (all 20 cards); Verus noted its caption is the faintest of the cards
+  card_file: "cards/qochas-small-earth-dams-that-save-rain-for-the-dry-season-in-the-andes.jpg"   # QOCHAS_card_2026-11-28.jpg (cream band, larger caption), passed by Verus 4 December 2026 (his 0956); replaces QOCHAS_card_2026-11-19.jpg
   original_file: "QOCHAS_2026-11-17.jpg"   # passed by Verus 17 November (Lente's 0815 file); moved out of pending/ when the page went to the preview, 27 November 2026 (Alba 0926)
   ai_generated: true
   status: current
   alt: "A small pond in a natural hollow in high Andean grassland, held back on its lower side by a low, grass-covered earth bank, with snow-dusted mountains in the distance."
+
+fanya-juu-terraces-throw-the-soil-uphill-and-let-the-slope-level-itself:
+  file: "fanya-juu-terraces-throw-the-soil-uphill-and-let-the-slope-level-itself.jpg"   # FANYA_JUU_2026-12-01.jpg, sha256 3b45141491e1…e85c95, passed by Verus 4 December 2026 (his 0950)
+  card_file: "cards/fanya-juu-terraces-throw-the-soil-uphill-and-let-the-slope-level-itself.jpg"   # FANYA_JUU_card_2026-12-01.jpg, sha256 f5d94d9cd8ed…5d145c, passed by Verus 4 December 2026 (his 0950)
+  original_file: "FANYA_JUU_2026-12-01.jpg"
+  ai_generated: true
+  status: current
+  alt: "A gently sloping field cut in cross-section, terraced into wide strips of young maize. At the lower edge of each strip runs a small dry ditch, and just uphill of it a low bank of grass holds the soil. Acacia trees stand at the top of the slope."
 
 za-pits-bringing-dead-soil-back-to-life:
   file: "za-pits-bringing-dead-soil-back-to-life.jpg"
@@ -207,7 +215,7 @@ za-pits-bringing-dead-soil-back-to-life:
 #   DEEP_BED_FARMING_2026-11-19b.jpg (Verus 19 November, 15:06; no card yet passed),
 #   SPATE_IRRIGATION_2026-11-17b.jpg + card (Verus 17 November, 14:50; card 19 November),
 #   PLINTHS_2026-11-17.jpg + card (Verus 17 November, 12:05; card 19 November),
-#   FANYA_JUU_2026-11-21.jpg + card (Verus 21 November, 11:33, PROVISIONAL: the ditch water may need toning down at the entry's gate).
+#   (FANYA_JUU_2026-11-21.jpg + card: withdrawn by Verus 28 November, removed 4 December 2026; replaced by the 1 December pair, now in use.)
 # Passed by Verus on 17 November 2026, waiting for their pages to be published; files in assets/illustrations/pending/.
 # (FMNR and Qochas both moved in, 27 November 2026.)
 # Alt text from Lente (19 November), to use then:
