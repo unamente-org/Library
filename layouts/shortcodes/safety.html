@@ -1,0 +1,23 @@
+{{- /* Safety passage (method: Cimiento 27 November 2026, passed by Verus 28 November 14:40; built 4 December 2026).
+     Alba wraps each safety passage of an English entry in {{< safety >}} … {{< /safety >}}, as whole paragraphs,
+     each marker on its own line. On the English page it renders exactly as the text would without it.
+     On a translated page the passage stays in English, word for word, in a box, under the note in the page's
+     language with the English note beneath it (wording: Alba 28b, passed by Verus; data/translated_banner.yaml).
+     publish-guards.html stops the build if a translated page's passages differ from the English by one character. */ -}}
+{{- if not (strings.Contains .Inner "\n") -}}
+  {{- errorf "Safety marker in %q is inline. Put {{< safety >}} and {{< /safety >}} on their own lines around whole paragraphs." .Page.File.Path -}}
+{{- end -}}
+{{- $html := .Page.RenderString (dict "display" "block") (strings.TrimSpace .Inner) -}}
+{{- if eq .Page.Language.Lang site.Params.defaultLang -}}
+{{ $html }}
+{{- else -}}
+{{- $b := index site.Data.translated_banner .Page.Language.Lang -}}
+{{- $en := index site.Data.translated_banner "en" -}}
+<div class="safety-box">
+<p class="safety-note">{{ with $b }}{{ .safety_note }}{{ end }}</p>
+<p class="safety-note safety-note-en" lang="en">{{ $en.safety_note }}</p>
+<div class="safety-text" lang="en">
+{{ $html }}
+</div>
+</div>
+{{- end -}}
