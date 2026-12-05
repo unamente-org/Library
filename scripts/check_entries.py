@@ -52,9 +52,12 @@ if unmarked:
 import subprocess
 _r = subprocess.run([sys.executable, str(pathlib.Path(__file__).with_name("stamp_live_dates.py")), "--check"],
                     capture_output=True, text=True)
-if _r.returncode:
+_branch = subprocess.run(["git", "rev-parse", "--abbrev-ref", "HEAD"], capture_output=True, text=True).stdout.strip()
+if _r.returncode and _branch == "live":          # the branch Cimiento pushes to main from
     print(_r.stdout.rstrip() or _r.stderr.rstrip())
     problems += 1
+elif _r.returncode:                                # preview: dated when it reaches main
+    print("Note: some pages differ from main; Cimiento stamps live_updated_on when they reach main.")
 
 print(f"{problems} problem(s) found." if problems else "All entries pass the checks.")
 sys.exit(1 if problems else 0)
