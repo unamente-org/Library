@@ -60,8 +60,9 @@ def show(rev, path):
 def entry_files(rev=None):
     if rev:
         names = git("ls-tree", "-r", "--name-only", rev, "content/entries").split()
-    else:
-        names = git("ls-files", "content/entries").split()
+    else:   # the files on disk, so new, not yet tracked pages count too
+        import glob
+        names = glob.glob("content/entries/*/index.*.md")
     return sorted(n for n in names if FILE_RE.match(n))
 
 
