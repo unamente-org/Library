@@ -11,8 +11,8 @@
 {{- if eq .Page.Language.Lang site.Params.defaultLang -}}
 {{ $html }}
 {{- else -}}
-{{- $b := index site.Data.translated_banner .Page.Language.Lang -}}
-{{- $en := index site.Data.translated_banner "en" -}}
+{{- $b := index hugo.Data.translated_banner .Page.Language.Lang -}}
+{{- $en := index hugo.Data.translated_banner "en" -}}
 <div class="safety-box">
 <p class="safety-note">{{ with $b }}{{ .safety_note }}{{ end }}</p>
 <p class="safety-note safety-note-en" lang="en">{{ $en.safety_note }}</p>
