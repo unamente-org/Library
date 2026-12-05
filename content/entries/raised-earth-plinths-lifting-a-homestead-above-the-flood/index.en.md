@@ -79,11 +79,15 @@ In short, the guide's order of work is:
 
 ### When it does not work
 
+{{< safety >}}
 **When the river takes the land.** A plinth does nothing when the river eats away the ground under it, and on the chars it often does. Of the families who had left their plinth by 2015, 75% had lost it to river erosion. The program's 2015 brief gives an average erosion rate of 15% of plinths across its groups, and 17% for the earliest group, raised four to ten years before.
+{{< /safety >}}
 
 **When the land is not yours.** Of those who had left, 15% had been evicted by the landowner (2015). In 2011, about a quarter of program families said someone claiming the land had at some time demanded cash from them: 26% of the earlier households and 23% of the later ones. The study does not say whether they paid.
 
+{{< safety >}}
 **A raised homestead does not make the water safe.** In the 2012 flood, only 33% of the program's core households had clean water by its own standard: a tube well raised on a plinth, with an intact concrete platform, within a ten-minute round trip. That was so even though most tube wells stayed above the flood. The main reason the study gives: only 37% of tube wells had an intact concrete platform around them. During that flood, only 6% of the households surveyed treated their water in any way, most of them by boiling it. In the 2011 survey, the clean-water figure was 16 to 17%, for the same reason. A pump on high ground can still give dirty water. Treat drinking water: see [SODIS](https://library.unamente.org/library/sodis-disinfecting-drinking-water-with-a-clear-bottle-and-sunshine/) and the [biosand filter](https://library.unamente.org/library/biosand-filter-cleaner-drinking-water-from-sand-gravel-and-a-living-layer/).
+{{< /safety >}}
 
 **When the flood is higher than any before.** A plinth is built to the highest flood people remember. A bigger one goes over it. *Down To Earth* reports that the program linked households to evacuation roads for that case.
 
