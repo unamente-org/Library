@@ -55,7 +55,9 @@ Fog nets offer a passive, electricity-free, locally maintainable alternative —
 
 **How it works**
 
+{{< safety >}}
 A fine double-layer mesh is stretched between two poles, facing the fog-bearing wind. As fog passes through, tiny droplets cling to the threads, merge, and run down into a collection trough, then through a simple sand filter to a storage tank.
+{{< /safety >}}
 
 The single most important step is site selection — the right location matters more than the quality of construction. Always install a small 1m² test collector for a full fog season before building anything larger, to confirm how much water your site can actually produce.
 
@@ -63,13 +65,15 @@ The single most important step is site selection — the right location matters 
 
 Yields vary greatly from site to site. A 2012 review of fog collection projects worldwide, whose authors include members of the El Tofo team, gives 3 to 10 liters per square meter of mesh a day as the typical yearly average for working projects. For a large collector of about 40 square meters, that works out to roughly 120 to 400 liters a day (our arithmetic).
 
-•      Water quality typically meets WHO drinking water standards — but treat or boil if uncertain.
+{{< safety >}}
+•      Fog water is usually safe to drink — a 2012 review of fog collection worldwide found it will be in most cases. But fog forms close to the ground and picks up more from the air than rain does. Near power plants or industry, researchers measured higher levels of some metals in fog at a site on the Chilean coast. So have the water tested before people drink it, as you would any new water supply. Boiling kills germs but does not remove metals — it concentrates them — and the sand filter does not remove them either.
 
 •      Can last 10+ years with basic maintenance.
 
 •      Needs regular fog with wind behind it — visibility must drop below roughly 100 meters for effective collection (a useful rule of thumb rather than a hard threshold — measure the yield at your own site). Humidity or haze alone won't do.
 
 •      Does NOT work inland without coastal/mountain fog, on flat low-lying land, or for high-demand urban water needs. It cannot produce water on demand — yield depends entirely on the weather.
+{{< /safety >}}
 
 **When it doesn't work — the honest part**
 
