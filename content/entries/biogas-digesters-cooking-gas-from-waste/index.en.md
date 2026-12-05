@@ -13,7 +13,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-12-04"
+live_updated_on: "2026-12-05"
 source_page: "https://www.unamente.org/library/biogas-digesters-cooking-gas-from-waste"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1791424254397-2WPBHDIB0QA11EYQ3Q8R/Biogas+digesters.jpg"
 place:
