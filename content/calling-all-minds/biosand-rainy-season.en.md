@@ -19,7 +19,7 @@ answered_by: []
 ---
 ## What we know
 
-Our Biosand Filter entry (trust: Moderate) already asks this. The best trial we found, in homes with and without filters, could not show that the filter protected families in the rainy season, when floods and runoff make water dirtier. Its authors think the reason was something happening in the homes without filters, not a failure of the filter. A second trial, of a plastic biosand filter in Honduras, saw the same pattern.
+Our Biosand Filter entry already asks this. The best trial we found, in homes with and without filters, could not show that the filter protected families in the rainy season, when floods and runoff make water dirtier. Its authors think the reason was something happening in the homes without filters, not a failure of the filter. A second trial, of a plastic biosand filter in Honduras, saw the same pattern.
 
 ## What we could not find
 

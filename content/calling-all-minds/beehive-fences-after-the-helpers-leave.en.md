@@ -15,7 +15,7 @@ answered_by: []
 ---
 ## What we know
 
-Our Beehive Fences entry (trust: Strong) describes fences of living beehives that turn elephants away from farms. Two long studies have followed them. In Sagalla, Kenya, 23 of 26 fences were still up after as much as nine years, with Save the Elephants, the organization that promotes them, visiting twice a month. In southern Tanzania, a fence kept up by a farmers' group was still working four years after it was built; the Southern Tanzania Elephant Program, which helped build it, was there throughout and did the measuring.
+Our Beehive Fences entry describes fences of living beehives that turn elephants away from farms. Two long studies have followed them. In Sagalla, Kenya, 23 of 26 fences were still up after as much as nine years, with Save the Elephants, the organization that promotes them, visiting twice a month. In southern Tanzania, a fence kept up by a farmers' group was still working four years after it was built; the Southern Tanzania Elephant Program, which helped build it, was there throughout and did the measuring.
 
 ## What we could not find
 

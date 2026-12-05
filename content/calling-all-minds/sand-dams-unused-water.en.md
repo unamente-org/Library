@@ -15,7 +15,7 @@ answered_by: []
 ---
 ## What we know
 
-Our Sand Dams entry (trust: Strong) explains how a dam banks water in the sand. In southeast Kenya, researchers visited 97 sand dams in the dry seasons of 2016 and 2017. People were drawing water at only 43% of them. Of the dams with no sign of use, 81% still held water, so a dry dam was not the reason. The study was led by a researcher at Eastern Mennonite University with staff of Utooni Development Organization and SASOL, the two organizations that built most of the dams.
+Our Sand Dams entry explains how a dam banks water in the sand. In southeast Kenya, researchers visited 97 sand dams in the dry seasons of 2016 and 2017. People were drawing water at only 43% of them. Of the dams with no sign of use, 81% still held water, so a dry dam was not the reason. The study was led by a researcher at Eastern Mennonite University with staff of Utooni Development Organization and SASOL, the two organizations that built most of the dams.
 
 ## What we could not find
 
