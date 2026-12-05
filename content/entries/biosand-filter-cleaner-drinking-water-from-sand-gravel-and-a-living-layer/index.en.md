@@ -13,7 +13,7 @@ setting: "Both"
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-11-17"
-live_updated_on: "2026-11-20"
+live_updated_on: "2026-12-05"
 source_page: "https://www.unamente.org/library/biosand-filter-cleaner-drinking-water-from-sand-gravel-and-a-living-layer"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1794935122288-FMJUEIGJ007BYAR4V72B/BIOSAND_2026-11-17b.jpg"
 place:
@@ -66,7 +66,7 @@ A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water i
 
 3.  **Use the same water source.** Switching sources can make the filter work less well for a while.
 
-4.  **Never put chlorine in the filter.** Do not pour in chlorinated water, even water that is chlorinated only some of the time. CAWST says chlorine makes the filter work less well. If you also want to disinfect, do it after the water comes out.
+4.  **Never put chlorine in the filter.** Do not pour in chlorinated water, even water that is chlorinated only some of the time. CAWST says chlorine makes the filter work less well. Disinfect the water after it comes out of the filter instead, for example by boiling it. CAWST recommends this in everyday use, not only while the filter is new.
 
 5.  **Strain very muddy water first.** If the water is very cloudy (CAWST's threshold is more than 50 NTU, a measure of cloudiness), let it settle or pour it through a cloth before it goes in.
 
@@ -94,7 +94,7 @@ A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water i
 
 **It is not safe straight away.** For up to a month after it is built, the biolayer is still growing. Disinfect the water during that time.
 
-**It does not stop all viruses.** CAWST rates it only somewhat effective against them.
+**It does not stop all viruses.** CAWST rates it only somewhat effective against them. So keep disinfecting the water after it leaves the filter, every day, for as long as you use it.
 
 **It is not meant for chlorinated water.** CAWST's 2025 sheet says a biosand filter is not the right choice where the water is chlorinated, even if only sometimes.
 {{< /safety >}}
@@ -141,7 +141,7 @@ Spotted a mistake, or know of a source we missed? [Tell us](https://www.unamente
 
 2.  CAWST (Centre for Affordable Water and Sanitation Technology), *Biosand Filter Construction Manual*, for the Version 10 filter, co-developed with WASH Skills Development Organization Cambodia. English, Spanish, French and Khmer editions on CAWST's own page: <https://washresources.cawst.org/en/resources/b6be2637/biosand-filter-construction-manual> (archived: <https://web.archive.org/web/20261115014714/https://washresources.cawst.org/en/resources/b6be2637/biosand-filter-construction-manual>) — the free build instructions.
 
-3.  CAWST, *Household Water Treatment and Safe Storage Fact Sheet: Biosand Filter*, last updated October 2009. Copy held by SSWM: <https://sswm.info/sites/default/files/reference_attachments/CAWST%202009%20Biosand%20Filter%20Fact%20Sheet%20academic_1.pdf> (archived: <https://web.archive.org/web/20160314112624/http://www.sswm.info/sites/default/files/reference_attachments/CAWST%202009%20Biosand%20Filter%20Fact%20Sheet%20academic_1.pdf>) — what it removes, ripening time, batch size, flow, rest times, maintenance and cost.
+3.  CAWST, *Household Water Treatment and Safe Storage Fact Sheet: Biosand Filter*, last updated October 2009. Copy held by SSWM: <https://sswm.info/sites/default/files/reference_attachments/CAWST%202009%20Biosand%20Filter%20Fact%20Sheet%20academic_1.pdf> (archived: <https://web.archive.org/web/20160314112624/http://www.sswm.info/sites/default/files/reference_attachments/CAWST%202009%20Biosand%20Filter%20Fact%20Sheet%20academic_1.pdf>) — what it removes, ripening time, disinfecting in everyday use, batch size, flow, rest times, maintenance and cost.
 
 4.  CAWST, *Biosand Filter – Technical Information* (2025): <https://washresources.cawst.org/en/resources/7c47441f/biosand-filter-technical-information-sheet> (archived file: <https://web.archive.org/web/20261117191407/https://cdn.sanity.io/files/r8bm187e/production/b6e8d4c9aebfdc32959eb1a8eb5bb35edd0a62c6.docx>) and *Biosand Filter – Operation & Maintenance* (2025): <https://washresources.cawst.org/en/resources/fed0d49e/biosand-filter-operation-and-maintenance-sheet> (archived file: <https://web.archive.org/web/20261117191422/https://cdn.sanity.io/files/r8bm187e/production/d9c3c5cdb6b1062018b7d8daa61bb1dfb4c919c0.docx>) — chlorine, cost, daily volume, flow, water layer, weight, lifespan, and the tap and container mistakes.
 
