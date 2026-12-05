@@ -1,5 +1,5 @@
 ---
-# Copied unchanged from the live Squarespace entry on 2026-11-22. Source: /library/oral-rehydration-solution-ors-stopping-dehydration-with-salt-sugar-and-water
+# Imported from the Squarespace entry /library/oral-rehydration-solution-ors-stopping-dehydration-with-salt-sugar-and-water at go-live (22 November 2026). Last change: live_updated_on.
 id: "oral-rehydration-solution-ors-stopping-dehydration-with-salt-sugar-and-water"
 url: "/library/oral-rehydration-solution-ors-stopping-dehydration-with-salt-sugar-and-water/"
 title: "Oral Rehydration Solution (ORS) — Stopping Dehydration with Salt, Sugar and Water"
@@ -13,7 +13,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-19"
-live_updated_on: "2026-11-20"
+live_updated_on: "2026-12-04"
 source_page: "https://www.unamente.org/library/oral-rehydration-solution-ors-stopping-dehydration-with-salt-sugar-and-water"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1795025936073-QIN88TQZTUHNWHBDIDVG/ORS_2026-11-17.jpg"
 place:

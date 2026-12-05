@@ -1,5 +1,5 @@
 ---
-# Copied unchanged from the live Squarespace entry on 2026-11-22. Source: /library/zeer-pot-a-fridge-that-runs-on-nothing
+# Imported from the Squarespace entry /library/zeer-pot-a-fridge-that-runs-on-nothing at go-live (22 November 2026). Last change: live_updated_on.
 id: "zeer-pot-a-fridge-that-runs-on-nothing"
 url: "/library/zeer-pot-a-fridge-that-runs-on-nothing/"
 title: "Zeer Pot — A Fridge That Runs on Nothing"
@@ -13,7 +13,7 @@ setting: "Both"
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-09-21"
-live_updated_on: "2026-11-20"
+live_updated_on: "2026-11-29"
 source_page: "https://www.unamente.org/library/zeer-pot-a-fridge-that-runs-on-nothing"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1790005792577-5BC9PJG36PI4S8MJVIU3/zeer_pot_1500x1500.jpg"
 place:

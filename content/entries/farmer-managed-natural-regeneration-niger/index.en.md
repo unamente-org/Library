@@ -20,6 +20,7 @@ safety_figures: true
 entry_date: "2026-11-27"
 documented_by: "UnaMente"
 published_on: "2026-11-27"
+live_updated_on: "2026-11-27"
 place:
   country: "Niger"
   region: "Maradi, Zinder and Tahoua regions"

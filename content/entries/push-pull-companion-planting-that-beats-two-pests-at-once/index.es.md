@@ -22,6 +22,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
+live_updated_on: "2026-12-04"
 ---
 Quienes cultivan maíz y sorgo en África Oriental se enfrentan a dos ladrones silenciosos: las orugas barrenadoras, que perforan los tallos, y la Striga, una maleza de flor morada que se prende a las raíces y puede llevarse la mayor parte de la cosecha antes de que nadie la vea. Push-Pull (empujar y atraer) combate a ambas con plantas en lugar de químicos. Se «empuja» a las plagas plantando Desmodium entre los surcos, y se las «atrae» fuera del campo con un borde de pasto Napier o Brachiaria que atrapa a las polillas que ponen los huevos.
 

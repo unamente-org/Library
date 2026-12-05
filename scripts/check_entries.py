@@ -48,5 +48,13 @@ if unmarked:
     print(f"Note: {len(unmarked)} entr{'y' if len(unmarked) == 1 else 'ies'} not yet marked safety_figures: true or false "
           "(treated as true: no unchecked translation can be published).")
 
+# live_updated_on must move whenever a page's content differs from what is live (Verus, 4 December 2026, 2050).
+import subprocess
+_r = subprocess.run([sys.executable, str(pathlib.Path(__file__).with_name("stamp_live_dates.py")), "--check"],
+                    capture_output=True, text=True)
+if _r.returncode:
+    print(_r.stdout.rstrip() or _r.stderr.rstrip())
+    problems += 1
+
 print(f"{problems} problem(s) found." if problems else "All entries pass the checks.")
 sys.exit(1 if problems else 0)

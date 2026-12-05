@@ -1,5 +1,5 @@
 ---
-# Copied unchanged from the live Squarespace entry on 2026-11-22. Source: /library/fog-nets-drinking-water-from-mist
+# Imported from the Squarespace entry /library/fog-nets-drinking-water-from-mist at go-live (22 November 2026). Last change: live_updated_on.
 id: "fog-nets-drinking-water-from-mist"
 url: "/library/fog-nets-drinking-water-from-mist/"
 title: "Fog Nets — Drinking Water from Mist"
@@ -13,7 +13,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-09-20"   # Daniela, 17 November 2026: first published 20 September 2026. The live page read 8 October on the morning of 17 November, then 17 November after it was re-dated to show first on Squarespace.
-live_updated_on: "2026-11-20"
+live_updated_on: "2026-12-04"
 source_page: "https://www.unamente.org/library/fog-nets-drinking-water-from-mist"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1790005576830-E4TJ8F5VQ6SGE36RVWLO/fog_nets_1500x1500.jpg"
 place:

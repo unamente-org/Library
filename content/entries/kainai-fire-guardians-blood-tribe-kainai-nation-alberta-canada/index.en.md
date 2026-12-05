@@ -21,6 +21,7 @@ related: ["cultural-fire-cool-burning-aboriginal-fire-knowledge-australia"]
 entry_date: "2026-11-23"
 documented_by: "UnaMente"
 published_on: "2026-11-23"
+live_updated_on: "2026-11-24"
 place:
   country: "Canada"
   region: "Blood Reserve and Blood Tribe Timber Limits, southern Alberta"

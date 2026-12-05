@@ -1,5 +1,5 @@
 ---
-# Copied unchanged from the live Squarespace entry on 2026-11-22. Source: /library/treadle-pump-irrigation-by-foot
+# Imported from the Squarespace entry /library/treadle-pump-irrigation-by-foot at go-live (22 November 2026). Last change: live_updated_on.
 id: "treadle-pump-irrigation-by-foot"
 url: "/library/treadle-pump-irrigation-by-foot/"
 title: "Treadle Pump — Irrigation by Foot"
@@ -13,7 +13,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: false   # Verus, 20 November 2026
 published_on: "2026-09-21"
-live_updated_on: "2026-11-20"
+live_updated_on: "2026-12-01"
 source_page: "https://www.unamente.org/library/treadle-pump-irrigation-by-foot"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1790005599251-65TZA3JAHCOO1YB5RRNU/treadle_pump_1500x1500.jpg"
 place:

@@ -1,5 +1,5 @@
 ---
-# Copied unchanged from the live Squarespace entry on 2026-11-22. Source: /library/vermifiltration-earthworms-that-clean-wastewater
+# Imported from the Squarespace entry /library/vermifiltration-earthworms-that-clean-wastewater at go-live (22 November 2026). Last change: live_updated_on.
 id: "vermifiltration-earthworms-that-clean-wastewater"
 url: "/library/vermifiltration-earthworms-that-clean-wastewater/"
 title: "Vermifiltration — Earthworms That Clean Wastewater"
@@ -13,7 +13,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-11-20"
+live_updated_on: "2026-12-04"
 source_page: "https://www.unamente.org/library/vermifiltration-earthworms-that-clean-wastewater"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1795026025836-NU5YMXZWJ7AEKHY98GRB/Vermifiltration_TreatedWater_Graywater_2026-11-17.jpg"
 place:

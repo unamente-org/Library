@@ -1,5 +1,5 @@
 ---
-# Copied unchanged from the live Squarespace entry on 2026-11-22. Source: /library/ticino-biomasa-a-town-powered-by-peanut-shells
+# Imported from the Squarespace entry /library/ticino-biomasa-a-town-powered-by-peanut-shells at go-live (22 November 2026). Last change: live_updated_on.
 id: "ticino-biomasa-a-town-powered-by-peanut-shells"
 url: "/library/ticino-biomasa-a-town-powered-by-peanut-shells/"
 title: "Ticino Biomasa — A Town Powered by Peanut Shells"

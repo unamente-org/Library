@@ -22,6 +22,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
+live_updated_on: "2026-11-27"
 ---
 Ticino es un pueblo pequeño de la zona manisera de Argentina, y el procesamiento del maní deja montañas de cáscara. En lugar de tratar la cáscara como desecho, una empresa local construyó una central que la quema: la cáscara produce vapor, el vapor mueve una turbina, y la turbina genera electricidad, suficiente para muchos más hogares de los que tiene el propio pueblo. Cuando la red nacional de Argentina se apagó en grandes apagones en todo el país, Ticino mantuvo sus luces encendidas.
 
