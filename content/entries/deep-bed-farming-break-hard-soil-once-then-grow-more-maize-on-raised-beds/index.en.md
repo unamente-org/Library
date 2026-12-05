@@ -41,6 +41,7 @@ When the soil is packed hard below the surface, rain runs off instead of soaking
 
 ### How it works
 
+{{< safety >}}
 It is a package, not only a bed. The manual lists breaking up the hard layer, terraces along the contour, swales, furrows that are boxed and closed at the ends, and raised footpaths, together with compost, mulch, cover crops, trees, and rotating maize with legumes. Farmers often take up the parts that suit their land.
 
 The manual gives these sizes:
@@ -52,9 +53,11 @@ The manual gives these sizes:
 - **Maize:** two rows on each bed, 75 cm apart, one seed every 25 cm.
 
 Build it from the manual, not from this summary. It is free and linked below.
+{{< /safety >}}
 
 ### What you need
 
+{{< safety >}}
 - A pickaxe and a hoe (or a tractor or ox plow for the first breaking).
 - A line level to find the contour. One can be used by 50 farmers in one season, the manual says, and it says that pegging the contour takes at least three people.
 - Vetiver grass for the marker ridges.
@@ -62,6 +65,7 @@ Build it from the manual, not from this summary. It is free and linked below.
 - Maize seed, and a legume such as soybean to rotate with it.
 
 **The work.** Breaking the hard layer with a pickaxe in the first year is hard labor, and it is the main cost. Nobody has measured how many days it takes, and the manual does not say. In a study of 111 farmers, all of them said the digging could discourage others, and 28% did not extend their beds in the second year, all giving that hard work as the reason. After the first year it gets easier: 23% said it saved them work, because the beds are not rebuilt each season.
+{{< /safety >}}
 
 ### What to expect, and what not to expect
 
@@ -81,6 +85,7 @@ Two things in that study went against expectation. The measure of how tightly pa
 
 ### When it does not work
 
+{{< safety >}}
 **When a household is short of labor.** Researchers found that some farmers with few assets could not keep it up because of the work it takes.
 
 **When the support stops.** First-time farmers usually get a starter pack of fertilizer, seed and tools. Farmers told researchers they could not keep going beyond the first few years without more inputs and visits from extension workers.
@@ -90,10 +95,13 @@ Two things in that study went against expectation. The measure of how tightly pa
 **If people walk on the beds.** The manual says the hard layer only stays broken if the beds are never walked on.
 
 **When it is only half done.** On the farms in that study, most fields had not been dug to the full 30 cm, many beds were left bare instead of mulched, manure was used unevenly or not at all, and people and livestock walked on the beds. Farmers said the digging was hard, they were short of hands, and they had too few animals to make enough manure. The gain in maize was smaller on the five-year-old beds than on the two-year-old ones, but those were in different villages on different ground, so the study cannot say that beds give less as they age.
+{{< /safety >}}
 
 ### What keeps it running
 
+{{< safety >}}
 The manual sets out the upkeep each year: reshape the boxes in the furrows and keep the furrow ends closed and the footpaths raised between early December and the end of February, and add compost and mulch between October and May. The tools are a pickaxe and a hoe, and the farmer does this work. Tiyeni says that after training it follows up and keeps watching for a second full year, then hands over to the Ministry of Agriculture; that is its own description of its plan, not a measurement of what happens next. In the study of 111 farmers, six trained farmers had given it up, for reasons including the labor, no extension visits after the first year, and conflict in their farmer group, and some of them kept the box ridges or the contour lines. That study sampled people still using it, so it gives no rate. Still in use, years later: not measured.
+{{< /safety >}}
 
 ### Where it has been used
 
