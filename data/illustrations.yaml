@@ -209,6 +209,14 @@ deep-bed-farming-break-hard-soil-once-then-grow-more-maize-on-raised-beds:
   status: current
   alt: "Raised deep beds along the contour, with boxed furrows holding rainwater and a vetiver marker ridge above."   # from the passed caption in Alba's draft (Umbral 1020); Lente may replace it with her own
 
+half-moons-catch-the-rain-on-bare-crusted-ground:
+  file: "half-moons-catch-the-rain-on-bare-crusted-ground.jpg"   # HALF_MOONS_2026-11-22.jpg, sha256 8aeb4898a736…324c2d8, passed by Verus 5 December 2026 (his reply under Lente's 1039; provisional since 22 November)
+  card_file: "cards/half-moons-catch-the-rain-on-bare-crusted-ground.jpg"   # HALF_MOONS_card_2026-12-05.jpg, sha256 785aef799548…40094833, passed by Verus 5 December 2026; replaces the 22 November card, never used
+  original_file: "HALF_MOONS_2026-11-22.jpg"
+  ai_generated: true
+  status: current
+  alt: "Seen from above, six half-moon basins dug in bare, pale ground. Each curved earth bank lies downhill, and the open side faces uphill (top of the picture). Millet grows on the damp soil inside each basin."
+
 za-pits-bringing-dead-soil-back-to-life:
   file: "za-pits-bringing-dead-soil-back-to-life.jpg"
   card_file: "cards/za-pits-bringing-dead-soil-back-to-life.jpg"   # ZAI_PITS_card_2026-11-22c.jpg, passed by Verus 22 November 19:09; swapped in that evening
