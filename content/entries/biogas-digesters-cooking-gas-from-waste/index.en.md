@@ -1,5 +1,5 @@
 ---
-# Copied unchanged from the live Squarespace entry on 2026-11-22. Source: /library/biogas-digesters-cooking-gas-from-waste
+# Imported from the Squarespace entry /library/biogas-digesters-cooking-gas-from-waste at go-live (22 November 2026). Last change: live_updated_on.
 id: "biogas-digesters-cooking-gas-from-waste"
 url: "/library/biogas-digesters-cooking-gas-from-waste/"
 title: "Biogas Digesters — Cooking Gas from Waste"
@@ -13,7 +13,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-11-20"
+live_updated_on: "2026-12-04"
 source_page: "https://www.unamente.org/library/biogas-digesters-cooking-gas-from-waste"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1791424254397-2WPBHDIB0QA11EYQ3Q8R/Biogas+digesters.jpg"
 place:

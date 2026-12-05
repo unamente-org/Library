@@ -19,6 +19,7 @@ basis_note: "This entry is written mostly from what outside researchers have pub
 entry_date: "2026-11-23"
 documented_by: "UnaMente"
 published_on: "2026-11-23"
+live_updated_on: "2026-11-23"
 place:
   country: "Peru"
   region: "Huamantanga, Canta, Lima region"

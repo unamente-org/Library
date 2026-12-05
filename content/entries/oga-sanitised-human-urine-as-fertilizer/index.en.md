@@ -1,5 +1,5 @@
 ---
-# Copied unchanged from the live Squarespace entry on 2026-11-22. Source: /library/oga-sanitised-human-urine-as-fertilizer
+# Imported from the Squarespace entry /library/oga-sanitised-human-urine-as-fertilizer at go-live (22 November 2026). Last change: live_updated_on.
 id: "oga-sanitised-human-urine-as-fertilizer"
 url: "/library/oga-sanitised-human-urine-as-fertilizer/"
 title: "Oga — sanitized human urine as fertilizer"
@@ -13,7 +13,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-11-17"
-live_updated_on: "2026-11-20"
+live_updated_on: "2026-11-28"
 source_page: "https://www.unamente.org/library/oga-sanitised-human-urine-as-fertilizer"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1794932841892-GJRGIFV3BB4GI99BARDG/OGA_2026-11-17.jpg"
 place:

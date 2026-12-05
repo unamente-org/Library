@@ -20,6 +20,7 @@ related: ["kainai-fire-guardians-blood-tribe-kainai-nation-alberta-canada"]   # 
 entry_date: "2026-11-22"
 documented_by: "UnaMente"
 published_on: "2026-11-22"
+live_updated_on: "2026-11-23"
 place:
   country: "Australia"
   region: "Cape York, Queensland"

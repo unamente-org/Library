@@ -1,5 +1,5 @@
 ---
-# Copied unchanged from the live Squarespace entry on 2026-11-22. Source: /library/biochar-charcoal-that-rebuilds-soil
+# Imported from the Squarespace entry /library/biochar-charcoal-that-rebuilds-soil at go-live (22 November 2026). Last change: live_updated_on.
 id: "biochar-charcoal-that-rebuilds-soil"
 url: "/library/biochar-charcoal-that-rebuilds-soil/"
 title: "Biochar — Charcoal That Rebuilds Soil"

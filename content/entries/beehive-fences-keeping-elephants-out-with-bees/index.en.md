@@ -1,5 +1,5 @@
 ---
-# Copied unchanged from the live Squarespace entry on 2026-11-22. Source: /library/beehive-fences-keeping-elephants-out-with-bees
+# Imported from the Squarespace entry /library/beehive-fences-keeping-elephants-out-with-bees at go-live (22 November 2026). Last change: live_updated_on.
 id: "beehive-fences-keeping-elephants-out-with-bees"
 url: "/library/beehive-fences-keeping-elephants-out-with-bees/"
 title: "Beehive Fences — Keeping Elephants Out with Bees"
@@ -13,7 +13,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: false   # Verus, 20 November 2026
 published_on: "2026-09-21"
-live_updated_on: "2026-11-20"
+live_updated_on: "2026-12-04"
 source_page: "https://www.unamente.org/library/beehive-fences-keeping-elephants-out-with-bees"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1790005626000-2T1PF2X006FL3GB191Z7/beehive_fence_1500x1500.jpg"
 place:

@@ -1,5 +1,5 @@
 ---
-# Copied unchanged from the live Squarespace entry on 2026-11-22. Source: /library/sand-dams-banking-a-seasons-water-inside-the-sand
+# Imported from the Squarespace entry /library/sand-dams-banking-a-seasons-water-inside-the-sand at go-live (22 November 2026). Last change: live_updated_on.
 id: "sand-dams-banking-a-seasons-water-inside-the-sand"
 url: "/library/sand-dams-banking-a-seasons-water-inside-the-sand/"
 title: "Sand Dams — Banking a Season’s Water Inside the Sand"
@@ -13,7 +13,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-11-20"
+live_updated_on: "2026-12-04"
 source_page: "https://www.unamente.org/library/sand-dams-banking-a-seasons-water-inside-the-sand"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1794935194150-RPG0ROX5B9RBAO7LK4XV/SAND_DAMS_2026-11-17b.jpg"
 place:

@@ -1,5 +1,5 @@
 ---
-# Copied unchanged from the live Squarespace entry on 2026-11-22. Source: /library/oyster-mushrooms-on-bagasse-food-from-a-waste
+# Imported from the Squarespace entry /library/oyster-mushrooms-on-bagasse-food-from-a-waste at go-live (22 November 2026). Last change: live_updated_on.
 id: "oyster-mushrooms-on-bagasse-food-from-a-waste"
 url: "/library/oyster-mushrooms-on-bagasse-food-from-a-waste/"
 title: "Oyster Mushrooms on Bagasse — Food from a Waste"
@@ -13,7 +13,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-11-20"
+live_updated_on: "2026-12-04"
 source_page: "https://www.unamente.org/library/oyster-mushrooms-on-bagasse-food-from-a-waste"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1792263544904-AXPBQ8Y5VL1S7YQ9E80Q/Oyster+mushrooms.jpg"
 place:

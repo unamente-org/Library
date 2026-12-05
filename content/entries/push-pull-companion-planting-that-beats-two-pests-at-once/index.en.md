@@ -1,5 +1,5 @@
 ---
-# Copied unchanged from the live Squarespace entry on 2026-11-22. Source: /library/push-pull-companion-planting-that-beats-two-pests-at-once
+# Imported from the Squarespace entry /library/push-pull-companion-planting-that-beats-two-pests-at-once at go-live (22 November 2026). Last change: live_updated_on.
 id: "push-pull-companion-planting-that-beats-two-pests-at-once"
 url: "/library/push-pull-companion-planting-that-beats-two-pests-at-once/"
 title: "Push-Pull — Companion Planting That Beats Two Pests at Once"
@@ -13,7 +13,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: false   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-11-20"
+live_updated_on: "2026-12-04"
 source_page: "https://www.unamente.org/library/push-pull-companion-planting-that-beats-two-pests-at-once"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1791425479361-U1OL88V8A7HFETJQCBO1/PUSH-PULL.jpg"
 place:
