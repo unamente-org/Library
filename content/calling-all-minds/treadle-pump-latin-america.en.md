@@ -18,7 +18,7 @@ answered_by: []
 ---
 ## What we know
 
-Our Treadle Pump entry (trust: Strong) tells how the pump spread in Bangladesh through iDE (International Development Enterprises). A paper by iDE staff says its small irrigation pumps proved successful in parts of Asia, Africa and Latin America, but it names no Latin American country and gives no numbers. iDE has worked in Honduras since 2009, and in Nicaragua. Other pumps worked by hand or foot are already in use in the region, such as Nicaragua's rope pump.
+Our Treadle Pump entry tells how the pump spread in Bangladesh through iDE (International Development Enterprises). A paper by iDE staff says its small irrigation pumps proved successful in parts of Asia, Africa and Latin America, but it names no Latin American country and gives no numbers. iDE has worked in Honduras since 2009, and in Nicaragua. Other pumps worked by hand or foot are already in use in the region, such as Nicaragua's rope pump.
 
 ## What we could not find
 

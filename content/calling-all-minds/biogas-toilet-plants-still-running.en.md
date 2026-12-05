@@ -15,7 +15,7 @@ answered_by: []
 ---
 ## What we know
 
-Our Biogas Digesters entry (trust: Strong) describes community plants that turn toilet waste into cooking gas. What has been measured is for **household** plants, not community ones: in Nepal, researchers from Kathmandu University surveyed 2 559 households with a biogas plant and found 54% of the plants abandoned, mostly because broken parts could not be repaired locally. We have not yet read a study that measured the same thing for community plants linked to toilets.
+Our Biogas Digesters entry describes community plants that turn toilet waste into cooking gas. What has been measured is for **household** plants, not community ones: in Nepal, researchers from Kathmandu University surveyed 2 559 households with a biogas plant and found 54% of the plants abandoned, mostly because broken parts could not be repaired locally. We have not yet read a study that measured the same thing for community plants linked to toilets.
 
 ## What we could not find
 

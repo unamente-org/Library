@@ -15,7 +15,7 @@ answered_by: []
 ---
 ## What we know
 
-Our Push-Pull entry (trust: Strong) says the biggest obstacle is getting desmodium seed. In Homa Bay County, Kenya, a master's student at Egerton University, with help in collecting the data from staff of ICIPE, the institute that promotes push-pull, found that 74 of 123 farmers who had taken up push-pull were still using it; lack of desmodium seed was the reason most often given by those who had stopped. We could not find in the thesis how long each farmer had been using it. A study led by researchers at ICIPE, with colleagues at Kenya's national agricultural research organization and at Atatürk University, across five countries in East Africa looked at who keeps using push-pull and who stops; we could not read the full paper.
+Our Push-Pull entry says the biggest obstacle is getting desmodium seed. In Homa Bay County, Kenya, a master's student at Egerton University, with help in collecting the data from staff of ICIPE, the institute that promotes push-pull, found that 74 of 123 farmers who had taken up push-pull were still using it; lack of desmodium seed was the reason most often given by those who had stopped. We could not find in the thesis how long each farmer had been using it. A study led by researchers at ICIPE, with colleagues at Kenya's national agricultural research organization and at Atatürk University, across five countries in East Africa looked at who keeps using push-pull and who stops; we could not read the full paper.
 
 ## What we could not find
 
