@@ -58,9 +58,11 @@ ABA's own account reports new springs appearing below the lagoons, existing spri
 
 ### What to understand, and what not to assume
 
+{{< safety >}}
 **This is living cultural property, not a blueprint.** Raising water in Quispillaccta is inseparable from the people who do it: their rituals, their authorities, their shared work and their way of seeing water as a living being. This page describes it; it does not teach it, and nothing here is meant to be followed elsewhere.
 
 **ABA calls its experience highly replicable, on its own terms.** That is the association's own view, tied in its chapter to low cost, local materials and a widely shared Andean culture. It is not an invitation from UnaMente to copy the practice. Anyone who wants to learn from it should turn to ABA and the community.
+{{< /safety >}}
 
 **It has not been easy.** ABA's own chapter lists the troubles: early distrust of works built without concrete; little political will from local government; contests run by the municipality and another organization that encouraged competition between families and caused tension; evangelical members who at first moved into the community's leadership and sought to steer community life toward a Christian community, and who, ABA writes, ended up joining the work; disputes over the boundaries between neighborhoods; and uncertainty when mining companies arrived. Families who did not reduce their herds had animals auctioned. Much of the cash came from outside funders, among them organizations in Germany and Spain and the United Nations World Food Programme.
 

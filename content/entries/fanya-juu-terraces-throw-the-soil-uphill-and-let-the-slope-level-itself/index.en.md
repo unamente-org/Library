@@ -42,6 +42,7 @@ On a sloping field, rain runs downhill and takes the topsoil with it. The field 
 
 ### How it works
 
+{{< safety >}}
 Three free guides give the method: the WOCAT record for Kenya, FAO's guide to land management in practice, and a Kiswahili poster from the organization Justdiggit with six steps. In outline:
 
 - **Watch where the water runs** on your field (the poster's first step, *angalia*).
@@ -53,14 +54,17 @@ Three free guides give the method: the WOCAT record for Kenya, FAO's guide to la
 - **Lay out in the dry season, plant the grass when the rains begin** (WOCAT).
 
 Build it from the guides, not from this summary. They are linked below.
+{{< /safety >}}
 
 ### What you need
 
+{{< safety >}}
 - A hoe and a shovel, and a measuring tool to find the contour.
 - Grass cuttings or other plants with strong roots for the banks.
 - **People.** The poster's third step is "find people to help you dig" (*tafuta nguvu kazi*). The poster suggests a group that digs each member's field in turn. In Kenya the terraces were often built by self-help groups (FAO).
 
 **The work.** This is heavy hand digging, done in the dry season. In the Kenya records (WOCAT and FAO), building the terraces took about **ninety (90) person-days per hectare** on a typical 15% slope, and more on steeper hillsides, where the ditches are closer together. Keeping them up took about **ten (10) person-days per hectare a year**. The farmers bore the whole cost. The guides suggest spreading the building over several years and working in groups.
+{{< /safety >}}
 
 ### What to expect, and what not to expect
 
@@ -72,6 +76,7 @@ Build it from the guides, not from this summary. They are linked below.
 
 ### When it does not work
 
+{{< safety >}}
 **Where something simpler would do.** The WOCAT record says to build fanya juu only where it is really needed, where mulching, contour plowing or grass strips are not enough to hold the runoff. The bank takes land out of crops, and it makes walking and carrying loads across the field more awkward.
 
 **On stony soils,** where the ditch cannot be dug (FAO).
@@ -85,10 +90,13 @@ Build it from the guides, not from this summary. They are linked below.
 **Where water pools.** Water can collect above the bank and waterlog the crop (FAO).
 
 **Where the grass competes with the crop.** Grass on the bank can shade or crowd the crop beside it unless it is cut back regularly.
+{{< /safety >}}
 
 ### What keeps it running
 
+{{< safety >}}
 The upkeep is every year: build the bank up from below, dig out the soil that washed into the ditch and throw it uphill (the Kiswahili poster says *kila mwaka*, each year; the WOCAT record says after heavy rain), repair breaks, and trim the grass to keep it dense. In the Kenya records that is about ten person-days per hectare a year, by the farmer, with hand tools; no outside skill or parts are needed. The WOCAT record's compiler estimates that about 150 000 households across 3 000 km² use the terraces, that about 70% took them up with no outside material support, and that they are spreading on their own, especially through women's groups. Those are estimates of spread from 1995 field work, not a count of terraces still kept up. Nobody we read has measured what share of terraces built under the national program are still maintained today. Still in use, years later: not measured.
+{{< /safety >}}
 
 ### Where it has been used
 

@@ -27,9 +27,13 @@ Floating on the water of a rice paddy, the tiny fern Azolla does something unusu
 
 **At a glance** Origin: a traditional practice across East and Southeast Asia · Maturity: Scaled · Effort: low cost, but real work to manage the fern and the water · Licence: open.
 
+{{< safety >}}
 **How it works.** Grown on the standing water of a paddy, Azolla doubles its mass in a few days and builds a green mat. Worked into the mud or left to decompose, it releases its nitrogen to the rice; skimmed off, it feeds ducks, pigs, fish and poultry. It makes its own nitrogen, so there is no fertilizer to buy, as long as the conditions suit it. The work is real, though: someone has to start the fern, keep the water standing in the paddy, and then work the fern into the mud or skim it off.
+{{< /safety >}}
 
+{{< safety >}}
 **What to expect — and what it does NOT do.** Used well, it can raise a rice harvest a great deal: the Azolla Foundation says by more than 50%. How much depends on the paddy, the climate and how the fern is managed, so there is no single figure to promise. The limits are real and biological, not accidents: it needs standing water, warmth (it does best around 25–30 °C and struggles in cold or extreme heat), and phosphorus in the water to thrive. Where the water dries up, the climate is wrong, or phosphorus is lacking, it won’t perform — and that is a true constraint, not a documentation gap. Azolla also soaks up heavy metals, such as lead, cadmium and mercury, from the water it grows in. Researchers use it to clean polluted water for exactly that reason. So never feed animals, or eat, azolla grown in water that may carry metals: water from mines, factory drains or sewage.
+{{< /safety >}}
 
 **Who made it.** No single inventor — a shared practice of generations of Asian rice farmers. In Vietnam (where it is called bèo hoa dâu) the agronomist Nguyễn Thị Trâm has worked to revive it, named here alongside, not above, the farmers who kept it alive.
 
