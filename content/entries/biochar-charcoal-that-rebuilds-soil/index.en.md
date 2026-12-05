@@ -13,7 +13,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-11-20"
+live_updated_on: "2026-12-05"
 source_page: "https://www.unamente.org/library/biochar-charcoal-that-rebuilds-soil"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1791425091222-G7QS8TYO0N1UKFNOLXUV/Biochar.jpg"
 place:
