@@ -217,6 +217,14 @@ half-moons-catch-the-rain-on-bare-crusted-ground:
   status: current
   alt: "Seen from above, six half-moon basins dug in bare, pale ground. Each curved earth bank lies downhill, and the open side faces uphill (top of the picture). Millet grows on the damp soil inside each basin."
 
+raised-earth-plinths-lifting-a-homestead-above-the-flood:
+  file: "raised-earth-plinths-lifting-a-homestead-above-the-flood.jpg"   # PLINTHS_2026-11-17.jpg, sha256 7cfd1bfcdd48…96cb27, passed by Verus 17 November 2026 12:05
+  card_file: "cards/raised-earth-plinths-lifting-a-homestead-above-the-flood.jpg"   # PLINTHS_card_2026-12-05.jpg, sha256 deaba47b1fc2…f8e6294c, passed by Verus 5 December 2026 (under Lente's 1245); replaces the 19 November card
+  original_file: "PLINTHS_2026-11-17.jpg"
+  ai_generated: true
+  status: current
+  alt: "A farm homestead on a raised earth mound in a flooded river: a tin-roofed house, a thatched shed, a hand pump on a concrete platform and a small latrine stand on the dry top, with grassy, partly eroded sides and floodwater all around. Palm trees and a low island lie beyond."
+
 za-pits-bringing-dead-soil-back-to-life:
   file: "za-pits-bringing-dead-soil-back-to-life.jpg"
   card_file: "cards/za-pits-bringing-dead-soil-back-to-life.jpg"   # ZAI_PITS_card_2026-11-22c.jpg, passed by Verus 22 November 19:09; swapped in that evening
@@ -230,7 +238,7 @@ za-pits-bringing-dead-soil-back-to-life:
 # Also passed and waiting for their pages, in assets/illustrations/pending/ (added 22 November 2026, Puente's 1125 handoff):
 #   (DEEP_BED_FARMING_2026-11-19b.jpg: moved in with its entry, 5 December 2026, with its card.)
 #   SPATE_IRRIGATION_2026-11-17b.jpg + card (Verus 17 November, 14:50; card 19 November),
-#   PLINTHS_2026-11-17.jpg + card (Verus 17 November, 12:05; card 19 November),
+#   (PLINTHS_2026-11-17.jpg: moved in with its entry, 5 December 2026, with the new 5 December card; the 19 November card removed.)
 #   (FANYA_JUU_2026-11-21.jpg + card: withdrawn by Verus 28 November, removed 4 December 2026; replaced by the 1 December pair, now in use.)
 # Passed by Verus on 17 November 2026, waiting for their pages to be published; files in assets/illustrations/pending/.
 # (FMNR and Qochas both moved in, 27 November 2026.)
