@@ -41,6 +41,7 @@ On crusted ground, very little rain soaks in. Crops fail even in a fair year, an
 
 ### How it works
 
+{{< safety >}}
 Two free build guides on WOCAT, the global database of land management practices, give the method. The sizes vary by program:
 - **Lay out the line of the slope first.** Mark the contour, then lay out the half-moons in staggered rows, so water that passes one basin is caught by the next.
 - **Draw each half circle with a rope.** One guide uses a 2 m "compass": a rope pinned at the center and swung around. That gives a basin 4 m across.
@@ -52,21 +53,26 @@ Two free build guides on WOCAT, the global database of land management practices
 For grazing land or trees, the guide adds planting holes, tree seedlings and grass seed on the banks, and keeping animals off for the first two to three years.
 
 Build it from the guides, not from this summary. Both are free and linked below.
+{{< /safety >}}
 
 ### What you need
 
+{{< safety >}}
 - A hoe or shovel and a pick, a rope and pegs.
 - Manure or compost. **This is not optional; see below.**
 - For grazing land: grass seed, and an agreement in the village to keep animals out while it grows.
 - Seedlings, if you are planting trees.
 
 **The work.** Digging half-moons by hand in hard, crusted ground is heavy labor, done in the hot weeks before the rains. The Niger guide lists the labor it takes among the technique's weaknesses. The researchers who studied farmers in Zinder, Niger, describe a considerable upfront investment of labor, and the farmers there built them by hiring help or shifting work within the household. None of the sources we read gives a reliable count of the days it takes per hectare.
+{{< /safety >}}
 
 ### What to expect, and what not to expect
 
+{{< safety >}}
 **The basin alone is not enough. Manure or compost makes the harvest.** In a trial on bare, crusted land in northern Burkina Faso in 1998 and 1999, researchers led by R. Zougmoré grew sorghum in half-moons with and without added organic matter. Plots hoed in the ordinary way, with no basin and nothing added, produced no grain at all. Half-moons with nothing added produced only about 40 kg of grain per hectare. Half-moons with compost produced about 1 000 kg in the first year and 875 in the second, and with manure about 1 600 and 1 100 kg. The researchers' conclusion: holding the water is not enough on soil that has also lost its organic matter.
 
 Those harvests came with a great deal of manure: a wheelbarrow, about 35 kg, in every half-moon, which is about 14.6 metric tons a hectare by the researchers' own figure. That is far more than the one metric ton a hectare a year in the Niger build guide. Nobody we read has measured what a half-moon yields at the build guide's rate.
+{{< /safety >}}
 
 **Training made the difference to whether farmers built them.** In a large randomized study in the Zinder region of Niger, researchers Jenny Aker and Kelsey Jack worked with Niger's Ministry of the Environment in 180 villages. According to summaries of the study by NBER and J-PAL, a half-day of hands-on training raised the share of farmers who built half-moons by more than 90 percentage points compared with villages that had no training. Cash payments on top of training added nothing to that. The summaries say adoption raised farm output, and that neighbors in trained villages took up the practice too. We have not been able to read the paper itself, so we give no figures beyond these.
 
@@ -74,6 +80,7 @@ Those harvests came with a great deal of manure: a wheelbarrow, about 35 kg, in 
 
 ### When it does not work
 
+{{< safety >}}
 **On steeper ground.** The Burkina researchers describe half-moons as a technique for gently sloping land, under 3%, and their trial was on a 1% slope. The Niger guide speaks of gently to moderately sloping land.
 
 **Without manure or compost,** on soil that has lost its organic matter. The Burkina trial shows the basin alone gives almost nothing.
@@ -85,10 +92,13 @@ Those harvests came with a great deal of manure: a wheelbarrow, about 35 kg, in 
 **On grazing land, if animals get in too soon.** Grass and trees need two to three years without grazing. That depends on the whole village keeping to an agreement.
 
 **Where stones are far away.** For stone half-moons, the Niger guide says spread is limited to places with stones nearby, because carrying them is the problem.
+{{< /safety >}}
 
 ### What keeps it running
 
+{{< safety >}}
 The upkeep is every year. On cropland, the earth banks are rebuilt each year and the soil inside is hoed. On grazing and forest land, the banks are kept up and raised where water has spilled over, and after dry years the grass may have to be sown again and trees replanted. The farmer does this work with the same hand tools; no outside skill or parts are needed. In the Niger program described by WOCAT, about 60% of families built half-moons with outside material support (food for work in the 1990s, then tools and transport) and about 40% without any; those are the compiler's estimates from field visits and interviews, not a survey. On one rangeland site, the people who documented it named the risk that it would be abandoned once the project ended. Aker and Jack followed farmers for three years after training; the summaries we read do not say how many were still keeping their half-moons up by then. Nobody we read has studied what happens years after a program leaves. Still in use, years later: not measured.
+{{< /safety >}}
 
 ### Where it has been used
 
