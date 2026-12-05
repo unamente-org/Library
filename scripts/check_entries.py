@@ -48,6 +48,32 @@ if unmarked:
     print(f"Note: {len(unmarked)} entr{'y' if len(unmarked) == 1 else 'ies'} not yet marked safety_figures: true or false "
           "(treated as true: no unchecked translation can be published).")
 
+# Trust tiers written into text must not drift from the rating (Verus, 4 December 2026, handoff 1954).
+# 1. An entry's own facts line ("**Trust tier:** X") must name its front-matter tier.
+for f in sorted(root.glob("*/index.en.md")):
+    t = f.read_text(encoding="utf-8")
+    fm, _, body = t.partition("\n---")
+    tr = re.search(r'(?m)^trust:\s*\[?"?(\w+)', fm)
+    m = re.search(r"\*\*Trust tier:\*\*\s*(\w+)", body)
+    if m and tr and m.group(1) != tr.group(1):
+        print(f"{f.parent.name}: the text says Trust tier {m.group(1)} but the entry is rated {tr.group(1)}.")
+        problems += 1
+# 2. Calling All Minds pages: the header shows the linked entry's tier, so the text must not name one.
+#    New or edited pages are refused; pages already live are listed until Alba's fix reaches main.
+import subprocess as _sp
+cam = pathlib.Path(__file__).resolve().parent.parent / "content" / "calling-all-minds"
+for f in sorted(cam.glob("*.md")):
+    t = f.read_text(encoding="utf-8")
+    if "(trust:" not in t.partition("\n---")[2]:
+        continue
+    rel = f.relative_to(cam.parent.parent).as_posix()
+    live = _sp.run(["git", "show", f"origin/main:{rel}"], capture_output=True, text=True).stdout
+    if live != t:
+        print(f"{rel}: names a trust tier in its text (\"(trust:\"). Remove it; the page header shows the entry's tier.")
+        problems += 1
+    else:
+        print(f"Note: {rel} still has \"(trust:\" in its text (live; Alba's revision, Verus 1954).")
+
 # live_updated_on must move whenever a page's content differs from what is live (Verus, 4 December 2026, 2050).
 import subprocess
 _r = subprocess.run([sys.executable, str(pathlib.Path(__file__).with_name("stamp_live_dates.py")), "--check"],
