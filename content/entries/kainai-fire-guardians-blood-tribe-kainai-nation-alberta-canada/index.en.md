@@ -60,9 +60,11 @@ First Rider also teaches with a Blackfoot story about Napi and the Sun's fire. A
 
 ### What to understand, and what not to assume
 
+{{< safety >}}
 **This is living cultural property, not a blueprint.** The ceremony, the protocol and the knowledge of when and where to burn belong to Kainai and the Blackfoot Confederacy. This page describes them; it does not teach them, and nothing here is meant to be followed elsewhere.
 
 **Cultural burning is not prescribed burning.** Parks Canada itself puts it this way: "Prescribed fire is a colonial adaptation of cultural burning." Cultural burns are led by Indigenous people for cultural purposes; this entry is about that practice, not about an agency's fire program.
+{{< /safety >}}
 
 **It is young and it is a revival.** Burning had stopped on Kainai land for about three decades. The program is funded for three years, and its next phases depend on equipment and paid people. Amy Cardinal Christianson, senior fire advisor with the Indigenous Leadership Initiative, told The Narwhal that funders often assume wages in Indigenous programs can be lower, and that guardians should be paid much more.
 

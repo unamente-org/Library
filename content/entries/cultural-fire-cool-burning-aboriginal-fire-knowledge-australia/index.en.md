@@ -53,9 +53,11 @@ It is not presented as a fix brought in from outside. Oliver Costello, a Bundjal
 
 ### What to understand, and what not to assume
 
+{{< safety >}}
 **This is living cultural property, not a blueprint.** The knowledge of when and how to burn a place belongs to the Traditional Owners of that Country, and is learned on that Country with them. Living Knowledge Network is a network of many peoples and Countries, each with its own fire knowledge. It is not one central authority, and this entry does not speak for any of them.
 
 **This page describes; it does not teach.** Nothing here is meant to be followed. Burning land without the cultural connection, the reading of Country and the mentoring the practice requires is not Cultural Fire, and it is not what this entry offers.
+{{< /safety >}}
 
 **It is a revival under way.** The network describes its work as revitalizing Cultural Fire practice, and the registrar described it as re-establishing cultural burning around the country. It is being rebuilt community by community, not restored everywhere at once.
 

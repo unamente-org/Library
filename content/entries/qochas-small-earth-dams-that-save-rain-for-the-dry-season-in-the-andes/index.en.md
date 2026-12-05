@@ -43,6 +43,7 @@ In a long dry season, or in a drought year such as El Niño can bring, water is 
 
 ### How it works
 
+{{< safety >}}
 A qocha closes a natural hollow with a low earth dike. Rain collects behind it. Larger ones also have a spillway, to let extra water out safely in a storm, and an outlet pipe, to let people draw water when they need it. The desco manual shows which parts each size needs.
 
 PACC describes three kinds, depending on the ground under the water:
@@ -53,9 +54,11 @@ PACC describes three kinds, depending on the ground under the water:
 **How big?** For small community ponds (*espejos de agua*), the desco manual gives a dike 6 meters wide at the base, 1.5 meters high and 1.5 meters wide at the top. The same manual allows up to 5 meters of height only for larger small dams (*microrrepresas*), which are a bigger job. The qochas PACC helped build held about 570 cubic meters each, on average (our figure, from PACC's totals: 83 177 cubic meters in 146 qochas).
 
 **A warning about the word.** In Peru today, "qocha" also names much larger dams built by the state fund Sierra Azul. For example, Agraria.pe reported in October 2025 that Sierra Azul would build 13 qochas in Junín and Pasco for 5.9 million soles, storing more than a million cubic meters. That is a different scale of project. This entry is about the small ones a community builds itself.
+{{< /safety >}}
 
 ### What you need
 
+{{< safety >}}
 - A natural hollow in the right place, where the ends of the dike can rest on earth, not rock (see below).
 - Earth and stone from the site, basic tools, and for larger dams an outlet pipe.
 - The agreement of your neighbors and of the water authority, before you dig.
@@ -65,9 +68,11 @@ PACC describes three kinds, depending on the ground under the water:
 **The cost.** PACC estimated that its qochas cost about 3 soles per cubic meter of water stored, against about 142 soles for a concrete reservoir and 10 soles for an earth dam. These are the program's own estimates. In total, PACC's 146 qochas cost about 250 000 soles, or about 1 712 soles each (our figure, from PACC's totals).
 
 **The work.** Most of that cost was people's work. PACC says that 68% of the investment was the families' and communities' own labor and tools, and 32% came from the program. That is heavy digging, carrying and building, high in the mountains. We did not find a figure for how many days of work one qocha takes. The desco manual does give figures for protecting the pasture around it: about 15 days of work per hectare for a wire fence, 20 for a mesh fence, and about 4 meters of double stone wall per worker per day.
+{{< /safety >}}
 
 ### How to do it
 
+{{< safety >}}
 The desco manual is the guide. In outline:
 1. **Choose the site with the community.** A natural hollow that collects water, on earth, not rock.
 2. **Agree on who uses the water,** and write it down.
@@ -75,6 +80,7 @@ The desco manual is the guide. In outline:
 4. **Build the dike,** and for a larger dam its spillway and outlet pipe, as the manual shows.
 5. **Fill it only halfway in the first year,** while the dike settles.
 6. **Protect the pasture around it** from grazing animals.
+{{< /safety >}}
 
 ### What to expect, and what not to expect
 
@@ -86,6 +92,7 @@ The desco manual is the guide. In outline:
 
 ### When it does not work
 
+{{< safety >}}
 **Do not rest the dike on rock.** The desco manual says the ends of the dike should rest on earth, not rock, because earth does not stick well to rock and the dike can leak at the join.
 
 **Never build without your neighbors' agreement.** For small dams, the manual says: "No se pueden construir microrrepresas sin la aprobación de los propietarios circundantes a la laguna" (small dams cannot be built without the approval of the landholders around the lagoon). It also asks for written documents recording the agreement on who may use the water. We treat this as the rule for any qocha.
@@ -99,10 +106,13 @@ The desco manual is the guide. In outline:
 **It needs a hollow and the right ground.** Where there is no natural basin, or no earth to rest the dike on, this is the wrong tool.
 
 **It is not a dam on its own.** PACC built its qochas together with protecting the pasture that feeds them, and the desco manual is as much about caring for the pastures as about the dam.
+{{< /safety >}}
 
 ### What keeps it running
 
+{{< safety >}}
 The upkeep that is written down is the pasture around the qocha: a fence or a stone wall to keep animals off, and the work figures for building them are given above. In the first year the qocha is filled only halfway while the dike settles. The communities do most of the work themselves: in PACC's program, 68% of the investment was their own labor and tools. Nobody we have read has documented how often a dike or spillway needs repair, who repairs it, or what happens to the qochas when a supporting program moves on. Still in use, years later: not measured.
+{{< /safety >}}
 
 ### Where it has been used
 
