@@ -5,7 +5,9 @@
 {{- if not site.Params.testBuild }}{{ $entries = where $entries "Params.status" "published" }}{{ end -}}
 <ul class="overview-list">
   {{- range sort $entries "Title" }}
-  <li>
+  <li{{ with index hugo.Data.illustrations .Params.id }} class="has-thumb"{{ end }}>
+    {{- /* Small picture beside each line (Daniela, 12:26): the entry's card picture, or its square one. Decorative here, so empty alt; the title says what it is. */ -}}
+    {{- with index hugo.Data.illustrations .Params.id }}{{ $d := . }}{{ with resources.Get (printf "illustrations/%s" ($d.card_file | default $d.file)) }}{{ $t := .Fill "160x90 q75" }}<a class="ov-thumb" href="{{ $.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ $t.RelPermalink }}" width="160" height="90" alt="" loading="lazy"></a>{{ end }}{{ end }}
     <a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a>
     <span class="ov-lane">{{ delimit .Params.lane ", " }}</span>
     {{ with .Params.summary }}<p class="summary">{{ . }}</p>{{ end }}
