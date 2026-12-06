@@ -2,6 +2,18 @@
      Never on library entries. The menu leaves out the languages we have as real pages (Spanish, French, Portuguese); readers of those use the language switcher above.
      Disclaimer: Alba's longer wording, passed by Verus 12:05. PREVIEW ONLY until Daniela's yes. */ -}}
 <div class="mt-disclaimer"><p><strong>Automatic translation.</strong> A computer translated this page so you can see what is in our library. It may have mistakes. Before you build, use or try anything, read the full entry in the language it was written in.</p>
-<div class="gtranslate_wrapper"></div></div>
-<script>window.gtranslateSettings = {"default_language":"en","languages":["en","ar","am","ay","bn","zh-CN","de","gn","ha","hi","id","ig","it","km","rw","mg","ne","ny","fa","qu","ru","so","sw","ta","te","th","tr","ur","vi","yo","zu"],"wrapper_selector":".gtranslate_wrapper"}</script>
+<div class="gtranslate_wrapper"></div>
+<p class="realpages notranslate">{{ range site.Languages }}{{ if ne .Lang site.Params.defaultLang }}<a href="{{ printf "/%s/" .Lang | relURL }}" lang="{{ .Lang }}" hreflang="{{ .Lang }}">{{ index (dict "es" "Leer en español" "fr" "Lire en français" "pt" "Ler em português") .Lang | default .LanguageName }}</a> {{ end }}{{ end }}</p></div>
+{{- /* Spanish, French and Portuguese are in the menu too, but picking one opens our own pages in that language, never the machine version
+     (Daniela's point 1, 11:32; her question 12:19). */ -}}
+<script>
+document.addEventListener('change', function (e) {
+  var t = e.target;
+  if (!t || !t.classList || !t.classList.contains('gt_selector')) return;
+  var lang = (t.value || '').split('|')[1];
+  var ours = { {{ range site.Languages }}{{ if ne .Lang site.Params.defaultLang }}"{{ .Lang }}": "{{ printf "/%s/" .Lang | relURL }}",{{ end }}{{ end }} };
+  if (ours[lang]) { e.stopImmediatePropagation(); e.preventDefault(); t.value = 'en|en'; window.location.href = ours[lang]; }
+}, true);
+</script>
+<script>window.gtranslateSettings = {"default_language":"en","languages":["en","es","fr","pt","ar","am","ay","bn","zh-CN","de","gn","ha","hi","id","ig","it","km","rw","mg","ne","ny","fa","qu","ru","so","sw","ta","te","th","tr","ur","vi","yo","zu"],"wrapper_selector":".gtranslate_wrapper"}</script>
 <script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
