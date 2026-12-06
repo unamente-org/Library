@@ -19,7 +19,7 @@ safety_figures: true
 entry_date: "2026-11-28"
 documented_by: "UnaMente"
 published_on: "2026-11-28"
-live_updated_on: "2026-11-28"
+live_updated_on: "2026-12-06"
 place:
   country: "Peru"
   region: "Peruvian Andes"
@@ -70,7 +70,11 @@ PACC describes three kinds, depending on the ground under the water:
 **The work.** Most of that cost was people's work. PACC says that 68% of the investment was the families' and communities' own labor and tools, and 32% came from the program. That is heavy digging, carrying and building, high in the mountains. We did not find a figure for how many days of work one qocha takes. The desco manual does give figures for protecting the pasture around it: about 15 days of work per hectare for a wire fence, 20 for a mesh fence, and about 4 meters of double stone wall per worker per day.
 {{< /safety >}}
 
+{{< safety >}}
+
 **Water must have a safe way out.** The desco manual explains that a spillway exists to stop strong inflows from filling the dam and making it collapse. The manual describes spillways only for the larger dams, but the same thing can happen to any dike: water that goes over the top can wash it away. Before building, look at how much water the slope above can send in a heavy storm, what is below the dike, and who would be hurt if it gave way. Get advice from the water authority or from someone with technical training.
+
+{{< /safety >}}
 
 ### How to do it
 

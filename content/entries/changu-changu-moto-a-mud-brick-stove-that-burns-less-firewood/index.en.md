@@ -19,7 +19,7 @@ safety_figures: true
 entry_date: "2026-11-27"
 documented_by: "UnaMente"
 published_on: "2026-11-27"
-live_updated_on: "2026-11-28"
+live_updated_on: "2026-12-06"
 place:
   country: "Malawi"
   region: "not stated"
@@ -41,7 +41,11 @@ A three-stone fire burns a lot of wood. Ripple Africa says a three-stone fire us
 
 The fire burns inside a small mud-brick box instead of in the open, and the heat goes to two pots at once, each resting on mud pot rests (the guide makes eight in all). It is fed with small pieces of wood. The design has no chimney.
 
+{{< safety >}}
+
 **Smoke warning.** This stove burns wood indoors and has no chimney. The World Health Organization says smoke from burning wood in inefficient stoves carries fine particles and carbon monoxide, and that these cause serious illness, including pneumonia in children, lung disease, heart disease and stroke. Nobody has measured whether this stove makes kitchen air cleaner than a three-stone fire, and burning less wood does not by itself mean cleaner air. US health authorities advise never cooking or burning anything on a stove that isn't vented.
+
+{{< /safety >}}
 
 ### What you need
 
