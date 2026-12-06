@@ -243,6 +243,15 @@ floating-gardens-growing-vegetables-on-rafts-of-water-hyacinth:
   status: current
   alt: "Three long rafts made of bundled, dried water plants float on still floodwater, each tied by rope to an upright bamboo pole. Dark soil on top of each raft holds rows of leafy greens, okra and young gourds. Trees and a thatched house stand on higher ground behind."
 
+moringa-seed-settling-the-mud-out-of-water-before-you-disinfect-it:
+  file: "moringa-seed-settling-the-mud-out-of-water-before-you-disinfect-it.jpg"   # MORINGA_SEED_2026-12-06.jpg, sha256 dec2c4115c5f…bcb84b750, passed by Verus 6 December 2026 about 10:35 (under Lente's 1028), on condition the caption shows under it
+  card_file: "cards/moringa-seed-settling-the-mud-out-of-water-before-you-disinfect-it.jpg"   # MORINGA_SEED_card_2026-12-06.jpg, sha256 b165e3e9843a…bb9f78, passed the same
+  original_file: "MORINGA_SEED_2026-12-06.jpg"
+  ai_generated: true
+  status: current
+  caption: "Settled with moringa seed: clearer, but not yet safe to drink. Boil or disinfect it first."   # Verus's wording, a condition of the pass. A translated page must get caption_<lang> before it goes live, or the picture would show there without the warning.
+  alt: "On a wooden table in a dry village yard: a moringa branch with long dry seed pods, a small heap of winged moringa seeds and shelled kernels, and a mortar and pestle with crushed seed powder. Two glass jars stand side by side. One is full of muddy brown water, and in the other the mud has settled to the bottom. Behind them, a pot of water boils on a wood fire, because cleared water must still be disinfected before drinking."
+
 za-pits-bringing-dead-soil-back-to-life:
   file: "za-pits-bringing-dead-soil-back-to-life.jpg"
   card_file: "cards/za-pits-bringing-dead-soil-back-to-life.jpg"   # ZAI_PITS_card_2026-11-22c.jpg, passed by Verus 22 November 19:09; swapped in that evening
