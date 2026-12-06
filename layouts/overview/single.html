@@ -5,7 +5,7 @@
   {{ partial "mt-widget.html" . }}
   <h1>{{ .Title }}</h1>
   {{ partial "content.html" .Content }}
-  {{ partial "overview-list.html" (dict "cat" .Params.section_category) }}
+  {{ partial "overview-list.html" (dict "cat" .Params.section_category "lane" .Params.section_lane) }}
   <p class="ov-browse"><a href="{{ "/browse/" | relURL }}">Browse and filter all entries</a></p>
 </article>
 {{ end }}

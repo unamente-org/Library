@@ -10,16 +10,11 @@
   <p class="ov-browse"><a href="{{ "/browse/" | relURL }}">Browse and filter all entries</a></p>
   {{- range (site.GetPage "/overview").RegularPages.ByWeight }}
   <section class="ov-section">
-    <h2><a href="{{ .RelPermalink }}">{{ .Params.section_category }}</a></h2>
+    <h2><a href="{{ .RelPermalink }}">{{ .Params.section_name | default .Params.section_category }}</a></h2>
     {{ partial "content.html" .Content }}
-    {{ partial "overview-list.html" (dict "cat" .Params.section_category) }}
+    {{ partial "overview-list.html" (dict "cat" .Params.section_category "lane" .Params.section_lane) }}
   </section>
   {{- end }}
-  <section class="ov-section">
-    <h2>Not yet in a section</h2>
-    <p class="testnote">Preview only: these live entries have no section yet. Alba is giving them one.</p>
-    {{ partial "overview-list.html" (dict "uncategorised" true) }}
-  </section>
 </article>
 {{- else }}
 {{- /* The home page is the Solutions & Stories section, headed like the other two sections (Daniela, 23 November 2026). */ -}}

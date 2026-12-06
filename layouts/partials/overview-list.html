@@ -1,6 +1,7 @@
 {{- /* One section's entries for the overview pages: title, lane, card summary, link, and the safety marker (Verus, 6 December 2026).
      Built only from the entries themselves, so it never drifts from them. Call with (dict "cat" "Water"). */ -}}
 {{- $entries := where (where site.RegularPages "Section" "entries") "Params.category" "intersect" (slice .cat) -}}
+{{- if .lane }}{{ $entries = where (where site.RegularPages "Section" "entries") "Params.lane" "intersect" (slice .lane) }}{{ end -}}
 {{- if .uncategorised }}{{ $entries = slice }}{{ range where site.RegularPages "Section" "entries" }}{{ if not .Params.category }}{{ $entries = $entries | append . }}{{ end }}{{ end }}{{ end -}}
 {{- if not site.Params.testBuild }}{{ $entries = where $entries "Params.status" "published" }}{{ end -}}
 <ul class="overview-list">

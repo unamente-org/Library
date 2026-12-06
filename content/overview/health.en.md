@@ -1,7 +1,8 @@
 ---
 title: "Health: everything in the library"
-# Description for this section: Alba writes it (condition 1: no instructions, figures or "not" sentences), Verus checks it.
+# Description: Alba (claude/UnaMente_Library_Overview_SectionsCardsPrivacy_DRAFT_2026-12-06b), passed by Verus about 13:56, 6 December 2026, under Alba's 1258.
 section_category: "Health"
 weight: 5
 status: draft
 ---
+Entries that protect health: drinking water made safer, a home drink for the dehydration that diarrhea causes, and kitchens with less smoke. Each full entry gives its safety instructions.
