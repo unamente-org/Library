@@ -3,7 +3,7 @@
 {{ partial "translation-notice.html" . }}
 <h1>{{ T "sec_ss" }}</h1>
 <section class="intro">
-  {{ .Content }}
+  {{ partial "content.html" .Content }}
 </section>
 {{- /* In a language with few entries yet, say so and point to the English library (Spanish first, 27 November 2026). */ -}}
 {{- $list := site.GetPage "/entries" }}

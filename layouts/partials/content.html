@@ -1,0 +1,5 @@
+{{- /* Page text, with one typography repair (Cimiento, 5 December 2026, Umbral 1633):
+       Hugo's typographer turns an opening single quote before a letter n into a closing one
+       ("copes 'not well'" became "copes ’not well’"). A closing quote straight after a space,
+       an opening bracket or an opening tag (never a closing tag: "desco’s"), and before a letter, is always an opening one. */ -}}
+{{- replaceRE `(\s|\(|<[a-z][^>]*>)&rsquo;([A-Za-z])` "${1}&lsquo;${2}" . | safeHTML -}}
