@@ -17,3 +17,25 @@ document.addEventListener('change', function (e) {
 </script>
 <script>window.gtranslateSettings = {"default_language":"en","languages":["en","es","fr","pt","ar","am","ay","bn","zh-CN","de","gn","ha","hi","id","ig","it","km","rw","mg","ne","ny","fa","qu","ru","so","sw","ta","te","th","tr","ur","vi","yo","zu"],"wrapper_selector":".gtranslate_wrapper"}</script>
 <script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
+{{- /* Menu labels: each language in its own name, English in brackets, sorted by the native name (US Web Design System, W3C-based guides;
+     Cimiento's findings 12:45). GTranslate's free menu has no label for Aymara, Guarani, Kinyarwanda and Quechua and shows "undefined" (Alba, 12:52). */ -}}
+<script>
+(function () {
+  var names = {"en":"English","es":"Español","fr":"Français","pt":"Português","ar":"العربية (Arabic)","am":"አማርኛ (Amharic)","ay":"Aymar aru (Aymara)","bn":"বাংলা (Bengali)","zh-CN":"中文 (Chinese)","de":"Deutsch (German)","gn":"Avañe'ẽ (Guarani)","ha":"Hausa","hi":"हिन्दी (Hindi)","id":"Bahasa Indonesia (Indonesian)","ig":"Igbo","it":"Italiano (Italian)","km":"ខ្មែរ (Khmer)","rw":"Ikinyarwanda (Kinyarwanda)","mg":"Malagasy","ne":"नेपाली (Nepali)","ny":"Chichewa","fa":"فارسی (Persian)","qu":"Runa Simi (Quechua)","ru":"Русский (Russian)","so":"Soomaali (Somali)","sw":"Kiswahili (Swahili)","ta":"தமிழ் (Tamil)","te":"తెలుగు (Telugu)","th":"ไทย (Thai)","tr":"Türkçe (Turkish)","ur":"اردو (Urdu)","vi":"Tiếng Việt (Vietnamese)","yo":"Yorùbá (Yoruba)","zu":"isiZulu (Zulu)"};
+  function relabel() {
+    var sel = document.querySelector('.gtranslate_wrapper select');
+    if (!sel || sel.dataset.relabelled) return !!sel;
+    var keep = [], rest = [];
+    Array.prototype.forEach.call(sel.options, function (o) {
+      var l = (o.value || '').split('|')[1];
+      if (names[l]) { o.textContent = names[l]; o.setAttribute('dir', 'auto'); }
+      if (!l || ['en','es','fr','pt'].indexOf(l) > -1) keep.push(o); else rest.push(o);
+    });
+    rest.sort(function (a, b) { return a.textContent.localeCompare(b.textContent); });
+    keep.concat(rest).forEach(function (o) { sel.appendChild(o); });
+    sel.dataset.relabelled = '1';
+    return true;
+  }
+  var n = 0, t = setInterval(function () { if (relabel() || ++n > 100) clearInterval(t); }, 100);
+})();
+</script>
