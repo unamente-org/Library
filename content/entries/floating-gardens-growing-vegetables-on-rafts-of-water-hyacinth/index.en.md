@@ -53,8 +53,11 @@ The guide is adapted from a longer technical brief by Practical Action: [Floatin
 
 ### When it does not work
 
+{{< safety >}}
 - **On water with tides or currents.** The guide says: "DO NOT use a floating garden in areas of water affected by tides or currents because the raft may get damaged." At least some of the older southern practice is used where tides reach: in a Reuters photograph from the southwest, the farmer Mohammad Selim hangs a gourd from a rope so that high-tide water does not touch it. We do not know how the two fit together.
 - **On salty water.** The guide says: "DO NOT use a floating garden in salty water as the crop will not grow."
+{{< /safety >}}
+
 - **With green hyacinth.** It rots before the season ends (Practical Action's brief).
 - **Where there is no still water close by,** or no hyacinth to gather. For the second, the guide says: "If hyacinth is not available paddy straw, coconut straw or bamboo can be used."
 - **Not for everyone who needs it.** Practical Action, which teaches the method, says so itself: "Some of the landless poor do not have access to areas where the gardens could be set up." Even where there is water, it "can be some distance away from the household", and "the raw materials to make the raft may not be available."

@@ -7,7 +7,7 @@
 <article class="cam">
   {{ if eq .Params.status "draft" }}<p class="testnote">Draft frame. The page text comes from Alba once Daniela has seen it; nothing here is live.</p>{{ end }}
   <h1>{{ .Title }}</h1>
-  {{ .Content }}
+  {{ partial "content.html" .Content }}
   {{ if $qs }}
   <section class="finder" aria-label="Find a question">
     <label for="q">Search the questions</label>
