@@ -183,3 +183,6 @@ p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 .overview-list li{border-bottom:1px solid #ddd;padding:.6rem 0}
 .ov-lane{font-size:.8rem;color:#555;margin-left:.5rem}
 .ov-safety{font-weight:600;color:#9a3412;margin:.2rem 0 0}
+.ov-section{margin-top:2rem}
+.ov-browse{margin:.5rem 0 1rem}
+.gtranslate_wrapper{margin-top:.4rem}

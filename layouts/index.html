@@ -1,4 +1,27 @@
 {{ define "main" }}
+{{- /* PREVIEW ONLY (Daniela, 12:05, 6 December 2026): in English the front door is the section overview,
+     each section with its description and its entries; the old front page lives at /browse/. Other languages keep the old page. */ -}}
+{{- if eq site.Language.Lang site.Params.defaultLang }}
+<article class="overview">
+  <p class="testnote">Preview only: not live.</p>
+  {{ partial "mt-widget.html" . }}
+  <h1>{{ site.Title }}</h1>
+  <section class="intro">{{ partial "content.html" .Content }}</section>
+  <p class="ov-browse"><a href="{{ "/browse/" | relURL }}">Browse and filter all entries</a></p>
+  {{- range (site.GetPage "/overview").RegularPages.ByWeight }}
+  <section class="ov-section">
+    <h2><a href="{{ .RelPermalink }}">{{ .Params.section_category }}</a></h2>
+    {{ partial "content.html" .Content }}
+    {{ partial "overview-list.html" (dict "cat" .Params.section_category) }}
+  </section>
+  {{- end }}
+  <section class="ov-section">
+    <h2>Not yet in a section</h2>
+    <p class="testnote">Preview only: these live entries have no section yet. Alba is giving them one.</p>
+    {{ partial "overview-list.html" (dict "uncategorised" true) }}
+  </section>
+</article>
+{{- else }}
 {{- /* The home page is the Solutions & Stories section, headed like the other two sections (Daniela, 23 November 2026). */ -}}
 {{ partial "translation-notice.html" . }}
 <h1>{{ T "sec_ss" }}</h1>
@@ -13,4 +36,5 @@
 {{ with $list }}{{ if .RegularPages }}
   {{ partial "entry-list.html" . }}
 {{ end }}{{ end }}
+{{- end }}
 {{ end }}

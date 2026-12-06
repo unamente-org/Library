@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{- /* PREVIEW ONLY: the old library front page (Solutions & Stories with search and filters), kept as "Browse and filter all entries". */ -}}
+<p class="ov-browse"><a href="{{ "/" | relURL }}">← The library by section</a></p>
+<h1>{{ T "sec_ss" }}</h1>
+<section class="intro">
+  {{ partial "content.html" site.Home.Content }}
+</section>
+{{ with site.GetPage "/entries" }}{{ if .RegularPages }}
+  {{ partial "entry-list.html" . }}
+{{ end }}{{ end }}
+{{ end }}
