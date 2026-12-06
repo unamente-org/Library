@@ -79,6 +79,7 @@ a{color:var(--accent)}
 .hero{max-width:520px;margin:6px 0 14px}
 .hero img{width:100%;height:auto;border-radius:10px;display:block}
 .hero figcaption{font-size:.8rem;color:#666;margin-top:4px}
+.hero .pic-caption{font-size:.9rem;color:#333}
 
 /* Lane 2, Preserved Knowledge: burnt orange, as in the 22 October prototype (protocol rule 8: unmistakable). */
 .card.lane2 a{border-left-color:var(--l2);background:linear-gradient(var(--l2-soft),var(--l2-soft)) top/100% 4px no-repeat,var(--card)}

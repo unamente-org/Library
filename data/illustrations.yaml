@@ -8,6 +8,8 @@
 #   status: current, or due-to-change with the reason
 #   alt: description for readers who cannot see the picture (Lente, 19 November 2026, copied unchanged)
 #   card_file: optional 16:9 version for the library cards (Lente, after Verus passes it); the square file stays on the entry page
+#   caption: optional one-line caption, shown on the English entry page above the AI line (Alba's yes, Puente's go for new entries, 6 December 2026).
+#            Word for word from the latest passed draft; Verus has the last word. Translated pages show caption_fr / caption_pt only if set, else no caption.
 
 fog-nets-drinking-water-from-mist:
   file: "fog-nets-drinking-water-from-mist.jpg"
