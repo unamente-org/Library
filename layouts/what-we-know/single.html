@@ -18,7 +18,7 @@
   <script>(function(){var p=document.querySelector('.wwk-stale');if(p&&new Date(p.dataset.reviewBy+'T23:59:59')<new Date()){p.hidden=false;}})();</script>
   {{ end }}
 
-  {{ .Content }}
+  {{ partial "content.html" .Content }}
 
   {{- $rel := slice }}{{ range (.Params.related | default slice) }}{{ with where (where site.RegularPages "Section" "entries") "Params.id" . }}{{ with index . 0 }}{{ if or site.Params.testBuild (eq .Params.status "published") }}{{ $rel = $rel | append . }}{{ end }}{{ end }}{{ end }}{{ end }}
   {{- with $rel }}
