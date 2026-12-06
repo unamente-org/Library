@@ -1,9 +1,9 @@
 {{- /* Machine-translation widget (GTranslate, free), only on overview pages (Daniela 11:38 and 12:05, 6 December 2026; Verus's conditions under Ducky's handoff 2026-12-06_1132).
      Never on library entries. The menu leaves out the languages we have as real pages (Spanish, French, Portuguese); readers of those use the language switcher above.
      Disclaimer: Alba's longer wording, passed by Verus 12:05. PREVIEW ONLY until Daniela's yes. */ -}}
+<p class="realpages realpages-top notranslate">{{ range site.Languages }}{{ if ne .Lang site.Params.defaultLang }}<a href="{{ printf "/%s/" .Lang | relURL }}" lang="{{ .Lang }}" hreflang="{{ .Lang }}">{{ index (dict "es" "Leer en español" "fr" "Lire en français" "pt" "Ler em português") .Lang | default .LanguageName }}</a> {{ end }}{{ end }}</p>
 <div class="mt-disclaimer"><p><strong>Automatic translation.</strong> A computer translated this page so you can see what is in our library. It may have mistakes. Before you build, use or try anything, read the full entry in the language it was written in.</p>
-<div class="gtranslate_wrapper"></div>
-<p class="realpages notranslate">{{ range site.Languages }}{{ if ne .Lang site.Params.defaultLang }}<a href="{{ printf "/%s/" .Lang | relURL }}" lang="{{ .Lang }}" hreflang="{{ .Lang }}">{{ index (dict "es" "Leer en español" "fr" "Lire en français" "pt" "Ler em português") .Lang | default .LanguageName }}</a> {{ end }}{{ end }}</p></div>
+<div class="gtranslate_wrapper"></div></div>
 {{- /* Spanish, French and Portuguese are in the menu too, but picking one opens our own pages in that language, never the machine version
      (Daniela's point 1, 11:32; her question 12:19). */ -}}
 <script>

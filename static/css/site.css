@@ -193,3 +193,4 @@ p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 .ov-thumb{grid-row:1 / span 4}
 .ov-thumb img{display:block;width:160px;height:90px;object-fit:cover;border-radius:4px}
 @media (max-width:480px){.overview-list li.has-thumb{grid-template-columns:96px 1fr}.ov-thumb img{width:96px;height:54px}}
+.realpages-top{margin:0 0 .6rem;padding:.4rem 0;border-bottom:1px solid #ddd}
