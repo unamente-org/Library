@@ -41,6 +41,8 @@ A three-stone fire burns a lot of wood. Ripple Africa says a three-stone fire us
 
 The fire burns inside a small mud-brick box instead of in the open, and the heat goes to two pots at once, each resting on mud pot rests (the guide makes eight in all). It is fed with small pieces of wood. The design has no chimney.
 
+**Smoke warning.** This stove burns wood indoors and has no chimney. The World Health Organization says smoke from burning wood in inefficient stoves carries fine particles and carbon monoxide, and that these cause serious illness, including pneumonia in children, lung disease, heart disease and stroke. Nobody has measured whether this stove makes kitchen air cleaner than a three-stone fire, and burning less wood does not by itself mean cleaner air. US health authorities advise never cooking or burning anything on a stove that isn't vented.
+
 ### What you need
 
 - 26 small bricks, burnt or unburnt. The guide says to make 30, and gives the ideal size as 22.5 × 11 × 6.5 cm.
@@ -52,7 +54,7 @@ The fire burns inside a small mud-brick box instead of in the open, and the heat
 
 ### How to do it
 
-Follow Ripple Africa's free Step-by-Step Guide, linked below. Ripple Africa says anyone can build one and encourages people to copy the design. In outline: make and dry the bricks, mix the mortar, prepare the place, build the stove, plaster mud around the outside, make the pot rests (the guide says each should be the size of a Coke bottle), and let it dry.
+Follow Ripple Africa's free Step-by-Step Guide, linked below. Read the smoke warning above first: the guide builds the stove indoors, with no chimney. Ripple Africa says anyone can build one and encourages people to copy the design. In outline: make and dry the bricks, mix the mortar, prepare the place, build the stove, plaster mud around the outside, make the pot rests (the guide says each should be the size of a Coke bottle), and let it dry.
 
 ### What to expect, and what not to expect
 
@@ -76,7 +78,7 @@ Nothing here has been measured. These limits come from the design, not from evid
 
 **Repairs.** Between those, Ripple Africa says the stove "can be easily repaired by householders when broken", and that householders are taught to care for, repair and even replace their stoves. There are no bought parts.
 
-**People stop using it if nobody follows up.** Ripple Africa says that when it first expanded quickly, some households stopped using their stoves a few months after they were built. Often the cause was simple: the large branches used on an open fire are too big for this stove. Getting the stoves back in use took several follow-up visits. Its coordinators now return to each household several times over two years, and it says: "We measure not just the number of stoves built, but the number of stoves still in use." It publishes no count of stoves found broken or out of use. Nobody has studied what happens after the visits stop. Still in use, years later: not measured.
+**Some households stopped using it, until follow-up visits.** Ripple Africa says that when it first expanded quickly, some households stopped using their stoves a few months after they were built. Often the cause was simple: the large branches used on an open fire are too big for this stove. Getting the stoves back in use took several follow-up visits. Its coordinators now return to each household several times over two years, and it says: "We measure not just the number of stoves built, but the number of stoves still in use." It publishes no count of stoves found broken or out of use. Nobody has studied what happens after the visits stop. Still in use, years later: not measured.
 
 ### Where it has been used
 
@@ -93,5 +95,7 @@ Ripple Africa publishes its build guide free and invites people to copy the desi
 1. Ripple Africa, "Fuel-efficient cookstoves in Malawi, Africa" (read 20 and 26 November 2026; the design's origin, "one hour to make", the repairs and the households that stopped are in the sections under "Further information", which open when clicked): <https://rippleafrica.org/fuel-efficient-cookstoves-in-malawi-africa/> (archived: <https://web.archive.org/web/20261126184614/https://rippleafrica.org/fuel-efficient-cookstoves-in-malawi-africa/>) — the design, its origin, the wood figures, the scale, the monitoring and the follow-up visits.
 2. Ripple Africa, *Changu Changu Moto Step-by-Step Guide* (January 2022): <https://rippleafrica.org/wp-content/uploads/2022/07/Changu-Changu-Moto-step-by-step-guide-Jan-2022.pdf> (archived: <https://web.archive.org/web/20261119192127/https://rippleafrica.org/wp-content/uploads/2022/07/Changu-Changu-Moto-step-by-step-guide-Jan-2022.pdf>) — how to build it, the sizes and quantities, and the upkeep.
 3. Gift Chimulu, Dan Ndalowa and Edward Missanjo, "The Impact of Improved Cooking Stove on Sustainable Forest Utilization in Nkhatabay, Malawi", *Journal of Basic and Applied Research International* 10(3): 127–130, 2015 (International Knowledge Press; published 13 July 2015): <https://ikprress.org/index.php/JOBARI/article/view/3502/3284> — wood weighed in 100 households after the stove was built; the "before" figure is from Ripple Africa's records.
+4. World Health Organization, "WHO sets benchmarks to reduce health damage from indoor air pollution", news release, 12 November 2014: <https://www.who.int/news/item/12-11-2014-who-sets-benchmarks-to-reduce-health-damage-from-indoor-air-pollution> (archived 26 January 2026: <https://web.archive.org/web/20260126235540/https://www.who.int/news/item/12-11-2014-who-sets-benchmarks-to-reduce-health-damage-from-indoor-air-pollution>) — fine particles and carbon monoxide from burning wood in inefficient stoves, and the illnesses they cause.
+5. Centers for Disease Control and Prevention (CDC), "Carbon Monoxide Poisoning Basics": <https://www.cdc.gov/carbon-monoxide/about/index.html> (archived 2 December 2026: <https://web.archive.org/web/20261202193720/https://www.cdc.gov/carbon-monoxide/about/index.html>) — "Don't cook or burn anything on a stove or fireplace that isn't vented."
 
 *UnaMente — Minds everywhere, solutions for everyone.*

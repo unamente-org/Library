@@ -44,7 +44,7 @@ In a long dry season, or in a drought year such as El Niño can bring, water is 
 ### How it works
 
 {{< safety >}}
-A qocha closes a natural hollow with a low earth dike. Rain collects behind it. Larger ones also have a spillway, to let extra water out safely in a storm, and an outlet pipe, to let people draw water when they need it. The desco manual shows which parts each size needs.
+A qocha closes a natural hollow with a low earth dike. Rain collects behind it. Larger ones also have a spillway, to let extra water out safely in a storm, and an outlet pipe, to let people draw water when they need it. The desco manual explains why the spillway matters: it stops strong inflows from filling the dam completely and making it collapse ("Evita que los fuertes ingresos de agua llenen totalmente la estructura y provoquen su colapso"). The manual shows which parts each size needs, and gives spillways only to the larger dams. But in our reading, a small dike can be washed away the same way, so a small qocha needs a planned way for extra water to leave too.
 
 PACC describes three kinds, depending on the ground under the water:
 - some let the water soak into the ground ("siembra de agua", sowing water);
@@ -69,6 +69,8 @@ PACC describes three kinds, depending on the ground under the water:
 
 **The work.** Most of that cost was people's work. PACC says that 68% of the investment was the families' and communities' own labor and tools, and 32% came from the program. That is heavy digging, carrying and building, high in the mountains. We did not find a figure for how many days of work one qocha takes. The desco manual does give figures for protecting the pasture around it: about 15 days of work per hectare for a wire fence, 20 for a mesh fence, and about 4 meters of double stone wall per worker per day.
 {{< /safety >}}
+
+**Water must have a safe way out.** The desco manual explains that a spillway exists to stop strong inflows from filling the dam and making it collapse. The manual describes spillways only for the larger dams, but the same thing can happen to any dike: water that goes over the top can wash it away. Before building, look at how much water the slope above can send in a heavy storm, what is below the dike, and who would be hurt if it gave way. Get advice from the water authority or from someone with technical training.
 
 ### How to do it
 
@@ -103,6 +105,8 @@ The desco manual is the guide. In outline:
 
 **Do not fill it all at once.** For small dams, the manual says to fill only to half of capacity in the first year, while the earth settles.
 
+**Not drinking water as it is.** Water stored in a qocha, or from springs below it, can carry germs from animals and soil. Treat it before people drink it: see our entries on [SODIS](https://library.unamente.org/library/sodis-disinfecting-drinking-water-with-a-clear-bottle-and-sunshine/) and the [biosand filter](https://library.unamente.org/library/biosand-filter-cleaner-drinking-water-from-sand-gravel-and-a-living-layer/), and read their limits.
+
 **It needs a hollow and the right ground.** Where there is no natural basin, or no earth to rest the dike on, this is the wrong tool.
 
 **It is not a dam on its own.** PACC built its qochas together with protecting the pasture that feeds them, and the desco manual is as much about caring for the pastures as about the dam.
@@ -111,7 +115,7 @@ The desco manual is the guide. In outline:
 ### What keeps it running
 
 {{< safety >}}
-The upkeep that is written down is the pasture around the qocha: a fence or a stone wall to keep animals off, and the work figures for building them are given above. In the first year the qocha is filled only halfway while the dike settles. The communities do most of the work themselves: in PACC's program, 68% of the investment was their own labor and tools. Nobody we have read has documented how often a dike or spillway needs repair, who repairs it, or what happens to the qochas when a supporting program moves on. Still in use, years later: not measured.
+The upkeep that is written down is the pasture around the qocha: a fence or a stone wall to keep animals off, and the work figures for building them are given above. In the first year the qocha is filled only halfway while the dike settles. The communities do most of the work themselves: in PACC's program, 68% of the investment was their own labor and tools. For the dams themselves, the desco manual lists three tasks: clean the sediment trap once the stored water has been used ("Luego de utilizarse toda el agua almacenada, debe realizarse la limpieza de la trampa de sedimentos"); check the stone facing on the inside slope and fill any eroded spots; and keep a constant check on the outlet valve. What nobody we have read has documented is how often a dike or spillway needs repair, who does the work, or what happens to the qochas when a supporting program moves on. Still in use, years later: not measured.
 {{< /safety >}}
 
 ### Where it has been used
