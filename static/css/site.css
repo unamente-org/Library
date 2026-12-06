@@ -177,3 +177,9 @@ a[data-p]::after{content:" (" attr(data-p) ")";font-size:8.5pt;word-break:break-
 h1,h2,h3{break-after:avoid;page-break-after:avoid}
 p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 }
+/* Section overview pages (preview only, 6 December 2026) */
+.mt-disclaimer{border:2px solid #b45309;background:#fff7ed;padding:8px 12px;margin:0 0 1rem;border-radius:4px}
+.overview-list{list-style:none;padding:0}
+.overview-list li{border-bottom:1px solid #ddd;padding:.6rem 0}
+.ov-lane{font-size:.8rem;color:#555;margin-left:.5rem}
+.ov-safety{font-weight:600;color:#9a3412;margin:.2rem 0 0}

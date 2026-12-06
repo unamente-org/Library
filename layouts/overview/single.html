@@ -1,0 +1,25 @@
+{{ define "main" }}
+{{- /* Section overview page (Daniela 6 December 2026; Verus's five conditions under handoff 2026-12-06_1132).
+     Built only from each entry's title, lane, card summary and link, so it never drifts from the entries.
+     No figures or instructions are written here by hand. An entry with safety boxes gets the plain marker instead. */ -}}
+{{- $cat := .Params.section_category -}}
+{{- $entries := where (where site.RegularPages "Section" "entries") "Params.category" "intersect" (slice $cat) -}}
+{{- if not site.Params.testBuild }}{{ $entries = where $entries "Params.status" "published" }}{{ end -}}
+<article class="overview">
+  {{ if ne .Params.status "published" }}<p class="testnote">Preview only: not live. The disclaimer wording is Alba's draft, waiting for Verus.</p>{{ end }}
+  <div class="mt-disclaimer"><p><strong>Automatic translation.</strong> A computer translated this page so you can see what is in our library. It may have mistakes. Before you build, use or try anything, read the full entry in the language it was written in.</p></div>
+  <h1>{{ .Title }}</h1>
+  {{ partial "content.html" .Content }}
+  <ul class="overview-list">
+    {{- range $entries.ByTitle }}
+    <li>
+      <a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a>
+      <span class="ov-lane">{{ delimit .Params.lane ", " }}</span>
+      {{ with .Params.summary }}<p class="summary">{{ . }}</p>{{ end }}
+      {{- if strings.Contains .RawContent "{{< safety >}}" }}<p class="ov-safety">Includes safety instructions: read the full page before trying this.</p>{{ end }}
+    </li>
+    {{- end }}
+  </ul>
+  <p class="ov-count">{{ len $entries }} entries.</p>
+</article>
+{{ end }}
