@@ -31,7 +31,11 @@ sources: []   # the entry's Sources list is in the body
 
 In rural Sudan, village women who collect their water from the River Nile put powdered moringa seed in a small cloth bag with a thread attached, and swirl it around in the muddy water. The mud clumps together and sinks, and the clear water is poured off and boiled before it is drunk. That is how a technical brief from the UK's WEDC describes the practice. In the 1980s the researcher Samia al Azharia Jahn studied and wrote about moringa seed as a water clarifier, and since then many groups have tested and taught it.
 
+{{< safety >}}
+
 **One thing comes first, because getting it wrong can make people ill: moringa clears water. It does not make water safe to drink.** It is the first of two steps.
+
+{{< /safety >}}
 
 ### The problem it solves
 
@@ -49,7 +53,14 @@ The free guides to follow are ECHO's [Moringa Water Treatment](https://echocommu
 4. **Strain it** through a fine cloth into the water you want to treat.
 5. **Stir fast** for at least a minute, then slowly for 5 to 10 minutes.
 6. **Leave it completely still** for at least one to two hours, until the clumps have sunk. Then carefully pour off the clear water from the top, leaving the sludge behind.
+
+{{< safety >}}
+
 7. **Disinfect the cleared water.** Boil it, use the sun ([SODIS](https://library.unamente.org/library/sodis-disinfecting-drinking-water-with-a-clear-bottle-and-sunshine/)), or use chlorine following the instructions for the product you have. Do not drink it without this step.
+
+{{< /safety >}}
+
+{{< safety >}}
 
 **How much seed.** It depends on how muddy the water is. ECHO's table:
 
@@ -62,7 +73,13 @@ The free guides to follow are ECHO's [Moringa Water Treatment](https://echocommu
 
 *NTU is a measure of cloudiness.* WEDC's brief gives the same idea as 10 to 200 mg of seed per liter, more for muddier water, and calls its figures "a guide only". Test in a jar first: too little leaves the water cloudy.
 
+{{< /safety >}}
+
+{{< safety >}}
+
 **Make it fresh.** Make a new seed solution each time (ECHO). WEDC says fresh solutions "should be prepared every eight hours". Follow the stirring times closely: ECHO warns that germs can start growing again if the stirring-and-clumping stage takes too long. Disinfect the cleared water and use it the same day; that is our cautious reading of both guides.
+
+{{< /safety >}}
 
 ### What you need
 
@@ -75,7 +92,11 @@ The free guides to follow are ECHO's [Moringa Water Treatment](https://echocommu
 
 ### What to expect, and what not to expect
 
+{{< safety >}}
+
 **Not a disinfectant.** ECHO's guide says that "Moringa treatment does not remove 100% of water pathogens", and that the cleared water "can then be filtered or sterilized to make it completely safe for drinking". WEDC's description of the Sudanese practice ends with the water being boiled before it is drunk. Clear water can still make you ill.
+
+{{< /safety >}}
 
 **It clears muddy water well.** In February 1994, researchers from the University of Leicester ran a whole water treatment works in Thyolo, southern Malawi, on moringa seed alone as the coagulant. River water coming in at 270 to 380 NTU came out consistently below 4 NTU. That works also filtered and chlorinated the water, as any public supply would.
 
@@ -83,11 +104,15 @@ The free guides to follow are ECHO's [Moringa Water Treatment](https://echocommu
 
 ### When it does not work
 
+{{< safety >}}
+
 **If you skip disinfection.** This is the most important limit. Cleared water is not safe water.
 
 **If the stirring-and-clumping stage drags on.** ECHO warns that germs can start growing again if that stage takes too long, so follow the stirring times closely. Make the solution fresh, and use the cleared and disinfected water the same day.
 
 **If the sludge gets back in.** Pour off only the clear water from the top, without stirring up the bottom.
+
+{{< /safety >}}
 
 **If the water is only slightly cloudy.** An ECHO note on moringa in emergencies says the seeds are less effective on water with a low level of cloudiness.
 
