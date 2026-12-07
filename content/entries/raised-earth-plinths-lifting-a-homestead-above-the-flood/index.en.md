@@ -18,7 +18,7 @@ safety_figures: true
 entry_date: "2026-12-05"
 documented_by: "UnaMente"
 published_on: "2026-12-05"
-live_updated_on: "2026-12-05"
+live_updated_on: "2026-12-06"
 place:
   country: "Bangladesh"
   region: "river islands (chars) of the Jamuna, Brahmaputra and Teesta, in the north"
