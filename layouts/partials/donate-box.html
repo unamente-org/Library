@@ -1,0 +1,10 @@
+{{- /* Year-end donate box at the end of each entry, before Sources (Verus, handoff 2026-12-07_0555, task 3).
+     Calm, never inside a safety box, never above the content. Words: Alba, 7 December 2026 (English and Castellano only;
+     no machine-translated wording, so French and Portuguese pages show nothing until a human translation exists).
+     "notranslate" keeps the translation widget off the button: the donation flow stays untranslated (overview condition 5).
+     Switch off after 31 December: set donateBox = false in hugo.toml. */ -}}
+{{- if and site.Params.donateBox (in (slice "en" "es") site.Language.Lang) }}
+<aside class="donate-box notranslate" translate="no">
+  <p>{{ T "donate_box_line" }} <a class="donate-btn" href="{{ site.Params.mainSite }}/donate">{{ T "donate_box_button" }}</a></p>
+</aside>
+{{- end }}

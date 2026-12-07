@@ -41,7 +41,12 @@
   {{ end }}
 
   {{- /* Spec sections 2 to 9 are the body, in the spec's order and under the spec's own headings. */ -}}
-  {{ partial "content.html" .Content }}
+  {{- /* Year-end donate box goes just before the entry's own Sources heading or "Sources:" line
+       (every entry has exactly one, checked 7 December 2026); if a page has none, it goes before the Sources list below. */ -}}
+  {{- $box := partial "donate-box.html" . | string }}{{ $c := .Content }}{{ $placed := false }}
+  {{- $srcRE := `(<h[2-4] id="(?:sources|fuentes)"|<p>(?:<em>|<strong>)?(?:Sources|Fuentes)\b)` }}
+  {{- if and (trim $box " \n") (findRE $srcRE $c 1) }}{{ $c = replaceRE $srcRE (printf "%s\n${1}" $box) $c 1 }}{{ $placed = true }}{{ end }}
+  {{ partial "content.html" $c }}
   {{- /* Related entries (Verus 0945, 23 November 2026): companion traditions, linked but never presented as one practice. Ids in related:. */ -}}
   {{- $rel := slice }}{{ range (.Params.related | default slice) }}{{ with where (where site.RegularPages "Section" "entries") "Params.id" . }}{{ with index . 0 }}{{ if or site.Params.testBuild (eq .Params.status "published") }}{{ $rel = $rel | append . }}{{ end }}{{ end }}{{ end }}{{ end }}
   {{- with $rel }}
@@ -70,6 +75,9 @@
 
   {{- /* Calling All Minds questions about this entry, if any. */ -}}
   {{ partial "open-questions.html" . }}
+
+  {{- /* Year-end donate box fallback, for a page with no Sources marker in its text. */ -}}
+  {{ if not $placed }}{{ $box | safeHTML }}{{ end }}
 
   {{- /* Spec section 10: sources, each with live and archived links where held. */ -}}
   {{ partial "sources.html" . }}

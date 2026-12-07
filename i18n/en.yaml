@@ -83,3 +83,6 @@ tn_unchecked_text: "A person has not yet compared this page with the English ori
 tn_made_from: "Made from the English version of"
 tn_original: "Read the English original"
 ai_caption: "Illustration (AI-generated)"
+# Year-end donate box (Alba, 7 December 2026; Verus list check pending)
+donate_box_line: "Found this useful? Help keep the library lights on."
+donate_box_button: "Make a Donation"
