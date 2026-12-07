@@ -114,3 +114,6 @@ v_Custodians' own published material: "Material publicado por los propios guardi
 v_Confirmed by the custodians: "Confirmado por los guardianes"
 v_Others' published accounts: "Relatos publicados por otros"
 ai_caption: "Ilustración (generada con IA)"
+# Recuadro de donación de fin de año (Alba, 7 diciembre 2026; revisión de Verus pendiente; Daniela revisa el castellano)
+donate_box_line: "¿Le resultó útil? Ayude a mantener encendidas las luces de la biblioteca."
+donate_box_button: "Hacer una donación"

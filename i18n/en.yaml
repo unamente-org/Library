@@ -92,3 +92,6 @@ wwk_summarized_by: "Summarized by"
 wwk_stale: "Our search for this page is more than a year old."
 wwk_changes: "Changes to this page"
 wwk_none_yet: "No pages yet. The first one is being researched and checked."
+# Year-end donate box (Alba, 7 December 2026; Verus list check pending)
+donate_box_line: "Found this useful? Help keep the library lights on."
+donate_box_button: "Make a Donation"

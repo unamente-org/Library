@@ -194,3 +194,8 @@ p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 .ov-thumb img{display:block;width:160px;height:90px;object-fit:cover;border-radius:4px}
 @media (max-width:480px){.overview-list li.has-thumb{grid-template-columns:96px 1fr}.ov-thumb img{width:96px;height:54px}}
 .realpages-top{margin:0 0 .6rem;padding:.4rem 0;border-bottom:1px solid #ddd}
+/* Year-end donate box, end of entries (7 December 2026) */
+.donate-box{margin:2rem 0 1.5rem;padding:.9rem 1rem;border:1px solid #e3c9a8;background:#fbf5ee;border-radius:6px}
+.donate-box p{margin:0;line-height:1.6}
+.donate-box .donate-btn{display:inline-block;margin-left:.4rem;padding:.3rem .8rem;background:#b5541c;color:#fff;border-radius:4px;text-decoration:none;font-weight:600;white-space:nowrap}
+.donate-box .donate-btn:hover{background:#933f10}
