@@ -3,7 +3,7 @@
 id: "vermifiltration-earthworms-that-clean-wastewater"
 url: "/library/vermifiltration-earthworms-that-clean-wastewater/"
 title: "Vermifiltration — Earthworms That Clean Wastewater"
-summary: "A worm-and-gravel bed that cleans household wastewater with no chemicals or power — how it works, and the kind of water it cannot treat."
+summary: "A worm-and-gravel bed that cleans household wastewater with no chemicals or power — how it works, and the limits on the wastewater it can handle."
 status: published
 lane: ["Solutions"]
 category: ["Water"]

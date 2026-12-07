@@ -6,7 +6,7 @@
 id: "changu-changu-moto-a-mud-brick-stove-that-burns-less-firewood"
 url: "/library/changu-changu-moto-a-mud-brick-stove-that-burns-less-firewood/"
 title: "Changu Changu Moto: A Mud-Brick Stove That Burns Less Firewood"
-summary: "A two-pot stove built from 26 mud bricks in a Malawian kitchen. It burns less firewood than a three-stone fire. What we know, what we don't, and its limits."
+summary: "A two-pot stove built from mud bricks in Malawian kitchens, made to burn less firewood than a three-stone fire. What we know, what is still unknown, and its limits."
 related: ["improved-wood-cookstove-less-wood-less-smoke-built-locally"]
 status: published
 lane: ["Solutions"]

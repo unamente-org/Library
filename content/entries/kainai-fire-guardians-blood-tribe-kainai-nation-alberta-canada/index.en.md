@@ -7,7 +7,7 @@
 id: "kainai-fire-guardians-blood-tribe-kainai-nation-alberta-canada"
 url: "/library/kainai-fire-guardians-blood-tribe-kainai-nation-alberta-canada/"
 title: "Kainai Fire Guardians: Blood Tribe (Kainai Nation), Alberta, Canada"
-summary: "The Kainai Fire Guardians of the Blood Tribe in Alberta: Blackfoot cultural fire brought back after decades, with Elders' ceremony and the community's own people, and why it is not a how-to."
+summary: "The Kainai Fire Guardians of the Blood Tribe (Kainai Nation) in Alberta, Canada."
 status: published
 lane: ["Preserved Knowledge"]
 category: []

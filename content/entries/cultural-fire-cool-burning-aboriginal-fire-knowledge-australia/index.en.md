@@ -6,7 +6,7 @@
 id: "cultural-fire-cool-burning-aboriginal-fire-knowledge-australia"
 url: "/library/cultural-fire-cool-burning-aboriginal-fire-knowledge-australia/"
 title: "Cultural Fire (Cool Burning): Aboriginal Fire Knowledge, Australia"
-summary: "Cultural Fire, also called cool burning, as its custodians at Living Knowledge Network describe it: reading Country, how it is passed on, and why it is not a how-to."
+summary: "Cultural Fire, also called cool burning, as its custodians at Living Knowledge Network describe it: Aboriginal fire knowledge in Australia."
 notice: "Aboriginal and Torres Strait Islander readers are advised that this page contains the names of people who have died."
 status: published
 lane: ["Preserved Knowledge"]

@@ -2,8 +2,8 @@
 # Imported from the Squarespace entry /library/seismic-reinforced-adobe-making-earthen-houses-survive-an-earthquake at go-live (22 November 2026). Last change: live_updated_on.
 id: "seismic-reinforced-adobe-making-earthen-houses-survive-an-earthquake"
 url: "/library/seismic-reinforced-adobe-making-earthen-houses-survive-an-earthquake/"
-title: "Seismic-Reinforced Adobe — Making Earthen Houses Survive an Earthquake"
-summary: "How to reinforce earthen adobe houses with mesh so they survive earthquakes — tested on shake tables and reflected in Peru's building code. Unreinforced adobe kills."
+title: "Seismic-Reinforced Adobe — Helping Earthen Houses Hold Together in an Earthquake"
+summary: "How mesh reinforcement helps earthen adobe houses hold together in earthquakes, tested on shake tables and reflected in Peru's building code, and its limits."
 status: published
 lane: ["Solutions"]
 category: ["Shelter"]

@@ -6,11 +6,11 @@
 id: "crianza-del-agua-raising-water-quispillaccta-ayacucho-peru"
 url: "/library/crianza-del-agua-raising-water-quispillaccta-ayacucho-peru/"
 title: "Crianza del Agua (Raising Water): Quispillaccta, Ayacucho, Peru"
-summary: "Crianza del agua, raising water, as the Quispillaccta community and the Asociación Bartolomé Aripaylla describe it: lagoons, rituals and shared work in Peru's Andes, and why it is not a how-to."
+summary: "Crianza del agua, raising water, as the Quispillaccta community and the Asociación Bartolomé Aripaylla describe it, in Peru's Andes."
 related: ["qochas-small-earth-dams-that-save-rain-for-the-dry-season-in-the-andes"]   # Cimiento, 27 November 2026 (Alba 0926): a technique anyone may build, and Quispillaccta's own practice; never shown as one
 status: published
 lane: ["Preserved Knowledge"]
-category: []
+category: ["Water"]
 custodian: "The Indigenous community of Quispillaccta, in the district of Chuschi, Ayacucho, Peru, working through the **Asociación Bartolomé Aripaylla (ABA)**, which describes itself as \"one more strand in the fabric\" of the community."
 knowledge: "*Crianza del agua*, raising water: sowing rainwater in the high ground so that it can be harvested lower down, in springs, wetlands and streams."
 custodian_voice: "Strong"

@@ -3,7 +3,7 @@
 id: "biosand-filter-cleaner-drinking-water-from-sand-gravel-and-a-living-layer"
 url: "/library/biosand-filter-cleaner-drinking-water-from-sand-gravel-and-a-living-layer/"
 title: "Biosand Filter: Cleaner Drinking Water From Sand, Gravel and a Living Layer"
-summary: "A sand filter you can build at home that cut diarrhoea in a careful trial. How it works, what it costs in work, and when it does not protect you."
+summary: "A sand filter you can build at home that cut diarrhoea in a careful trial. How it works, what it costs in work, and why the water still needs disinfecting afterwards."
 status: published
 lane: ["Solutions"]
 category: ["Water", "Health"]

@@ -6,10 +6,10 @@
 id: "amunas-mamanteo-huamantanga-peru"
 url: "/library/amunas-mamanteo-huamantanga-peru/"
 title: "Amunas (Mamanteo): Huamantanga, Peru"
-summary: "The mamanteo, or amunas, of Huamantanga in Peru's Andes: ancient canals that feed rainy-season water into the mountain for dry-season springs, written from outside researchers' accounts."
+summary: "The mamanteo, or amunas, of Huamantanga in Peru's Andes: an ancient water practice of the Huamantanga community, written from outside researchers' accounts."
 status: published
 lane: ["Preserved Knowledge"]
-category: []
+category: ["Water"]
 custodian: "The agropastoral community of **Huamantanga**, in the province of Canta, Lima region, Peru, and its *comuneros*, who keep the canals working."
 knowledge: "*Mamanteo*, also called *amunas*: canals that lead rainy-season water onto rocky hillsides, where it sinks in and comes out again at springs in the dry season."
 custodian_voice: "Limited"

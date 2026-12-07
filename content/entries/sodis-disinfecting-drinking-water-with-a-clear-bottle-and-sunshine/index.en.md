@@ -3,7 +3,7 @@
 id: "sodis-disinfecting-drinking-water-with-a-clear-bottle-and-sunshine"
 url: "/library/sodis-disinfecting-drinking-water-with-a-clear-bottle-and-sunshine/"
 title: "SODIS — Disinfecting Drinking Water with a Clear Bottle and Sunshine"
-summary: "Disinfect drinking water with a clear plastic bottle and a day of sun. How it works, when it fails — cloudy water, weak sun, the daily habit — and the plastic question, answered honestly."
+summary: "Sunlight and a clear plastic bottle, used to disinfect drinking water. How it works, what it needs — clear water, strong sun, a daily habit — and the plastic question, answered honestly."
 status: published
 lane: ["Solutions"]
 category: ["Water", "Health"]
