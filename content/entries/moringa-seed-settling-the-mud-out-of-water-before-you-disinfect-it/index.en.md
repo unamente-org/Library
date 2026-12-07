@@ -94,7 +94,7 @@ The free guides to follow are ECHO's [Moringa Water Treatment](https://echocommu
 
 {{< safety >}}
 
-**Not a disinfectant.** ECHO's guide says that "Moringa treatment does not remove 100% of water pathogens", and that the cleared water "can then be filtered or sterilized to make it completely safe for drinking". WEDC's description of the Sudanese practice ends with the water being boiled before it is drunk. Clear water can still make you ill.
+**Not a disinfectant.** ECHO's guide says that "Moringa treatment does not remove 100% of water pathogens". Disinfect the cleared water every time, as in step 7 above: boil it, use the sun (SODIS), or use chlorine. WEDC's description of the Sudanese practice ends with the water being boiled before it is drunk. Clear water can still make you ill.
 
 {{< /safety >}}
 
