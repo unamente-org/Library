@@ -144,6 +144,9 @@ h1,h2,h3,.card h2,.entry h1{font-family:var(--serif);font-weight:400;color:var(-
 .langs a{color:var(--accent)}
 .langs [aria-current]{font-weight:700;color:var(--fg)}
 .fewnote{color:var(--muted)}
+/* What we know and what we don't (28 November 2026): the label stands where an entry's trust badge stands. */
+.wwk-label{border-left:4px solid var(--muted);padding:6px 12px;background:var(--card);margin:6px 0 8px}
+.wwk-dates{color:var(--muted);font-size:.9rem;margin:0 0 14px}
 /* Translated-page banner (Alba 28b, Verus 0821): the English beneath is never hidden and never tiny. */
 .tbanner{border-left:4px solid var(--warn);background:var(--card);padding:8px 14px;margin:0 0 16px}
 .tbanner p{margin:4px 0}
@@ -174,6 +177,23 @@ a[data-p]::after{content:" (" attr(data-p) ")";font-size:8.5pt;word-break:break-
 h1,h2,h3{break-after:avoid;page-break-after:avoid}
 p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 }
+/* Section overview pages (preview only, 6 December 2026) */
+.mt-disclaimer{border:2px solid #b45309;background:#fff7ed;padding:8px 12px;margin:0 0 1rem;border-radius:4px}
+.overview-list{list-style:none;padding:0}
+.overview-list li{border-bottom:1px solid #ddd;padding:.6rem 0}
+.ov-lane{font-size:.8rem;color:#555;margin-left:.5rem}
+.ov-safety{font-weight:600;color:#9a3412;margin:.2rem 0 0}
+.ov-section{margin-top:2rem}
+.ov-browse{margin:.5rem 0 1rem}
+.gtranslate_wrapper{margin-top:.4rem}
+.realpages{margin:.4rem 0 0;font-size:.95rem}
+.realpages a{margin-right:.8rem;font-weight:600}
+.overview-list li.has-thumb{display:grid;grid-template-columns:160px 1fr;column-gap:12px;align-items:start}
+.overview-list li.has-thumb>*:not(.ov-thumb){grid-column:2}
+.ov-thumb{grid-row:1 / span 4}
+.ov-thumb img{display:block;width:160px;height:90px;object-fit:cover;border-radius:4px}
+@media (max-width:480px){.overview-list li.has-thumb{grid-template-columns:96px 1fr}.ov-thumb img{width:96px;height:54px}}
+.realpages-top{margin:0 0 .6rem;padding:.4rem 0;border-bottom:1px solid #ddd}
 /* Year-end donate box, end of entries (7 December 2026) */
 .donate-box{margin:2rem 0 1.5rem;padding:.9rem 1rem;border:1px solid #e3c9a8;background:#fbf5ee;border-radius:6px}
 .donate-box p{margin:0;line-height:1.6}
