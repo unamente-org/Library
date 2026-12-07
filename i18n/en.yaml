@@ -95,3 +95,5 @@ wwk_none_yet: "No pages yet. The first one is being researched and checked."
 # Year-end donate box (Alba, 7 December 2026; Verus list check pending)
 donate_box_line: "Found this useful? Help keep the library lights on."
 donate_box_button: "Make a Donation"
+donate_bar_line: "Before the year ends, help keep the library lights on."
+donate_bar_close: "Close"
