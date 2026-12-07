@@ -1,0 +1,10 @@
+{{- /* Year-end donate bar at the top of every library page, like the main site's (Daniela, 7 December 2026, 08:35).
+     Words passed by Verus (banner 22 November, button 7 December). English and Castellano pages only; none in French or Portuguese
+     until a human writes the words. Thin, can be closed, stays closed for the visit. Switch off with donateBox = false. */ -}}
+{{- if and site.Params.donateBox (in (slice "en" "es") site.Language.Lang) }}
+<div class="donate-bar notranslate" translate="no" id="donate-bar">
+  <span>{{ T "donate_bar_line" }}</span> <a class="donate-btn" href="{{ site.Params.mainSite }}/donate">{{ T "donate_box_button" }}</a>
+  <button type="button" class="donate-bar-x" aria-label="{{ T "donate_bar_close" }}" onclick="document.getElementById('donate-bar').remove();try{sessionStorage.setItem('donateBarClosed','1')}catch(e){}">×</button>
+</div>
+<script>try{if(sessionStorage.getItem('donateBarClosed')){var b=document.getElementById('donate-bar');if(b)b.remove()}}catch(e){}</script>
+{{- end }}

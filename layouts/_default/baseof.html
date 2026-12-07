@@ -18,6 +18,7 @@
 {{- if site.Params.testBuild }}
 <div class="testbar">Test build — not the public library. Nothing here is published.</div>
 {{- end }}
+{{ partial "donate-bar.html" . }}
 {{ partial "header.html" . }}
 <main class="wrap">
 {{ block "main" . }}{{ end }}

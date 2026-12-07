@@ -117,3 +117,5 @@ ai_caption: "Ilustración (generada con IA)"
 # Recuadro de donación de fin de año (Alba, 7 diciembre 2026; revisión de Verus pendiente; Daniela revisa el castellano)
 donate_box_line: "¿Le resultó útil? Ayude a mantener encendidas las luces de la biblioteca."
 donate_box_button: "Hacer una donación"
+donate_bar_line: "Antes de que termine el año, ayude a mantener encendidas las luces de la biblioteca."
+donate_bar_close: "Cerrar"
