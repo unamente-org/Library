@@ -7,7 +7,7 @@
 id: "deep-bed-farming-break-hard-soil-once-then-grow-more-maize-on-raised-beds"
 url: "/library/deep-bed-farming-break-hard-soil-once-then-grow-more-maize-on-raised-beds/"
 title: "Deep Bed Farming: Break Hard Soil Once, Then Grow More Maize on Raised Beds"
-summary: "Break the hard layer under the soil once, then grow maize on raised beds that hold the rain. How it works in Malawi, what it costs in work, and its limits."
+summary: "Breaking the hard layer under the soil once, then growing maize on raised beds that hold the rain: how it works in Malawi, what it costs in work, and its limits."
 status: published
 lane: ["Solutions"]
 category: ["Soil", "Food"]

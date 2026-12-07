@@ -6,7 +6,7 @@
 id: "fanya-juu-terraces-throw-the-soil-uphill-and-let-the-slope-level-itself"
 url: "/library/fanya-juu-terraces-throw-the-soil-uphill-and-let-the-slope-level-itself/"
 title: "Fanya Juu Terraces: Throw the Soil Uphill, and Let the Slope Level Itself"
-summary: "Fanya juu means \"throw it upwards\" in Kiswahili. Dig a ditch on the contour, pile the soil uphill, plant grass, and a slope slowly becomes terraces."
+summary: "Fanya juu means \"throw it upwards\" in Kiswahili: terraces farmers build on slopes, which level themselves over the years. How they are made, the work they take, and their limits."
 status: published
 lane: ["Solutions"]
 category: ["Soil", "Food", "Water"]

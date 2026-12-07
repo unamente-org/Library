@@ -3,7 +3,7 @@
 id: "oral-rehydration-solution-ors-stopping-dehydration-with-salt-sugar-and-water"
 url: "/library/oral-rehydration-solution-ors-stopping-dehydration-with-salt-sugar-and-water/"
 title: "Oral Rehydration Solution (ORS) — Stopping Dehydration with Salt, Sugar and Water"
-summary: "A drink of salt, sugar and clean water that reverses the dehydration diarrhea causes. How to mix it safely at home, when a ready-made sachet is better, and when it is not enough."
+summary: "A drink that reverses the dehydration diarrhea causes. How to make it at home, when a ready-made sachet is better, and when to get medical help."
 status: published
 lane: ["Solutions"]
 category: ["Health"]

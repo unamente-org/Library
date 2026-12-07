@@ -6,7 +6,7 @@
 id: "moringa-seed-settling-the-mud-out-of-water-before-you-disinfect-it"
 url: "/library/moringa-seed-settling-the-mud-out-of-water-before-you-disinfect-it/"
 title: "Moringa Seed: Settling the Mud Out of Water, Before You Disinfect It"
-summary: "Crushed moringa seed makes the mud in cloudy water clump and sink. It clears water; it does not make it safe. How to do it, how much seed to use, and why you must disinfect afterwards."
+summary: "Crushed moringa seed makes the mud in cloudy water clump and sink. It is the first of two steps: the clear water still needs disinfecting. Where it comes from, how it is used, and its limits."
 status: published
 lane: ["Solutions"]
 category: ["Water", "Health"]

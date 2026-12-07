@@ -7,7 +7,7 @@
 id: "farmer-managed-natural-regeneration-niger"
 url: "/library/farmer-managed-natural-regeneration-niger/"
 title: "Farmer Managed Natural Regeneration — Niger"
-summary: "Nigerien farmers regreened five million hectares by pruning stumps that were already alive. The practice, the numbers, and what it does not solve."
+summary: "Nigerien farmers regreened huge areas of farmland by pruning stumps that were already alive. The practice, the evidence, and what it leaves unsolved."
 related: ["oga-sanitised-human-urine-as-fertilizer", "za-pits-bringing-dead-soil-back-to-life"]
 status: published
 lane: ["Solutions"]

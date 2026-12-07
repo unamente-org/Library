@@ -3,7 +3,7 @@
 id: "fog-nets-drinking-water-from-mist"
 url: "/library/fog-nets-drinking-water-from-mist/"
 title: "Fog Nets — Drinking Water from Mist"
-summary: "How communities harvest clean drinking water from coastal fog with passive mesh nets — how it works, where it works, and where it won't. Free and open."
+summary: "How communities collect water from coastal fog with passive mesh nets: how it works, where it works, and its limits. Free and open."
 status: published
 lane: ["Solutions"]
 category: ["Water"]

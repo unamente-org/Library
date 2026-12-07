@@ -3,7 +3,7 @@
 id: "oga-sanitised-human-urine-as-fertilizer"
 url: "/library/oga-sanitised-human-urine-as-fertilizer/"
 title: "Oga — sanitized human urine as fertilizer"
-summary: "Women farmers in Niger turned stored human urine into a nitrogen fertilizer. The protocol, the honest numbers, and exactly when it does not work."
+summary: "Women farmers in Niger turned stored human urine into a nitrogen fertilizer. The protocol, the honest numbers, and its limits."
 status: published
 lane: ["Solutions"]
 category: ["Soil", "Food"]
