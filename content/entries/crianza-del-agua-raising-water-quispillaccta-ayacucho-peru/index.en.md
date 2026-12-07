@@ -19,7 +19,7 @@ basis: "custodians' own published material"
 entry_date: "2026-11-23"
 documented_by: "UnaMente"
 published_on: "2026-11-23"
-live_updated_on: "2026-11-28"
+live_updated_on: "2026-12-07"
 place:
   country: "Peru"
   region: "Quispillaccta, Chuschi, Ayacucho"

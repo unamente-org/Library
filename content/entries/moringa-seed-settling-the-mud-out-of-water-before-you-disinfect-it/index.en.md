@@ -17,7 +17,7 @@ safety_figures: true
 entry_date: "2026-12-06"
 documented_by: "UnaMente"
 published_on: "2026-12-06"
-live_updated_on: "2026-12-06"
+live_updated_on: "2026-12-07"
 place:
   country: "Sudan"
   region: "origin: rural Sudan, along the Nile; now used widely"
