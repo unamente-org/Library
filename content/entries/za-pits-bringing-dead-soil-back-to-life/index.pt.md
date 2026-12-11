@@ -4,6 +4,7 @@ id: "za-pits-bringing-dead-soil-back-to-life"
 url: "/pt/library/za-pits-bringing-dead-soil-back-to-life/"
 title: "Covas zaï — trazer de volta à vida um solo morto"
 summary: "Covas de plantio zaï que retêm água e composto para devolver ao uso um solo seco e encrostado: o método, as produtividades e o verdadeiro custo de cavar à mão."
+description: "A técnica zaï: covas de plantio que retêm água e composto para voltar a cultivar um solo seco e encrostado. Produtividades e o custo real de cavar à mão."
 status: published
 lane: ["Solutions"]
 category: ["Soil"]
@@ -13,7 +14,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: false   # Verus, 20 November 2026
 published_on: "2026-09-21"
-live_updated_on: "2026-12-04"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/za-pits-bringing-dead-soil-back-to-life"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1790005552559-8J0I06UITCBDQLDSTS5C/zai_pits_1500x1500.jpg"
 place:

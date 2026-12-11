@@ -4,6 +4,7 @@ id: "push-pull-companion-planting-that-beats-two-pests-at-once"
 url: "/pt/library/push-pull-companion-planting-that-beats-two-pests-at-once/"
 title: "Push-Pull — plantas companheiras que vencem duas pragas de uma vez"
 summary: "Plantas companheiras que afastam do milho as lagartas broqueadoras e derrubam a erva daninha Striga: como funciona e por que a escassez de sementes de desmódio é o verdadeiro obstáculo."
+description: "Plantas companheiras que afastam do milho as lagartas broqueadoras e reduzem a Striga. Como funciona e por que faltam sementes de desmódio."
 status: published
 lane: ["Solutions"]
 category: ["Food"]
@@ -13,7 +14,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: false # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-12-04"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/push-pull-companion-planting-that-beats-two-pests-at-once"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1791425479361-U1OL88V8A7HFETJQCBO1/PUSH-PULL.jpg"
 place:

@@ -5,6 +5,7 @@ id: "push-pull-companion-planting-that-beats-two-pests-at-once"
 url: "/es/library/push-pull-companion-planting-that-beats-two-pests-at-once/"
 title: "Push-Pull: siembra asociada que vence a dos plagas a la vez"
 summary: "Siembra asociada que aleja a los barrenadores del maíz y hace desaparecer la maleza Striga: cómo funciona, y por qué la escasa semilla de Desmodium es el verdadero obstáculo."
+description: "Siembra asociada para el maíz que aleja a los barrenadores y reduce la Striga. Cómo funciona y por qué la semilla de Desmodium es el obstáculo."
 status: published
 lane: ["Solutions"]
 category: ["Food"]
@@ -22,7 +23,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-04"
+live_updated_on: "2026-12-11"
 ---
 Quienes cultivan maíz y sorgo en África Oriental se enfrentan a dos ladrones silenciosos: las orugas barrenadoras, que perforan los tallos, y la Striga, una maleza de flor morada que se prende a las raíces y puede llevarse la mayor parte de la cosecha antes de que nadie la vea. Push-Pull (empujar y atraer) combate a ambas con plantas en lugar de químicos. Se «empuja» a las plagas plantando Desmodium entre los surcos, y se las «atrae» fuera del campo con un borde de pasto Napier o Brachiaria que atrapa a las polillas que ponen los huevos.
 

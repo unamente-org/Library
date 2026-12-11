@@ -5,6 +5,7 @@ id: "biosand-filter-cleaner-drinking-water-from-sand-gravel-and-a-living-layer"
 url: "/pt/library/biosand-filter-cleaner-drinking-water-from-sand-gravel-and-a-living-layer/"
 title: "Filtro de areia biológica: água potável mais limpa com areia, brita e uma camada viva"
 summary: "Um filtro de areia que você pode construir em casa e que reduziu a diarreia em um ensaio criterioso. Como funciona, quanto trabalho exige e em que situações não protege você."
+description: "Um filtro de areia para construir em casa e deixar a água de beber mais limpa. Como funciona, quanto trabalho exige e quando não protege você."
 status: published
 lane: ["Solutions"]
 category: ["Water", "Health"]
@@ -14,7 +15,7 @@ setting: "Both"
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-11-17"
-live_updated_on: "2026-12-05"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/biosand-filter-cleaner-drinking-water-from-sand-gravel-and-a-living-layer"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1794935122288-FMJUEIGJ007BYAR4V72B/BIOSAND_2026-11-17b.jpg"
 place:

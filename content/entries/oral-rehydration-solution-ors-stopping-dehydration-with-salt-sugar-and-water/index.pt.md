@@ -4,6 +4,7 @@ id: "oral-rehydration-solution-ors-stopping-dehydration-with-salt-sugar-and-wate
 url: "/pt/library/oral-rehydration-solution-ors-stopping-dehydration-with-salt-sugar-and-water/"
 title: "Solução de reidratação oral (SRO) — Tratando a desidratação com sal, açúcar e água"
 summary: "Uma bebida de sal, açúcar e água limpa que reverte a desidratação causada pela diarreia. Como preparar em casa com segurança, quando preferir um sachê pronto e quando a solução não é suficiente."
+description: "Solução de reidratação oral contra a desidratação causada pela diarreia: sachê pronto ou preparo caseiro com as medidas certas, e quando ela não basta."
 status: published
 lane: ["Solutions"]
 category: ["Health"]

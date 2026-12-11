@@ -5,6 +5,7 @@ id: "za-pits-bringing-dead-soil-back-to-life"
 url: "/es/library/za-pits-bringing-dead-soil-back-to-life/"
 title: "Hoyos zaï: devolver la vida a un suelo muerto"
 summary: "Hoyos de siembra zaï que atrapan agua y compost para volver a usar suelos secos encostrados: el método, los rendimientos y el costo real de cavar a mano."
+description: "El método zaï: hoyos de siembra que atrapan agua y compost para volver a cultivar suelos secos y encostrados. Rendimientos y el costo real de cavar a mano."
 status: published
 lane: ["Solutions"]
 category: ["Soil"]
@@ -22,7 +23,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-04"
+live_updated_on: "2026-12-11"
 ---
 *Pequeños hoyos cavados a mano en una tierra demasiado dura para que entre la lluvia. Un puñado de estiércol en cada uno. En el Sahel, esto recuperó tierras que todos habían dado por perdidas.*
 

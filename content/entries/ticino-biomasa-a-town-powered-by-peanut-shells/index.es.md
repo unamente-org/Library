@@ -5,6 +5,7 @@ id: "ticino-biomasa-a-town-powered-by-peanut-shells"
 url: "/es/library/ticino-biomasa-a-town-powered-by-peanut-shells/"
 title: "Ticino Biomasa: un pueblo que se ilumina con cáscara de maní"
 summary: "La historia de un pueblo argentino abastecido por la planta de biomasa de una empresa manisera: qué se puede trasladar de convertir residuos de cosecha en electricidad, contado con honestidad."
+description: "Un pueblo argentino abastecido por la planta de biomasa de una empresa manisera. Qué se puede aprender de convertir residuos de cosecha en electricidad."
 status: published
 lane: ["Story"]
 category: ["Energy"]
@@ -22,7 +23,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-11-27"
+live_updated_on: "2026-12-11"
 ---
 Ticino es un pueblo pequeño de la zona manisera de Argentina, y el procesamiento del maní deja montañas de cáscara. En lugar de tratar la cáscara como desecho, una empresa local construyó una central que la quema: la cáscara produce vapor, el vapor mueve una turbina, y la turbina genera electricidad, suficiente para muchos más hogares de los que tiene el propio pueblo. Cuando la red nacional de Argentina se apagó en grandes apagones en todo el país, Ticino mantuvo sus luces encendidas.
 

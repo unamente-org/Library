@@ -4,6 +4,7 @@ id: "beehive-fences-keeping-elephants-out-with-bees"
 url: "/pt/library/beehive-fences-keeping-elephants-out-with-bees/"
 title: "Cercas de colmeias — manter os elefantes longe com abelhas"
 summary: "Cercas feitas de colmeias vivas que fazem recuar os elefantes que atacam as lavouras e ainda dão mel aos agricultores: como funcionam e por que só as colmeias habitadas afastam os animais."
+description: "Como cercas de colmeias vivas afastam os elefantes das lavouras e dão mel aos agricultores, e por que só as colmeias habitadas funcionam."
 status: published
 lane: ["Solutions"]
 category: ["Human-Wildlife Coexistence"]
@@ -13,7 +14,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: false # Verus, 20 November 2026
 published_on: "2026-09-21"
-live_updated_on: "2026-12-04"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/beehive-fences-keeping-elephants-out-with-bees"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1790005626000-2T1PF2X006FL3GB191Z7/beehive_fence_1500x1500.jpg"
 place:

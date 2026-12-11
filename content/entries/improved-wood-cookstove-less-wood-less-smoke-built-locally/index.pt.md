@@ -5,6 +5,7 @@ id: "improved-wood-cookstove-less-wood-less-smoke-built-locally"
 url: "/pt/library/improved-wood-cookstove-less-wood-less-smoke-built-locally/"
 title: "Fogão a lenha melhorado — Menos lenha, menos fumaça, feito no local"
 summary: "Fogões a lenha que usam menos combustível e geram menos fumaça. Como funcionam e por que os resultados dos testes de laboratório diferem dos obtidos na cozinha."
+description: "Fogões a lenha feitos no local que gastam menos lenha e geram menos fumaça. Como funcionam e por que o resultado na cozinha difere do teste de laboratório."
 status: published
 lane: ["Solutions"]
 category: ["Energy", "Health"]
@@ -14,7 +15,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-12-05"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/improved-wood-cookstove-less-wood-less-smoke-built-locally"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1795283107542-GR1BGDKLJAUW8AT6C1ZB/IMPROVED_WOOD_COOKSTOVE_2026-11-19.jpg"
 place:

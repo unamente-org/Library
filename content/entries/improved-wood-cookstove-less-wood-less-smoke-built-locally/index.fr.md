@@ -5,6 +5,7 @@ id: "improved-wood-cookstove-less-wood-less-smoke-built-locally"
 url: "/fr/library/improved-wood-cookstove-less-wood-less-smoke-built-locally/"
 title: "Foyer de cuisson à bois amélioré — Moins de bois, moins de fumée, fabriqué localement"
 summary: "Des foyers de cuisson à bois qui consomment moins de combustible et produisent moins de fumée. Comment ils fonctionnent et ce qui distingue les essais en laboratoire de l’usage en cuisine."
+description: "Des foyers de cuisson à bois fabriqués localement qui consomment moins de bois et font moins de fumée. Comment ils fonctionnent, du laboratoire à la vraie cuisine."
 status: published
 lane: ["Solutions"]
 category: ["Energy", "Health"]
@@ -14,7 +15,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-12-05"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/improved-wood-cookstove-less-wood-less-smoke-built-locally"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1795283107542-GR1BGDKLJAUW8AT6C1ZB/IMPROVED_WOOD_COOKSTOVE_2026-11-19.jpg"
 place:
