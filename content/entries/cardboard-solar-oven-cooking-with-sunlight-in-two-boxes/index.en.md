@@ -18,6 +18,7 @@ safety_figures: true
 entry_date: "2026-12-11"
 documented_by: "UnaMente"
 published_on: "2026-12-11"
+live_updated_on: "2026-12-11"
 place:
   country: "Spain"
   region: "not stated"
@@ -51,6 +52,8 @@ Sunlight passes through the clear lid and is turned into heat by the black insid
 
 The guide says the glue and the paint must not be toxic. It suggests a flour-and-water paste (*engrudo*) as glue. For the lid it suggests plastic, or better, glass.
 
+{{< safety >}}
+
 **Cooking safely.** Use dark pots or glass pots with lids, as the guide suggests, and a food thermometer. The guide stresses gloves and a thermometer. One slide says that reaching only 80–85 ºC is enough to cook almost all food safely. It gives no place to measure and no time, so don't rely on it. Check the food itself:
 - **The temperatures to reach (US guidance):** whole cuts of beef, pork or lamb 63°C (145°F), then 3 minutes' rest; ground meat 71°C (160°F); poultry 74°C (165°F). Measure in the thickest part.
 - **Keeping food (US guidance):** keep cooked food at 60°C (140°F) or above. Otherwise eat it or chill it within two hours, or within one hour when the air is above 32°C (90°F).
@@ -60,6 +63,8 @@ The guide says the glue and the paint must not be toxic. It suggests a flour-and
   - If the sun goes while food is cooking, move it to a stove straight away and finish cooking it there.
   - If you are not sure how long food sat warm, throw it out.
 - **Our advice (UnaMente):** the inside and the glass lid get hot, so use oven gloves. The oven is cardboard, so keep it away from open flames.
+
+{{< /safety >}}
 
 ### What you need
 
