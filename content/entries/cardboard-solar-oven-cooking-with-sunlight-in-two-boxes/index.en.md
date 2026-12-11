@@ -98,7 +98,7 @@ People keep using it when they have sun, time to cook slowly, and a stove for da
 
 ### Credit and license
 
-The build guide is by Daniel Casado González, published by CENEAM (Spain's National Environmental Education Centre, part of the Ministry for the Ecological Transition) in its Hogares Verdes ("green homes") programme. CENEAM's catalogue also lists his book *Hornos solares con cajas de cartón: guía para construirlos y usarlos* (Pamiela, 2013), which we have not read. The box oven itself is owned by no one. Suggested to UnaMente by Sergio Guzman.
+The build guide is by Daniel Casado González, published by CENEAM (Spain's National Environmental Education Centre, part of the Ministry for the Ecological Transition) in its Hogares Verdes ("green homes") programme. CENEAM's catalogue also lists his book *Hornos solares con cajas de cartón: guía para construirlos y usarlos* (Pamiela, 2013), which we have not read. The box oven itself is owned by no one. Suggested to UnaMente by Sergio Guzmán.
 
 ### Trust: Limited
 
