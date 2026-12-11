@@ -19,7 +19,7 @@ safety_figures: true
 entry_date: "2026-11-27"
 documented_by: "UnaMente"
 published_on: "2026-11-27"
-live_updated_on: "2026-12-07"
+live_updated_on: "2026-12-11"
 place:
   country: "Malawi"
   region: "not stated"
@@ -49,16 +49,28 @@ The fire burns inside a small mud-brick box instead of in the open, and the heat
 
 ### What you need
 
+{{< safety >}}
+
 - 26 small bricks, burnt or unburnt. The guide says to make 30, and gives the ideal size as 22.5 × 11 × 6.5 cm.
 - Mortar: 7.5 liters of clay soil and 7.5 liters of sandy soil, mixed with about 5 liters of water.
 - A 20-liter bucket, a 5-liter cooking pot, a hoe and a trowel.
 - A place in the kitchen, under a roof.
 
+{{< /safety >}}
+
+{{< safety >}}
+
 **The work.** The bricks have to be made and dried before anything else. Ripple Africa's page says the stove "takes just one hour to make"; it does not say whether that includes making the bricks, and the guide gives no time. The mud then needs two to three days to dry before the stove is used. Nobody has measured how long making the bricks takes. After that, the stove needs regular upkeep (see What keeps it running).
+
+{{< /safety >}}
 
 ### How to do it
 
+{{< safety >}}
+
 Follow Ripple Africa's free Step-by-Step Guide, linked below. Read the smoke warning above first: the guide builds the stove indoors, with no chimney. Ripple Africa says anyone can build one and encourages people to copy the design. In outline: make and dry the bricks, mix the mortar, prepare the place, build the stove, plaster mud around the outside, make the pot rests (the guide says each should be the size of a Coke bottle), and let it dry.
+
+{{< /safety >}}
 
 ### What to expect, and what not to expect
 
@@ -66,9 +78,15 @@ Follow Ripple Africa's free Step-by-Step Guide, linked below. Read the smoke war
 
 **One study, and why it is weak.** Researchers from Malawi's College of Forestry and Wildlife weighed the wood used by 100 households in Usisya, in Nkhata Bay district, after they had the stove: about 30 kg a week. The households were measured in 2013; the study was published in 2015. But the "before" figure they compared it with came from Ripple Africa's own records, and there was no comparison group. So this is not an independent measurement of the saving, and its result is Ripple Africa's figure again. That is why we rate this entry Limited.
 
+{{< safety >}}
+
 **No smoke or health claim.** This stove has no chimney, so whatever smoke it makes stays in the kitchen. Nobody has measured how much smoke the families breathe. The 2015 study's authors say the same: before the stove is promoted on a large scale, they write, its emissions of harmful pollutants should be measured. For a stove with a chimney, and what research found about smoke and health, see our Improved Wood Cookstove entry.
 
+{{< /safety >}}
+
 ### When it does not work
+
+{{< safety >}}
 
 Nothing here has been measured. These limits come from the design, not from evidence:
 - It is built into one kitchen, so it does not move with a family.
@@ -76,9 +94,15 @@ Nothing here has been measured. These limits come from the design, not from evid
 - It cooks two pots at a time.
 - It has no chimney, so the kitchen still has smoke.
 
+{{< /safety >}}
+
 ### What keeps it running
 
+{{< safety >}}
+
 **Regular upkeep is part of the deal.** The guide says to re-plaster mud onto the outside and remake the pot rests every two to four weeks. That is the household's own time, mud and water, between 13 and 26 times a year by our arithmetic. Nobody has measured how long each time takes.
+
+{{< /safety >}}
 
 **Repairs.** Between those, Ripple Africa says the stove "can be easily repaired by householders when broken", and that householders are taught to care for, repair and even replace their stoves. There are no bought parts.
 
