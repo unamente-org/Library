@@ -254,6 +254,24 @@ moringa-seed-settling-the-mud-out-of-water-before-you-disinfect-it:
   caption: "Settled with moringa seed: clearer, but not yet safe to drink. Boil or disinfect it first."   # Verus's wording, a condition of the pass. A translated page must get caption_<lang> before it goes live, or the picture would show there without the warning.
   alt: "On a wooden table in a dry village yard: a moringa branch with long dry seed pods, a small heap of winged moringa seeds and shelled kernels, and a mortar and pestle with crushed seed powder. Two glass jars stand side by side. One is full of muddy brown water, and in the other the mud has settled to the bottom. Behind them, a pot of water boils on a wood fire, because cleared water must still be disinfected before drinking."
 
+cardboard-solar-oven-cooking-with-sunlight-in-two-boxes:
+  file: "cardboard-solar-oven-cooking-with-sunlight-in-two-boxes.jpg"   # CARDBOARD_SOLAR_OVEN_2026-12-11.jpg, sha256 88617761ccf3…d47dafc, passed by Verus 11 December 2026 about 08:33 (Lente's 0908)
+  card_file: "cards/cardboard-solar-oven-cooking-with-sunlight-in-two-boxes.jpg"   # CARDBOARD_SOLAR_OVEN_card_2026-12-11.jpg, sha256 366abafb1923…7fbd55, passed the same
+  original_file: "CARDBOARD_SOLAR_OVEN_2026-12-11.jpg"
+  ai_generated: true
+  status: current
+  caption: "A cardboard box oven: foil, black paint and a glass lid trap the sun's heat. Use a thermometer; cooking takes hours."   # passed by Verus. The Castellano page needs caption_es before it goes live.
+  alt: "A home-made solar oven on sunny paving stones: a cardboard box set inside a larger one, with crumpled newspaper packed between them. The inner box is lined with foil and has a black floor, and a sheet of glass lies on top, with a dark lidded pot visible inside. A stick props up the back so the box tilts toward the sun. Oven gloves and a food thermometer lie in front."
+
+growing-rice-with-less-water-alternate-wetting-and-drying:
+  file: "growing-rice-with-less-water-alternate-wetting-and-drying.jpg"   # RICE_AWD_2026-12-11.jpg, sha256 161419bb8704…be688c, passed by Verus 11 December 2026 about 08:33 (Lente's 0908)
+  card_file: "cards/growing-rice-with-less-water-alternate-wetting-and-drying.jpg"   # RICE_AWD_card_2026-12-11.jpg, sha256 192ef9eccd2c…dd0f4b, passed the same
+  original_file: "RICE_AWD_2026-12-11.jpg"
+  ai_generated: true
+  status: current
+  caption: "The field tube shows how far the water has dropped below the soil. Flood again when it is about 15 cm below the surface."   # Verus's wording
+  alt: "Rows of young rice plants in a field with no standing water, the dark soil damp and finely cracked. In front, a plastic pipe sticks up from the soil. A cutaway below the ground shows the buried part of the pipe full of small holes, with water inside sitting well below the soil surface, among the rice roots."
+
 za-pits-bringing-dead-soil-back-to-life:
   file: "za-pits-bringing-dead-soil-back-to-life.jpg"
   card_file: "cards/za-pits-bringing-dead-soil-back-to-life.jpg"   # ZAI_PITS_card_2026-11-22c.jpg, passed by Verus 22 November 19:09; swapped in that evening
