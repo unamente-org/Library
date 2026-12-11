@@ -48,7 +48,7 @@
       {{- /* Lane 2: a band no Solutions card has, so it reads as different even in gray (Verus, 22 November 12:10). */ -}}
       {{ if in (.Params.lane | default slice) "Preserved Knowledge" }}<span class="l2band">{{ T "l2band" }}</span>{{ end }}
       {{- /* Card picture: sized for the card (Ducky's page-speed advice), lazy-loaded, with explicit size. */ -}}
-      {{- with index hugo.Data.illustrations .Params.id }}{{ $d := . }}{{ with resources.Get (printf "illustrations/%s" ($d.card_file | default $d.file)) }}{{ $s := .Resize "400x q75" }}{{ $l := .Resize "800x q75" }}<img class="thumb" src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} 400w, {{ $l.RelPermalink }} 800w" sizes="(max-width: 520px) 92vw, 340px" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="{{ $d.alt }}" loading="lazy">{{ end }}{{ end }}
+      {{- with index hugo.Data.illustrations .Params.id }}{{ $d := . }}{{ with resources.Get (printf "illustrations/%s" ($d.card_file | default $d.file)) }}{{ $s := .Resize "400x q75" }}{{ $l := .Resize "800x q75" }}<img class="thumb" src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} 400w, {{ $l.RelPermalink }} 800w" sizes="(max-width: 520px) 92vw, 340px" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="{{ (index $d (printf "alt_%s" site.Language.Lang)) | default $d.alt }}" loading="lazy">{{ end }}{{ end }}
       <h2>{{ .Title }}</h2>
       {{ partial "badges.html" . }}
       {{ with .Params.summary }}<p class="summary">{{ . }}</p>{{ end }}
