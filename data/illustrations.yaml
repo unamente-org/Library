@@ -262,6 +262,8 @@ cardboard-solar-oven-cooking-with-sunlight-in-two-boxes:
   status: current
   caption: "A cardboard box oven: foil, black paint and a glass lid trap the sun's heat. Use a thermometer; cooking takes hours."   # passed by Verus. The Castellano page needs caption_es before it goes live.
   alt: "A home-made solar oven on sunny paving stones: a cardboard box set inside a larger one, with crumpled newspaper packed between them. The inner box is lined with foil and has a black floor, and a sheet of glass lies on top, with a dark lidded pot visible inside. A stick props up the back so the box tilts toward the sun. Oven gloves and a food thermometer lie in front."
+  caption_es: "Un horno de caja de cartón: el papel de aluminio, la pintura negra y la tapa de vidrio atrapan el calor del sol. Use un termómetro; cocinar lleva horas."   # Lente 12:49, passed by Verus about 12:51 (under 0908)
+  alt_es: "Un horno solar casero sobre baldosas al sol: una caja de cartón dentro de otra más grande, con papel de periódico arrugado entre las dos. La caja interior está forrada de papel de aluminio y tiene el fondo negro; encima hay una lámina de vidrio, y dentro se ve una olla oscura con tapa. Un palo levanta la parte de atrás para que la caja se incline hacia el sol. Delante hay unos guantes de cocina y un termómetro de cocina."
 
 growing-rice-with-less-water-alternate-wetting-and-drying:
   file: "growing-rice-with-less-water-alternate-wetting-and-drying.jpg"   # RICE_AWD_2026-12-11.jpg, sha256 161419bb8704…be688c, passed by Verus 11 December 2026 about 08:33 (Lente's 0908)
