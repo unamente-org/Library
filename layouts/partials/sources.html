@@ -4,8 +4,8 @@
   <ol>
     {{ range . }}
     <li>
-      {{ if .url }}<a href="{{ .url }}" rel="noopener">{{ .label }}</a>{{ else }}{{ .label }}{{ end }}
-      {{ with .archive }} · <a href="{{ . }}" rel="noopener">{{ T "archived_copy" }}</a>{{ end }}
+      {{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>{{ else }}{{ .label }}{{ end }}
+      {{ with .archive }} · <a href="{{ . }}" target="_blank" rel="noopener">{{ T "archived_copy" }}</a>{{ end }}
       {{ with .language }} · <span class="lang">{{ . }}</span>{{ end }}
       {{ with .note }}<span class="note"> — {{ . }}</span>{{ end }}
     </li>
