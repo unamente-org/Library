@@ -76,7 +76,7 @@ Follow Ripple Africa's free Step-by-Step Guide, linked below. Read the smoke war
 
 **Less firewood, by Ripple Africa's count.** Ripple Africa says a household that cooks on the stove uses one bundle of wood a week instead of three to four (two to three bundles fewer, by our arithmetic), and that this cuts household wood use by 67%.
 
-**One study, and why it is weak.** Researchers from Malawi's College of Forestry and Wildlife weighed the wood used by 100 households in Usisya, in Nkhata Bay district, after they had the stove: about 30 kg a week. The households were measured in 2013; the study was published in 2015. But the "before" figure they compared it with came from Ripple Africa's own records, and there was no comparison group. So this is not an independent measurement of the saving, and its result is Ripple Africa's figure again. That is why we rate this entry Limited.
+**One study, and why it is weak.** Researchers from Malawi's College of Forestry and Wildlife weighed the wood used by 100 households in Usisya, in Nkhata Bay district, after they had the stove: 29.68 kg a household a week. The households were measured in 2013; the study was published in 2015. But the "before" figure they compared it with came from Ripple Africa's own records, and there was no comparison group. So this is not an independent measurement of the saving, and its result is Ripple Africa's figure again. That is why we rate this entry Limited.
 
 {{< safety >}}
 
