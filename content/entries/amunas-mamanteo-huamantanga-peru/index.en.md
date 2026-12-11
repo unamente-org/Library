@@ -42,6 +42,10 @@ Huamantanga's own district counts it differently. In a 2012 report, the district
 
 In Huamantanga the rains fall from about December to April, according to the researchers; *comuneros* interviewed in 2012 said the rainy season has grown shorter, to about two months now. From June, they said, the water held in the mountain, coming out at the springs, is their only source. The *mamanteo* moves water from the wet season into the dry one: canals carry part of the rain from the ravines onto stony slopes, where it soaks into fractured rock and travels slowly underground to springs lower down.
 
+{{< safety >}}
+**Our note, not the community's:** This describes where the community's water comes from. It says nothing about whether it is safe to drink; if you take water from any spring, treat it first.
+{{< /safety >}}
+
 A team of researchers working with the community measured this. They released a dye into a canal and watched for it at the springs below. On average it took 45 days to come out, and anywhere from two weeks to eight months. From those results, and an assumption about how much of the water comes back, they estimated that the system could raise the local stream's dry-season flow by anywhere from 3% to 554%. That range is very wide, and it rests on that assumption.
 
 The same team estimated what similar systems might do if they were used across the mountains that supply Lima: hold back about 99 million cubic meters of water a year and raise dry-season flows by about 7.5% on average. Those are model estimates for a large area, not something measured at Huamantanga, and the researchers say more study is needed before anyone relies on them.

@@ -40,6 +40,10 @@ From there the work spread. ABA's own figures for 2016 range from about 77 to mo
 
 The lagoons hold rain where it falls, high on the mountain. The water soaks slowly into the ground and comes out lower down as springs, which are the community's main source of water for people, animals and fields. ABA describes the chain of lagoons as standing in for the snowcaps that melted away.
 
+{{< safety >}}
+**Our note, not the community's:** This describes where the community's water comes from. It says nothing about whether it is safe to drink; if you take water from any spring, treat it first.
+{{< /safety >}}
+
 ABA's own account reports new springs appearing below the lagoons, existing springs flowing more strongly, streams that no longer dry up completely in the dry season, and new wetlands forming. It gives an estimate of the water stored: about 1 700 000 cubic meters on its website, and about 1 200 000 cubic meters in its 2016 chapter. Both are ABA's own figures; we have found no one else who measured them.
 
 ### How it works, and how the community keeps it alive
