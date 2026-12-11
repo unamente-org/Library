@@ -4,6 +4,7 @@ id: "sodis-disinfecting-drinking-water-with-a-clear-bottle-and-sunshine"
 url: "/pt/library/sodis-disinfecting-drinking-water-with-a-clear-bottle-and-sunshine/"
 title: "SODIS — Desinfetar a água potável com uma garrafa transparente e luz solar"
 summary: "Desinfete a água potável com uma garrafa de plástico transparente e um dia de sol. Entenda como o método funciona, quando falha — água turva, sol fraco, dificuldade de manter a rotina diária — e o que se sabe sobre o plástico."
+description: "Desinfetar a água de beber com uma garrafa de plástico transparente e um dia de sol. Quando o método falha: água turva, sol fraco, rotina diária."
 status: published
 lane: ["Solutions"]
 category: ["Water", "Health"]
@@ -13,7 +14,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-20"
-live_updated_on: "2026-12-04"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/sodis-disinfecting-drinking-water-with-a-clear-bottle-and-sunshine"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1792622021245-4QC8G4510LFTVA1XQBGU/image_416d69b4+%281%29.jpg"
 place:

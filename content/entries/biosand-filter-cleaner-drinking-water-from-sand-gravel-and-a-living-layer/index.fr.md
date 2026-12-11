@@ -5,6 +5,7 @@ id: "biosand-filter-cleaner-drinking-water-from-sand-gravel-and-a-living-layer"
 url: "/fr/library/biosand-filter-cleaner-drinking-water-from-sand-gravel-and-a-living-layer/"
 title: "Filtre biosable : de l’eau potable plus propre grâce au sable, au gravier et à une couche vivante"
 summary: "Un filtre à sable que vous pouvez construire chez vous et qui a réduit la diarrhée lors d’un essai rigoureux. Comment il fonctionne, le travail qu’il demande et quand il ne vous protège pas."
+description: "Un filtre à sable à construire chez soi pour une eau de boisson plus propre. Comment il fonctionne, le travail qu'il demande et quand il ne protège pas."
 status: published
 lane: ["Solutions"]
 category: ["Water", "Health"]
@@ -14,7 +15,7 @@ setting: "Both"
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-11-17"
-live_updated_on: "2026-12-05"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/biosand-filter-cleaner-drinking-water-from-sand-gravel-and-a-living-layer"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1794935122288-FMJUEIGJ007BYAR4V72B/BIOSAND_2026-11-17b.jpg"
 place:

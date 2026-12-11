@@ -4,6 +4,7 @@ id: "push-pull-companion-planting-that-beats-two-pests-at-once"
 url: "/fr/library/push-pull-companion-planting-that-beats-two-pests-at-once/"
 title: "Push-Pull — des plantes compagnes qui viennent à bout de deux ravageurs à la fois"
 summary: "Des plantes compagnes qui éloignent du maïs les foreurs de tiges et font s'effondrer le striga : comment ça marche, et pourquoi la rareté des semences de desmodium est le véritable obstacle."
+description: "Des plantes compagnes qui éloignent du maïs les foreurs de tiges et font reculer le striga. Comment ça marche, et pourquoi les semences de desmodium manquent."
 status: published
 lane: ["Solutions"]
 category: ["Food"]
@@ -13,7 +14,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: false # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-12-04"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/push-pull-companion-planting-that-beats-two-pests-at-once"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1791425479361-U1OL88V8A7HFETJQCBO1/PUSH-PULL.jpg"
 place:

@@ -4,6 +4,7 @@ id: "ticino-biomasa-a-town-powered-by-peanut-shells"
 url: "/pt/library/ticino-biomasa-a-town-powered-by-peanut-shells/"
 title: "Ticino Biomasa — uma cidadezinha movida a cascas de amendoim"
 summary: "A história de uma cidadezinha argentina abastecida pela usina de biomassa de uma empresa de amendoim: o que é transferível na ideia de transformar resíduo de lavoura em energia, contado com honestidade."
+description: "Uma cidadezinha argentina abastecida pela usina de biomassa de uma empresa de amendoim. O que dá para aprender sobre gerar energia com resíduos de lavoura."
 status: published
 lane: ["Story"]
 category: ["Energy"]
@@ -13,7 +14,7 @@ setting: ""
 entry_type: "Social Enterprise"
 safety_figures: false   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-12-03"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/ticino-biomasa-a-town-powered-by-peanut-shells"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1795283159207-V2Q8VNZ2ERHF82TCWX5L/TICINO_BIOMASA_2026-11-19.jpg"
 place:

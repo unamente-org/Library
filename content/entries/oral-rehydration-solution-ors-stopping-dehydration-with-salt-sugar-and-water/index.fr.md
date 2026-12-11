@@ -4,6 +4,7 @@ id: "oral-rehydration-solution-ors-stopping-dehydration-with-salt-sugar-and-wate
 url: "/fr/library/oral-rehydration-solution-ors-stopping-dehydration-with-salt-sugar-and-water/"
 title: "Solution de réhydratation orale (SRO) — Traiter la déshydratation avec du sel, du sucre et de l’eau"
 summary: "Une boisson à base de sel, de sucre et d’eau propre qui corrige la déshydratation due à la diarrhée. Comment la préparer chez vous en toute sécurité, quand préférer un sachet prêt à l’emploi et quand elle ne suffit pas."
+description: "Solution de réhydratation orale contre la déshydratation due à la diarrhée : sachet ou préparation maison aux bonnes mesures, et quand elle ne suffit pas."
 status: published
 lane: ["Solutions"]
 category: ["Health"]

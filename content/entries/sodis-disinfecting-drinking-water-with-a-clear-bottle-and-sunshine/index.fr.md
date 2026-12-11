@@ -4,6 +4,7 @@ id: "sodis-disinfecting-drinking-water-with-a-clear-bottle-and-sunshine"
 url: "/fr/library/sodis-disinfecting-drinking-water-with-a-clear-bottle-and-sunshine/"
 title: "SODIS — Désinfecter l’eau potable avec une bouteille transparente et du soleil"
 summary: "Désinfectez l’eau potable avec une bouteille en plastique transparente et une journée de soleil. Comment la méthode fonctionne, quand elle échoue — eau trouble, soleil trop faible, nécessité d’une pratique quotidienne — et ce que l’on sait du plastique."
+description: "Désinfecter l'eau de boisson avec une bouteille en plastique transparente et une journée de soleil. Quand la méthode échoue : eau trouble, soleil faible."
 status: published
 lane: ["Solutions"]
 category: ["Water", "Health"]
@@ -13,7 +14,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-20"
-live_updated_on: "2026-12-04"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/sodis-disinfecting-drinking-water-with-a-clear-bottle-and-sunshine"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1792622021245-4QC8G4510LFTVA1XQBGU/image_416d69b4+%281%29.jpg"
 place:

@@ -5,6 +5,7 @@ id: "beehive-fences-keeping-elephants-out-with-bees"
 url: "/es/library/beehive-fences-keeping-elephants-out-with-bees/"
 title: "Cercas de colmenas: mantener a los elefantes lejos con abejas"
 summary: "Cercas de colmenas vivas que hacen dar media vuelta a los elefantes que asaltan cultivos y dan miel a los agricultores: cómo funcionan, y por qué solo disuaden las colmenas habitadas."
+description: "Cómo funcionan las cercas de colmenas que alejan a los elefantes de los cultivos y dan miel, y por qué solo sirven las colmenas habitadas."
 status: published
 lane: ["Solutions"]
 category: ["Human-Wildlife Coexistence"]
@@ -22,7 +23,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-04"
+live_updated_on: "2026-12-11"
 ---
 *Los elefantes les tienen miedo a las abejas. Una cerca de colmenas vivas convierte ese miedo en una barrera que además produce miel.*
 

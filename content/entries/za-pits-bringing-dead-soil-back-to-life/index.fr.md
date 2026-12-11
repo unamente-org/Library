@@ -4,6 +4,7 @@ id: "za-pits-bringing-dead-soil-back-to-life"
 url: "/fr/library/za-pits-bringing-dead-soil-back-to-life/"
 title: "Les poquets zaï — redonner vie à un sol mort"
 summary: "Des poquets de plantation zaï qui retiennent l'eau et le compost pour remettre en culture un sol aride encroûté : la méthode, les rendements, et le véritable coût du creusage à la main."
+description: "La technique du zaï : des poquets qui retiennent l'eau et le compost pour remettre en culture un sol aride encroûté. Les rendements et le vrai coût du creusage."
 status: published
 lane: ["Solutions"]
 category: ["Soil"]
@@ -13,7 +14,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: false   # Verus, 20 November 2026
 published_on: "2026-09-21"
-live_updated_on: "2026-12-04"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/za-pits-bringing-dead-soil-back-to-life"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1790005552559-8J0I06UITCBDQLDSTS5C/zai_pits_1500x1500.jpg"
 place:

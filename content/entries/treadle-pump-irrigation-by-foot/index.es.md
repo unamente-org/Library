@@ -5,6 +5,7 @@ id: "treadle-pump-irrigation-by-foot"
 url: "/es/library/treadle-pump-irrigation-by-foot/"
 title: "Bomba de pedal: riego con los pies"
 summary: "Una bomba de riego movida con los pies para pequeños agricultores, sin combustible ni electricidad: cómo funciona, y por qué conviene con agua poco profunda y parcelas pequeñas. Diseño abierto."
+description: "Una bomba de riego que se mueve con los pies, para pequeños agricultores. Cómo funciona, por qué conviene con agua poco profunda y parcelas pequeñas. Diseño abierto."
 status: published
 lane: ["Solutions"]
 category: ["Water"]
@@ -22,7 +23,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-01"
+live_updated_on: "2026-12-11"
 ---
 *El agua subterránea estaba a pocos metros bajo los campos, pero sin electricidad ni combustible los agricultores no podían alcanzarla. La respuesta fue una bomba que se mueve con las propias piernas.*
 

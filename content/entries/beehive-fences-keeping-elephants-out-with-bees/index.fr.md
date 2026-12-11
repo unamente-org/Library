@@ -4,6 +4,7 @@ id: "beehive-fences-keeping-elephants-out-with-bees"
 url: "/fr/library/beehive-fences-keeping-elephants-out-with-bees/"
 title: "Les clôtures de ruches — éloigner les éléphants grâce aux abeilles"
 summary: "Des clôtures faites de ruches vivantes qui repoussent les éléphants venus piller les cultures et donnent du miel aux agriculteurs : comment elles fonctionnent, et pourquoi seules les ruches habitées dissuadent."
+description: "Comment des clôtures de ruches vivantes éloignent les éléphants des cultures et donnent du miel, et pourquoi seules les ruches habitées fonctionnent."
 status: published
 lane: ["Solutions"]
 category: ["Human-Wildlife Coexistence"]
@@ -13,7 +14,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: false # Verus, 20 November 2026
 published_on: "2026-09-21"
-live_updated_on: "2026-12-04"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/beehive-fences-keeping-elephants-out-with-bees"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1790005626000-2T1PF2X006FL3GB191Z7/beehive_fence_1500x1500.jpg"
 place:

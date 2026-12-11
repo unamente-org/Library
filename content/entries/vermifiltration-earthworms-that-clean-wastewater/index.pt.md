@@ -5,6 +5,7 @@ id: "vermifiltration-earthworms-that-clean-wastewater"
 url: "/pt/library/vermifiltration-earthworms-that-clean-wastewater/"
 title: "Vermifiltração — Minhocas que tratam águas residuais"
 summary: "Um leito de minhocas e brita que trata águas residuais domésticas sem produtos químicos nem eletricidade. Como funciona e que tipo de água ele não consegue tratar."
+description: "Um leito de minhocas e brita que trata águas residuais domésticas sem produtos químicos nem eletricidade. Como funciona e que água ele não consegue tratar."
 status: published
 lane: ["Solutions"]
 category: ["Water"]
@@ -14,7 +15,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-12-04"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/vermifiltration-earthworms-that-clean-wastewater"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1795026025836-NU5YMXZWJ7AEKHY98GRB/Vermifiltration_TreatedWater_Graywater_2026-11-17.jpg"
 place:

@@ -5,6 +5,7 @@ id: "oga-sanitised-human-urine-as-fertilizer"
 url: "/pt/library/oga-sanitised-human-urine-as-fertilizer/"
 title: "Oga — Urina humana higienizada como fertilizante"
 summary: "Agricultoras do Níger transformaram urina humana armazenada em fertilizante nitrogenado. O protocolo, os resultados medidos e as condições em que o método não funciona."
+description: "No Níger, agricultoras transformaram urina humana armazenada em fertilizante nitrogenado. O protocolo, os resultados medidos e quando o método não funciona."
 status: published
 lane: ["Solutions"]
 category: ["Soil", "Food"]
@@ -14,7 +15,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-11-17"
-live_updated_on: "2026-12-07"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/oga-sanitised-human-urine-as-fertilizer"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1794932841892-GJRGIFV3BB4GI99BARDG/OGA_2026-11-17.jpg"
 place:
