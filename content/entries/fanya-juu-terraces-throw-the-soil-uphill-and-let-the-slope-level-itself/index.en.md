@@ -2,11 +2,11 @@
 # Published by Umbral from claude/UnaMente_Entry_FanyaJuu_Lane1_WEBDRAFT_2026-11-27 (Alba), Content passed by Verus
 # 26 November 2026 10:52 and 10:57 (five edits, all in), Trust Moderate confirmed; archives by Umbral 27 November.
 # Header values from the draft's "set in the editor" block. Entry date set to the day it went onto the preview, as the draft asks.
-# Related entries (Half-moons, Deep bed farming) held until those entries are live. Picture is Cimiento's, after Verus's pass.
 id: "fanya-juu-terraces-throw-the-soil-uphill-and-let-the-slope-level-itself"
 url: "/library/fanya-juu-terraces-throw-the-soil-uphill-and-let-the-slope-level-itself/"
 title: "Fanya Juu Terraces: Throw the Soil Uphill, and Let the Slope Level Itself"
 summary: "Fanya juu means \"throw it upwards\" in Kiswahili: terraces farmers build on slopes, which level themselves over the years. How they are made, the work they take, and their limits."
+related: ["half-moons-catch-the-rain-on-bare-crusted-ground", "deep-bed-farming-break-hard-soil-once-then-grow-more-maize-on-raised-beds"]
 status: published
 lane: ["Solutions"]
 category: ["Soil", "Food", "Water"]
@@ -18,7 +18,7 @@ safety_figures: true
 entry_date: "2026-11-27"
 documented_by: "UnaMente"
 published_on: "2026-11-27"
-live_updated_on: "2026-12-07"
+live_updated_on: "2026-12-11"
 place:
   country: "Kenya"
   region: "Machakos and East Africa"
