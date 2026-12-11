@@ -8,6 +8,7 @@ id: "deep-bed-farming-break-hard-soil-once-then-grow-more-maize-on-raised-beds"
 url: "/library/deep-bed-farming-break-hard-soil-once-then-grow-more-maize-on-raised-beds/"
 title: "Deep Bed Farming: Break Hard Soil Once, Then Grow More Maize on Raised Beds"
 summary: "Breaking the hard layer under the soil once, then growing maize on raised beds that hold the rain: how it works in Malawi, what it costs in work, and its limits."
+related: ["za-pits-bringing-dead-soil-back-to-life", "half-moons-catch-the-rain-on-bare-crusted-ground", "oga-sanitised-human-urine-as-fertilizer"]
 status: published
 lane: ["Solutions"]
 category: ["Soil", "Food"]
@@ -19,7 +20,7 @@ safety_figures: true
 entry_date: "2026-12-05"
 documented_by: "UnaMente"
 published_on: "2026-12-05"
-live_updated_on: "2026-12-07"
+live_updated_on: "2026-12-11"
 place:
   country: "Malawi"
   region: "northern, central and southern regions"

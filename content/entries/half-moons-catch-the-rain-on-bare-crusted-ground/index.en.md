@@ -8,6 +8,7 @@ id: "half-moons-catch-the-rain-on-bare-crusted-ground"
 url: "/library/half-moons-catch-the-rain-on-bare-crusted-ground/"
 title: "Half-Moons: Catch the Rain on Bare, Crusted Ground"
 summary: "Half-moon basins catch the rain on bare, crusted Sahel land. How to dig them, why manure matters as much as the basin, and when they do not work."
+related: ["za-pits-bringing-dead-soil-back-to-life", "deep-bed-farming-break-hard-soil-once-then-grow-more-maize-on-raised-beds", "farmer-managed-natural-regeneration-niger"]
 status: published
 lane: ["Solutions"]
 category: ["Soil", "Food", "Water"]
@@ -19,7 +20,7 @@ safety_figures: true
 entry_date: "2026-12-05"
 documented_by: "UnaMente"
 published_on: "2026-12-05"
-live_updated_on: "2026-12-05"
+live_updated_on: "2026-12-11"
 place:
   country: "Niger"
   region: "Tahoua region; now used across the Sahel"
