@@ -13,7 +13,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-12-04"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/solar-food-dryer-preserving-a-harvest-with-sun-and-airflow"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1795283130820-XFD15QDBOGWRGQ01FDLP/SOLAR_FOOD_DRYER_2026-11-19.jpg"
 place:

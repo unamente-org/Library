@@ -13,7 +13,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-11-23"
+live_updated_on: "2026-12-11"
 source_page: "https://www.unamente.org/library/azolla-a-water-fern-that-fertilizes-a-rice-paddy-for-free"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1795283039539-S30VEND0T223VKUEH6KW/AZOLLA_2026-11-19.jpg"
 place:
