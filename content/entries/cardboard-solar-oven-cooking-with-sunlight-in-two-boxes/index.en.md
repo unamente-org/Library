@@ -11,7 +11,7 @@ status: published
 lane: ["Solutions"]
 category: ["Energy", "Food"]
 trust: ["Limited"]
-maturity: ""
+maturity: "Tested"
 setting: "Both"
 entry_type: "Technical"
 safety_figures: true
