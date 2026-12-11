@@ -3,7 +3,7 @@
      each section with its description and its entries; the old front page lives at /browse/. Other languages keep the old page. */ -}}
 {{- if eq site.Language.Lang site.Params.defaultLang }}
 <article class="overview">
-  <p class="testnote">Preview only: not live.</p>
+  {{ if ne .Params.status "published" }}<p class="testnote">Preview only: not live.</p>{{ end }}
   {{ partial "mt-widget.html" . }}
   <h1>{{ site.Title }}</h1>
   <section class="intro">{{ partial "content.html" .Content }}</section>

@@ -1,6 +1,6 @@
 {{ define "main" }}
 <article class="overview">
-  <p class="testnote">Preview only: not live.</p>
+  {{ if ne .Params.status "published" }}<p class="testnote">Preview only: not live.</p>{{ end }}
   <h1>{{ .Title }}</h1>
   <ul>{{ range .RegularPages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
 </article>
