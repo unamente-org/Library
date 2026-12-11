@@ -92,6 +92,12 @@ In that trial the difference was not a matter of degree. Millet grew best in par
 **Common failures, and how to avoid them.** Pruning too hard or too rarely — the stems need the regular cycle, not one heroic session. Leaving regrowth unprotected for a single bad season, which can undo years. Treating the grazing agreement as a formality rather than the load-bearing part of the practice. And letting density rise without thinning, on the assumption that more trees must be better.
 {{< /safety >}}
 
+### What keeps it running
+
+{{< safety >}}
+The upkeep never really stops. The farmer, or the family, prunes the kept stems every two to six months, protects the regrowth from animals and fire every season, and later harvests on a rotation so the trees are not cleared again. The manual gives the cycle, not the hours; nobody we read has measured how much time it takes a household in a year. What undoes it is grazing animals, fire, or a return to clearing, and one bad season without protection can undo years. Putting it right needs nothing bought: a cutting tool and the knowledge of which stems to keep. The harder part is the grazing agreement with neighbors, and that only the community can mend. It spread mostly farmer to farmer for forty years after the first project, and the 2023 review credits farmers with most of the adoption, so it does not depend on one organization staying. But the same review found tree loss where village management committees were missing or there was conflict, and it names a lack of maintenance and ownership by the people projects were meant to serve as a standing risk. The regreened area given above shows how far the practice has spread; it is not a count of how many farmers kept it up, or how many stopped. Still in use, years later: not measured.
+{{< /safety >}}
+
 ### Where it has been replicated
 
 FMNR is promoted in Ethiopia, Kenya, Ghana, Myanmar and across Spanish-speaking countries, and the field manual exists in several languages. But the measured evidence base is overwhelmingly Nigerien, and we are not going to present promotion as proof.
