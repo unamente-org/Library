@@ -24,7 +24,7 @@
   {{- $pk := or (eq .Section "preserved-knowledge") (and (eq .Section "entries") (in (.Params.lane | default slice) "Preserved Knowledge")) }}
   {{- $cam := eq .Section "calling-all-minds" }}
   {{- $ss := or .IsHome (eq .Section "browse") (and (eq .Section "entries") (not $pk)) }}
-  {{- /* PREVIEW ONLY: in English, Solutions & Stories now lives at /browse/ (the front page is the section overview). */ -}}
+  {{- /* In English (live 11 December 2026, Daniela's yes), Solutions & Stories now lives at /browse/ (the front page is the section overview). */ -}}
   {{- $ssurl := cond (and (eq site.Language.Lang site.Params.defaultLang) (site.GetPage "/browse")) ("/browse/" | relURL) ("/" | relLangURL) }}
   {{- /* Each section link goes to the page in this language if it exists, otherwise to the English one. */ -}}
   {{- $pkp := site.GetPage "/preserved-knowledge" }}{{ $camp := site.GetPage "/calling-all-minds" }}

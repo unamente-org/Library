@@ -5,6 +5,6 @@ title: "Preserved Knowledge: everything in the library"
 section_lane: "Preserved Knowledge"
 section_name: "Preserved Knowledge"
 weight: 8
-status: draft
+status: published
 ---
 Knowledge that belongs to the peoples who keep it. Each entry names the practice, its people and its place, and links to the custodians. Read the full entry to learn more, with respect.
