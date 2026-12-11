@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{- /* Section overview page (Daniela 6 December 2026; Verus's five conditions under handoff 2026-12-06_1132).  Live 11 December 2026 (Daniela's yes, 11:15). */ -}}
+<article class="overview">
+  {{ if ne .Params.status "published" }}<p class="testnote">Preview only: not live.</p>{{ end }}
+  {{ partial "mt-widget.html" . }}
+  <h1>{{ .Title }}</h1>
+  {{ partial "content.html" .Content }}
+  {{ partial "overview-list.html" (dict "cat" .Params.section_category "lane" .Params.section_lane) }}
+  <p class="ov-browse"><a href="{{ "/browse/" | relURL }}">Browse and filter all entries</a></p>
+</article>
+{{ end }}

@@ -1,4 +1,4 @@
-<header class="site-header wrap">
+<header class="site-header wrap notranslate">
   <a class="brand" href="{{ "/" | relLangURL }}" aria-label="{{ T "home_aria" }}">
     {{- /* The logo from Daniela's Brand and Logo Files (August 2026 set): dark ink on light backgrounds,
          light ink when the reader's device is in dark mode. */ -}}
@@ -23,11 +23,13 @@
        Preserved Knowledge opens the library filtered to that lane until its own page exists. */ -}}
   {{- $pk := or (eq .Section "preserved-knowledge") (and (eq .Section "entries") (in (.Params.lane | default slice) "Preserved Knowledge")) }}
   {{- $cam := eq .Section "calling-all-minds" }}
-  {{- $ss := or .IsHome (and (eq .Section "entries") (not $pk)) }}
+  {{- $ss := or .IsHome (eq .Section "browse") (and (eq .Section "entries") (not $pk)) }}
+  {{- /* In English (live 11 December 2026, Daniela's yes), Solutions & Stories now lives at /browse/ (the front page is the section overview). */ -}}
+  {{- $ssurl := cond (and (eq site.Language.Lang site.Params.defaultLang) (site.GetPage "/browse")) ("/browse/" | relURL) ("/" | relLangURL) }}
   {{- /* Each section link goes to the page in this language if it exists, otherwise to the English one. */ -}}
   {{- $pkp := site.GetPage "/preserved-knowledge" }}{{ $camp := site.GetPage "/calling-all-minds" }}
   <nav class="sections" aria-label="{{ T "nav_sections" }}">
-    <a href="{{ "/" | relLangURL }}"{{ if $ss }} aria-current="page"{{ end }}>{{ T "sec_ss" }}</a>
+    <a href="{{ $ssurl }}"{{ if $ss }} aria-current="page"{{ end }}>{{ T "sec_ss" }}</a>
     <a href="{{ with $pkp }}{{ .RelPermalink }}{{ else }}{{ "/preserved-knowledge/" | relURL }}{{ end }}" class="pk"{{ if $pk }} aria-current="page"{{ end }}>{{ T "sec_pk" }}</a>
     <a href="{{ with $camp }}{{ .RelPermalink }}{{ else }}{{ "/calling-all-minds/" | relURL }}{{ end }}"{{ if $cam }} aria-current="page"{{ end }}>{{ T "sec_cam" }}</a>
   </nav>

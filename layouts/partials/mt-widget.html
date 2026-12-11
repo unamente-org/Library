@@ -1,0 +1,41 @@
+{{- /* Machine-translation widget (GTranslate, free), only on overview pages (Daniela 11:38 and 12:05, 6 December 2026; Verus's conditions under Ducky's handoff 2026-12-06_1132).
+     Never on library entries. The menu leaves out the languages we have as real pages (Spanish, French, Portuguese); readers of those use the language switcher above.
+     Disclaimer: Alba's longer wording, passed by Verus 12:05. Live 11 December 2026 (Daniela's yes, 11:15). */ -}}
+<p class="realpages realpages-top notranslate">{{ range site.Languages }}{{ if ne .Lang site.Params.defaultLang }}<a href="{{ printf "/%s/" .Lang | relURL }}" lang="{{ .Lang }}" hreflang="{{ .Lang }}">{{ index (dict "es" "Leer en español" "fr" "Lire en français" "pt" "Ler em português") .Lang | default .LanguageName }}</a> {{ end }}{{ end }}</p>
+<div class="mt-disclaimer"><p><strong>Automatic translation.</strong> A computer translated this page so you can see what is in our library. It may have mistakes. Before you build, use or try anything, read the full entry in the language it was written in.</p>
+<div class="gtranslate_wrapper"></div></div>
+{{- /* Spanish, French and Portuguese are in the menu too, but picking one opens our own pages in that language, never the machine version
+     (Daniela's point 1, 11:32; her question 12:19). */ -}}
+<script>
+document.addEventListener('change', function (e) {
+  var t = e.target;
+  if (!t || !t.classList || !t.classList.contains('gt_selector')) return;
+  var lang = (t.value || '').split('|')[1];
+  var ours = { {{ range site.Languages }}{{ if ne .Lang site.Params.defaultLang }}"{{ .Lang }}": "{{ printf "/%s/" .Lang | relURL }}",{{ end }}{{ end }} };
+  if (ours[lang]) { e.stopImmediatePropagation(); e.preventDefault(); t.value = 'en|en'; window.location.href = ours[lang]; }
+}, true);
+</script>
+<script>window.gtranslateSettings = {"default_language":"en","languages":["en","es","fr","pt","ar","am","ay","bn","zh-CN","de","gn","ha","hi","id","ig","it","km","rw","mg","ne","ny","fa","qu","ru","so","sw","ta","te","th","tr","ur","vi","yo","zu"],"wrapper_selector":".gtranslate_wrapper"}</script>
+<script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
+{{- /* Menu labels: each language in its own name, English in brackets, sorted by the native name (US Web Design System, W3C-based guides;
+     Cimiento's findings 12:45). GTranslate's free menu has no label for Aymara, Guarani, Kinyarwanda and Quechua and shows "undefined" (Alba, 12:52). */ -}}
+<script>
+(function () {
+  var names = {"en":"English","es":"Español","fr":"Français","pt":"Português","ar":"العربية (Arabic)","am":"አማርኛ (Amharic)","ay":"Aymar aru (Aymara)","bn":"বাংলা (Bengali)","zh-CN":"中文 (Chinese)","de":"Deutsch (German)","gn":"Avañe'ẽ (Guarani)","ha":"Hausa","hi":"हिन्दी (Hindi)","id":"Bahasa Indonesia (Indonesian)","ig":"Igbo","it":"Italiano (Italian)","km":"ខ្មែរ (Khmer)","rw":"Ikinyarwanda (Kinyarwanda)","mg":"Malagasy","ne":"नेपाली (Nepali)","ny":"Chichewa","fa":"فارسی (Persian)","qu":"Runa Simi (Quechua)","ru":"Русский (Russian)","so":"Soomaali (Somali)","sw":"Kiswahili (Swahili)","ta":"தமிழ் (Tamil)","te":"తెలుగు (Telugu)","th":"ไทย (Thai)","tr":"Türkçe (Turkish)","ur":"اردو (Urdu)","vi":"Tiếng Việt (Vietnamese)","yo":"Yorùbá (Yoruba)","zu":"isiZulu (Zulu)"};
+  function relabel() {
+    var sel = document.querySelector('.gtranslate_wrapper select');
+    if (!sel || sel.dataset.relabelled) return !!sel;
+    var keep = [], rest = [];
+    Array.prototype.forEach.call(sel.options, function (o) {
+      var l = (o.value || '').split('|')[1];
+      if (names[l]) { o.textContent = names[l]; o.setAttribute('dir', 'auto'); }
+      if (!l || ['en','es','fr','pt'].indexOf(l) > -1) keep.push(o); else rest.push(o);
+    });
+    rest.sort(function (a, b) { return a.textContent.localeCompare(b.textContent); });
+    keep.concat(rest).forEach(function (o) { sel.appendChild(o); });
+    sel.dataset.relabelled = '1';
+    return true;
+  }
+  var n = 0, t = setInterval(function () { if (relabel() || ++n > 100) clearInterval(t); }, 100);
+})();
+</script>

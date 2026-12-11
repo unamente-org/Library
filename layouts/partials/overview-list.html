@@ -1,0 +1,18 @@
+{{- /* One section's entries for the overview pages: title, lane, card summary, link, and the safety marker (Verus, 6 December 2026).
+     Built only from the entries themselves, so it never drifts from them. Call with (dict "cat" "Water"). */ -}}
+{{- $entries := where (where site.RegularPages "Section" "entries") "Params.category" "intersect" (slice .cat) -}}
+{{- if .lane }}{{ $entries = where (where site.RegularPages "Section" "entries") "Params.lane" "intersect" (slice .lane) }}{{ end -}}
+{{- if .uncategorised }}{{ $entries = slice }}{{ range where site.RegularPages "Section" "entries" }}{{ if not .Params.category }}{{ $entries = $entries | append . }}{{ end }}{{ end }}{{ end -}}
+{{- if not site.Params.testBuild }}{{ $entries = where $entries "Params.status" "published" }}{{ end -}}
+<ul class="overview-list">
+  {{- range sort $entries "Title" }}
+  <li{{ with index hugo.Data.illustrations .Params.id }} class="has-thumb"{{ end }}>
+    {{- /* Small picture beside each line (Daniela, 12:26): the entry's card picture, or its square one. Decorative here, so empty alt; the title says what it is. */ -}}
+    {{- with index hugo.Data.illustrations .Params.id }}{{ $d := . }}{{ with resources.Get (printf "illustrations/%s" ($d.card_file | default $d.file)) }}{{ $t := .Fill "160x90 q75" }}<a class="ov-thumb" href="{{ $.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ $t.RelPermalink }}" width="160" height="90" alt="" loading="lazy"></a>{{ end }}{{ end }}
+    <a href="{{ .RelPermalink }}" class="notranslate"><strong>{{ .Title }}</strong></a>
+    <span class="ov-lane">{{ delimit .Params.lane ", " }}</span>
+    {{ with .Params.summary }}<p class="summary">{{ . }}</p>{{ end }}
+    {{- if strings.Contains .RawContent "{{< safety >}}" }}<p class="ov-safety">Includes safety instructions: read the full page before trying this.</p>{{ end }}
+  </li>
+  {{- end }}
+</ul>
