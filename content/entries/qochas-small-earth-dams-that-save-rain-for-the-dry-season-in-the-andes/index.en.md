@@ -83,7 +83,7 @@ The desco manual is the guide. In outline:
 1. **Choose the site with the community.** A natural hollow that collects water, on earth, not rock.
 2. **Agree on who uses the water,** and write it down.
 3. **Ask the water authority for permission** before building.
-4. **Build the dike,** and for a larger dam its spillway and outlet pipe, as the manual shows.
+4. **Build the dike** with a safe way for extra water to spill over without washing it out (for a larger dam, the spillway and outlet pipe the manual shows).
 5. **Fill it only halfway in the first year,** while the dike settles.
 6. **Protect the pasture around it** from grazing animals.
 {{< /safety >}}

@@ -66,7 +66,7 @@ The single most important step is site selection — the right location matters 
 Yields vary greatly from site to site. A 2012 review of fog collection projects worldwide, whose authors include members of the El Tofo team, gives 3 to 10 liters per square meter of mesh a day as the typical yearly average for working projects. For a large collector of about 40 square meters, that works out to roughly 120 to 400 liters a day (our arithmetic).
 
 {{< safety >}}
-•      Fog water is usually safe to drink — a 2012 review of fog collection worldwide found it will be in most cases. But fog forms close to the ground and picks up more from the air than rain does. Near power plants or industry, researchers measured higher levels of some metals in fog at a site on the Chilean coast. So have the water tested before people drink it, as you would any new water supply. Boiling kills germs but does not remove metals — it concentrates them — and the sand filter does not remove them either.
+•      Have the water tested before anyone drinks it. A 2012 review of fog collection worldwide found fog water safe in most cases, but not all. But fog forms close to the ground and picks up more from the air than rain does. Near power plants or industry, researchers measured higher levels of some metals in fog at a site on the Chilean coast. Boiling kills germs but does not remove metals — it concentrates them — and the sand filter does not remove them either.
 
 •      Can last 10+ years with basic maintenance.
 
