@@ -23,7 +23,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-11"
+live_updated_on: "2026-12-12"
 ---
 *Pequeños hoyos cavados a mano en una tierra demasiado dura para que entre la lluvia. Un puñado de estiércol en cada uno. En el Sahel, esto recuperó tierras que todos habían dado por perdidas.*
 
