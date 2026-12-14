@@ -20,7 +20,7 @@ safety_figures: true
 entry_date: "2026-12-05"
 documented_by: "UnaMente"
 published_on: "2026-12-05"
-live_updated_on: "2026-12-11"
+live_updated_on: "2026-12-14"
 place:
   country: "Niger"
   region: "Tahoua region; now used across the Sahel"
