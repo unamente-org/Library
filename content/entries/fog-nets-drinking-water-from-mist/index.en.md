@@ -23,7 +23,7 @@ place:
 credits: []
 sources: []   # the entry's Sources line is in the body, copied unchanged
 ---
-On one of the driest coastlines on Earth, communities pull clean water out of the fog. The water was always there — what was missing was the net.
+On one of the driest coastlines on Earth, communities pull water out of the fog. The water was always there — what was missing was the net. Like any untreated water, it has to be tested before anyone drinks it.
 
 **At a glance**
 
