@@ -129,4 +129,8 @@ Nothing here is patented. The Tropenbos review may be reproduced for non-commerc
 7. *Manual de Regeneración natural asistida por la comunidad (FMNR)*, World Vision Australia. <https://fmnrhub.com.au/wp-content/uploads/2024/05/Manual-FMNR-ESP-web-version.pdf> (archived: <https://web.archive.org/web/20250317155617/https://fmnrhub.com.au/wp-content/uploads/2024/05/Manual-FMNR-ESP-web-version.pdf>) — the Castellano edition of the manual.
 8. T. S. Sida, F. Baudron, H. Kim and K. E. Giller, "Climate-smart agroforestry: *Faidherbia albida* trees buffer wheat against climatic extremes in the Central Rift Valley of Ethiopia," *Agricultural and Forest Meteorology* 248 (2018), pages 339–347. DOI 10.1016/j.agrformet.2017.10.013 — **paywalled; we have read the abstract only**, and cite it as a lead rather than as evidence.
 
+Also available in Hausa: *Dabarun manoma domin dadaito da sauyin yanayi a kasar Nijer* (Farmers' ways of adapting to climate change in Niger), a radio script (Farm Radio International, 2 December 2022) — <https://scripts.farmradio.fm/hau/rubutun-rediyo/dabarun-manoma-domin-dadaito-da-sauyin-yanayi-kasar-nijer/>
+
+Also available in Kiswahili: the FMNR trainer workshop manual in Kiswahili (World Vision, 2024) — <https://fmnrhub.com.au/wp-content/uploads/2025/07/FMNR-Training-Workshop-Manual-Swahili.pdf>
+
 *UnaMente — Minds everywhere, solutions for everyone.*
