@@ -22,6 +22,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
+live_updated_on: "2026-12-15"
 ---
 Transformar resíduos vegetais em carvão e incorporá-lo ao solo é uma ideia antiga, com resultados que variam de acordo com o solo.
 
