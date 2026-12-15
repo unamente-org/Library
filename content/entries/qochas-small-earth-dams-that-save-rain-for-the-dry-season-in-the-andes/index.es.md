@@ -5,7 +5,7 @@
 id: "qochas-small-earth-dams-that-save-rain-for-the-dry-season-in-the-andes"
 url: "/es/library/qochas-small-earth-dams-that-save-rain-for-the-dry-season-in-the-andes/"
 title: "Qochas: pequeños diques de tierra que guardan la lluvia para la época seca en los Andes"
-summary: "Pequeños diques de tierra que retienen el agua de lluvia en las alturas de los Andes para la época seca y las sequías. Cómo los construyen las comunidades, cuánto trabajo requieren y qué falta por saber."
+summary: "Pequeñas represas de tierra que almacenan agua de lluvia en las zonas altas de los Andes para la temporada seca y las sequías: cómo las construyen las comunidades, cuánto trabajo requieren y qué se desconoce."
 status: published
 lane: ["Solutions"]
 category: ["Water", "Soil"]

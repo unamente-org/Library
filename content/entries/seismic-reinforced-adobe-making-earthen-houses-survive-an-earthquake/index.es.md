@@ -4,6 +4,7 @@
 id: "seismic-reinforced-adobe-making-earthen-houses-survive-an-earthquake"
 url: "/es/library/seismic-reinforced-adobe-making-earthen-houses-survive-an-earthquake/"
 title: "Adobe con refuerzo sísmico — Cómo ayudar a que las casas de tierra se mantengan en pie durante un terremoto"
+summary: "Cómo el refuerzo con malla ayuda a que las casas de adobe no se desarmen durante los sismos, qué muestran los ensayos en mesas sísmicas, cómo se recoge la técnica en la normativa peruana de construcción y cuáles son sus límites."
 status: published
 lane: ["Solutions"]
 category: ["Shelter"]

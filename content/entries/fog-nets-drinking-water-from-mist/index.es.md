@@ -4,6 +4,7 @@
 id: "fog-nets-drinking-water-from-mist"
 url: "/es/library/fog-nets-drinking-water-from-mist/"
 title: "Atrapanieblas — Agua potable a partir de la niebla"
+summary: "Cómo las comunidades recogen agua de la niebla costera con mallas pasivas, cómo y dónde funciona el método y cuáles son sus límites. Información gratuita y abierta."
 status: published
 lane: ["Solutions"]
 category: ["Water"]
