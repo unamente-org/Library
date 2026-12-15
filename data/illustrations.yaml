@@ -122,6 +122,8 @@ biochar-charcoal-that-rebuilds-soil:
   ai_generated: true
   status: current
   alt: "A cone-shaped open kiln dug into the ground, with plant waste turning into black charcoal under a flame, above a cross-section of dark, charcoal-enriched soil."
+  alt_pt: "Forno cônico aberto, escavado no chão, com resíduos vegetais se transformando em carvão sob a chama. Abaixo, um corte mostra o solo escuro enriquecido com carvão."   # Lupa, passed by Verus 15 December (handoff 1001)
+  alt_es: "Horno cónico abierto, excavado en el suelo, donde los residuos vegetales se convierten en carbón negro bajo la llama. Debajo, un corte muestra la tierra oscura enriquecida con carbón."   # Lupa, passed by Verus 15 December (handoff 1001)
 
 oyster-mushrooms-on-bagasse-food-from-a-waste:
   file: "oyster-mushrooms-on-bagasse-food-from-a-waste.jpg"
