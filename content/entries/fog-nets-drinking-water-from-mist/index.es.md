@@ -1,0 +1,93 @@
+---
+# Traducción al castellano revisada por Lupa (texto completo, Drive "External AI communication"), dictaminada por Verus el 14 de diciembre de 2026 (handoff 2026-12-14_1611).
+# Los recuadros de seguridad y la línea de fuentes se copiaron sin cambios del inglés en main (461577e). Construida por Cimiento. Pendiente de la lectura de Daniela.
+id: "fog-nets-drinking-water-from-mist"
+url: "/es/library/fog-nets-drinking-water-from-mist/"
+title: "Atrapanieblas — Agua potable a partir de la niebla"
+status: published
+lane: ["Solutions"]
+category: ["Water"]
+trust: ["Strong"]
+maturity: "Scaled"
+setting: "Rural"
+entry_type: "Technical"
+safety_figures: true
+translation:
+  from_revision: "461577e"
+  status: unchecked
+place:
+  country: "not stated"
+  region: "not stated"
+  climate: "not stated"
+credits: []
+sources: []
+---
+En uno de los litorales más secos de la Tierra, las comunidades extraen agua de la niebla. El agua siempre estuvo allí. Lo que faltaba era la malla. Como cualquier agua sin tratar, esta debe analizarse antes de que alguien la beba.
+
+**En breve**
+
+**Origen:** El físico Carlos Espinosa Arancibia inventó el atrapanieblas en 1954 en Antofagasta, Chile, en plena sequía. Patentó el invento y donó la patente a la Universidad Católica del Norte, que la puso a disposición del mundo por medio de la UNESCO para que toda comunidad que la necesitara pudiera usarla libremente. A partir del diseño que Espinosa compartió libremente, un equipo de la Pontificia Universidad Católica de Chile integrado por Pilar Cereceda, Horacio Larraín y Nazareno Carvajal realizó desde 1980 las investigaciones de El Tofo–Chungungo, en la Región de Coquimbo. En 1987 se construyó el sistema a gran escala, con el investigador de la niebla Robert Schemenauer y apoyo canadiense.
+
+**Madurez:** Uso a gran escala. Hay sistemas en funcionamiento en al menos once países y en las islas Canarias, España. La técnica se sigue reproduciendo desde 1992.
+
+**Costo:** Un colector pequeño de prueba cuesta entre US$75 y US$200, un colector grande de 40 m² entre US$1 000 y US$1 500, y un sistema para una localidad alrededor de US$15 000.
+
+**Energía:** Ninguna. El sistema es totalmente pasivo. El viento lleva la niebla hasta la malla y la gravedad conduce el agua al estanque.
+
+**Licencia:** Abierta. El diseño se publicó y se enseñó libremente. Desde Espinosa se compartió con el mundo.
+
+**La historia**
+
+La costa norte de Chile bordea el Atacama, el desierto no polar más seco de la Tierra. En algunos lugares jamás se ha registrado una gota de lluvia. El Tofo queda más al sur, en la Región de Coquimbo, en una zona semiárida y fuera del núcleo hiperárido del desierto. Cada invierno llega desde el Pacífico una niebla espesa, la camanchaca, que cubre los cerros costeros. Las comunidades siempre supieron que la niebla estaba allí, aunque no podían beberla.
+
+Captar esa niebla no era una idea nueva. En 1954, en Antofagasta, más al norte y afectada por la sequía, el físico chileno Carlos Espinosa Arancibia construyó los primeros atrapanieblas. Donó la patente a la Universidad Católica del Norte, que la entregó a la UNESCO para que cualquier comunidad que la necesitara pudiera usarla libremente. En 1980, los geógrafos Pilar Cereceda, Horacio Larraín y Nazareno Carvajal, de la Universidad Católica de Chile, comenzaron a estudiar si se podía captar la camanchaca en El Tofo, sobre la caleta pesquera de Chungungo. Acudieron primero a Espinosa y sus colaboradores, que compartieron su trabajo con generosidad. En 1987, junto con Robert Schemenauer y con apoyo del ministerio canadiense de medio ambiente, construyeron el primer sistema a gran escala en el cerro. La localidad no tenía agua por cañería y dependía de camiones aljibe que a veces tardaban días en llegar.
+
+En mayo de 1992, tras recorrer unos seis a siete kilómetros por una tubería, el agua captada salió por primera vez de las llaves de Chungungo. Sus habitantes lo llamaron un milagro. El sistema suministró en promedio entre unos 11 000 litros diarios, cifra inicial de 1994 citada por el equipo del proyecto, y 15 000 litros diarios, promedio indicado por FogQuest y por el IDRC de Canadá. El conocimiento se compartió libremente. Una revisión de 2021 registra sistemas en funcionamiento en al menos once países y en las islas Canarias, desde Perú hasta Marruecos y Namibia.
+
+*La relación con UnaMente: niebla → malla → agua, como mentes → UnaMente → soluciones. El atrapanieblas representa la idea detrás del logotipo.*
+
+**El problema que resuelve**
+
+Las comunidades de zonas áridas costeras y montañosas con niebla frecuente y escasas lluvias carecen de un suministro confiable de agua apta para el consumo. El agua que llega en camiones es cara e irregular, y a menudo no hay agua subterránea o está contaminada.
+
+Los atrapanieblas ofrecen una alternativa pasiva, sin electricidad y que se puede mantener localmente. Aprovechan un recurso meteorológico que abunda en esos lugares.
+
+**Cómo funciona**
+
+{{< safety >}}
+A fine double-layer mesh is stretched between two poles, facing the fog-bearing wind. As fog passes through, tiny droplets cling to the threads, merge, and run down into a collection trough, then through a simple sand filter to a storage tank.
+{{< /safety >}}
+
+La elección del sitio es el paso más importante. La ubicación influye más que la calidad de la construcción. Instale siempre un colector pequeño de prueba de 1 m² durante una temporada completa de niebla antes de construir un sistema mayor. Así podrá comprobar cuánta agua se puede obtener en ese lugar.
+
+**Qué esperar y cuáles son los límites**
+
+El rendimiento varía mucho de un lugar a otro. Una revisión mundial de 2012, entre cuyos autores hay integrantes del equipo de El Tofo, indica que los proyectos en funcionamiento captan normalmente entre 3 y 10 litros diarios por metro cuadrado de malla como promedio anual. Para un colector grande de unos 40 m², eso equivale aproximadamente a entre 120 y 400 litros diarios, según nuestro cálculo.
+
+{{< safety >}}
+•      Have the water tested before anyone drinks it. A 2012 review of fog collection worldwide found fog water safe in most cases, but not all. But fog forms close to the ground and picks up more from the air than rain does. Near power plants or industry, researchers measured higher levels of some metals in fog at a site on the Chilean coast. Boiling kills germs but does not remove metals — it concentrates them — and the sand filter does not remove them either.
+
+•      Can last 10+ years with basic maintenance.
+
+•      Needs regular fog with wind behind it — visibility must drop below roughly 100 meters for effective collection (a useful rule of thumb rather than a hard threshold — measure the yield at your own site). Humidity or haze alone won't do.
+
+•      Does NOT work inland without coastal/mountain fog, on flat low-lying land, or for high-demand urban water needs. It cannot produce water on demand — yield depends entirely on the weather.
+{{< /safety >}}
+
+**Cuándo deja de funcionar**
+
+El sistema original de Chungungo se deterioró a comienzos de la década de 2000. La tecnología funcionó y la localidad creció. Una evaluación realizada en 2002 para el IDRC de Canadá recoge estimaciones locales de unas 250 personas en 1990, que luego aumentaron a unas 450 en invierno y unas 1 000 en verano. El artículo del propio IDRC dice que la población se triplicó y llegó a 900 personas. Ese crecimiento revirtió la migración y trajo huertos, árboles frutales y electricidad.
+
+El problema fue de gestión. Según FogQuest, hacia 2000 las autoridades locales decidieron dejar de reparar y mantener el sistema. La evaluación del IDRC de 2002 señala que para entonces el alcalde buscaba fondos regionales para un suministro convencional, mediante una tubería o una planta de desalinización de aguas subterráneas. La evaluación y el artículo del equipo del proyecto del año anterior atribuyeron el abandono principalmente al escaso compromiso de la comunidad y de las instituciones encargadas del agua potable, y a la falta de financiamiento para el mantenimiento. La evaluación de 2002 contó solo 9 de las 94 mallas todavía instaladas. FogQuest contó unos 25 colectores en funcionamiento a comienzos de 2002 y ninguno para 2003.
+
+UnaMente extrae esta lección: una tecnología puede funcionar como se diseñó y aun así quedar abandonada si nadie se compromete a mantenerla. Desde el inicio, la comunidad debe prever el crecimiento, asumir la gestión local y contar con un compromiso a largo plazo.
+
+**Créditos y licencia**
+
+El físico Carlos Espinosa Arancibia fue pionero de la captación de niebla en Chile en 1954, en Antofagasta. Donó su patente a la Universidad Católica del Norte y, por medio de esta, a la UNESCO para su libre uso en todo el mundo. Los geógrafos Pilar Cereceda, Horacio Larraín y Nazareno Carvajal, de la Pontificia Universidad Católica de Chile, realizaron desde 1980 el trabajo de El Tofo–Chungungo a partir de los diseños compartidos por Espinosa. En 1987 se construyó el sistema a gran escala con Robert Schemenauer (Environment Canada / FogQuest), CONAF y el IDRC de Canadá. El diseño básico sigue siendo de libre uso. La organización sin fines de lucro FogQuest da continuidad al trabajo. Vende su manual completo de construcción y ofrece gratuitamente parte de su orientación. Las variantes comerciales de ingeniería, como CloudFisher, tienen licencias propias.
+
+Para orientación sobre la construcción y apoyo, consulte a [FogQuest](http://fogquest.org), cuya labor es ayudar a las comunidades a reproducir la captación de niebla.
+
+¿Encontró un error o conoce una fuente que se nos haya pasado? [Avísenos](https://www.unamente.org/contact) y lo revisaremos.
+
+Sources: Edwards, Cereceda and Schemenauer, "Community Involvement in the Fog-water Collection System for Chungungo, Chile", Conference on Fog and Fog Collection, St. John's, Canada, July 2001 — <https://www.fogquest.org/wp-content/uploads/2015/08/Conf_2001_Edwards_Community_Involvement_Chungungo.pdf> (archived: <https://web.archive.org/web/20260616032136/https://www.fogquest.org/wp-content/uploads/2015/08/Conf_2001_Edwards_Community_Involvement_Chungungo.pdf>) · Carolina de la Lastra, "Report on the Fog-Collecting Project in Chungungo: Assessment of the Feasibility of Assuring its Sustainability", for IDRC, August 2002, in IDRC's digital library: <https://idl-bnc-idrc.dspacedirect.org/server/api/core/bitstreams/1a3c348b-4825-4d82-89f3-c6d378affd15/content> (we found no archived copy) · Dale, "Collecting fog on El Tofo", IDRC — <https://idrc-crdi.ca/en/research-in-action/collecting-fog-el-tofo> (archived: <https://web.archive.org/web/20260116054709/https://idrc-crdi.ca/en/research-in-action/collecting-fog-el-tofo>) · FogQuest, "Chile El Tofo / Chungungo" — <https://fogquest.org/projects/past-projects/chile-el-tofo-chungungo/> (archived: <https://web.archive.org/web/20260310070508/https://fogquest.org/projects/past-projects/chile-el-tofo-chungungo/>) · Qadir, Jiménez, Farnum and Trautwein, "Research History and Functional Systems of Fog Water Harvesting", Frontiers in Water, 2021 — <https://doi.org/10.3389/frwa.2021.675269> (archived: <https://web.archive.org/web/20261116232920/https://www.frontiersin.org/journals/water/articles/10.3389/frwa.2021.675269/full>) · FAO, "Capturing fog to make water" — <https://www.fao.org/newsroom/story/capturing-fog-to-make-water/en> (archived: <https://web.archive.org/web/20261018041908/https://www.fao.org/newsroom/story/capturing-fog-to-make-water/en>) · FAO, "Atrapar la niebla para generar agua" (Spanish edition) — <https://www.fao.org/newsroom/story/capturing-fog-to-make-water/es> (archived: <https://web.archive.org/web/20261107185340/https://www.fao.org/newsroom/story/capturing-fog-to-make-water/es>) · Klemm, Schemenauer, Lummerich, Cereceda and twelve others, "Fog as a Fresh-Water Resource: Overview and Perspectives", Ambio 41(3), pages 221 to 234, 2012: <https://doi.org/10.1007/s13280-012-0247-8>, free full text: <https://pmc.ncbi.nlm.nih.gov/articles/PMC3357847/> (archived: <https://web.archive.org/web/20261130000549/https://pmc.ncbi.nlm.nih.gov/articles/PMC3357847/>)
