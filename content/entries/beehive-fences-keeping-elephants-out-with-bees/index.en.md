@@ -57,7 +57,7 @@ Beehive fences solve a specific problem in a specific place: farmland genuinely 
 
 Beehives are hung from posts and linked with wire around a farm's edge, real hives alternating with cheaper “dummy” hives. When an elephant pushes the wire, the whole line swings and jostles, disturbing the bees. The elephant senses them and turns away.
 
-The dummy-hive trick — alternating real and fake — roughly halves the cost and the number of colonies needed, with little loss of effect. A free step-by-step construction manual by Dr. King is published by Save the Elephants.
+The dummy-hive trick — alternating real and fake — roughly halves the cost and the number of colonies needed, with little loss of effect. A free step-by-step construction manual by Dr. King is published by Save the Elephants. The bees sting people too: the manual says to cover all exposed skin, and not to open occupied hives when it is raining or windy (King 2019, p. 25).
 
 **What to expect — and what not to**
 

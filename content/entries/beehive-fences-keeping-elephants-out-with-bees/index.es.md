@@ -59,7 +59,7 @@ Las cercas de colmenas resuelven un problema concreto en un lugar concreto: tier
 
 Las colmenas se cuelgan de postes y se unen con alambre alrededor del borde de la finca, alternando colmenas reales con colmenas «falsas», más baratas. Cuando un elefante empuja el alambre, toda la línea se balancea y se sacude, y molesta a las abejas. El elefante las percibe y se da la vuelta.
 
-El truco de las colmenas falsas (alternar reales y de imitación) reduce más o menos a la mitad el costo y el número de colonias necesarias, con poca pérdida de efecto. Save the Elephants publica un manual de construcción gratuito, paso a paso, de la Dra. King.
+El truco de las colmenas falsas (alternar reales y de imitación) reduce más o menos a la mitad el costo y el número de colonias necesarias, con poca pérdida de efecto. Save the Elephants publica un manual de construcción gratuito, paso a paso, de la Dra. King. Las abejas también pican a las personas: el manual indica cubrir toda la piel expuesta y no abrir las colmenas ocupadas cuando llueve o hace viento (King 2019, p. 25).
 
 **Qué esperar, y qué no**
 
