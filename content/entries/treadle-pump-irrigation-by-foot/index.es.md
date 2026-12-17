@@ -23,7 +23,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-12"
+live_updated_on: "2026-12-17"
 ---
 *El agua subterránea estaba a pocos metros bajo los campos, pero sin electricidad ni combustible los agricultores no podían alcanzarla. La respuesta fue una bomba que se mueve con las propias piernas.*
 
