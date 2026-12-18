@@ -22,6 +22,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
+live_updated_on: "2026-12-18"
 ---
 Transformer des résidus végétaux en charbon et l'incorporer au sol est une idée très ancienne, aux résultats réellement variables.
 
