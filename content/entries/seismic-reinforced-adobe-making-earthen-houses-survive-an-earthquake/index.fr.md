@@ -22,6 +22,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
+live_updated_on: "2026-12-19"
 ---
 L’adobe, une brique de terre séchée au soleil, est l’un des matériaux de construction les plus anciens, les moins coûteux et les plus confortables. Sans renforcement, il présente un danger mortel lors d’un séisme. L’adobe est lourd et cassant. Il se fissure et s’effondre rapidement. Les bâtiments en terre non renforcée sont à l’origine d’une part importante des décès lorsque le sol tremble. Cette fiche explique comment renforcer les constructions en terre pour réduire ce danger. La mise en garde est essentielle.
 
