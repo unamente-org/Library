@@ -6,6 +6,6 @@
   <h1>{{ .Title }}</h1>
   {{ partial "content.html" .Content }}
   {{ partial "overview-list.html" (dict "cat" .Params.section_category "lane" .Params.section_lane) }}
-  <p class="ov-browse"><a href="{{ "/browse/" | relURL }}">Browse and filter all entries</a></p>
+  <p class="ov-browse"><a href="{{ "/browse/" | relURL }}">Browse and filter all entries</a>{{ with .Params.section_category }}{{ $c := . }}{{ range where (site.GetPage "/print").RegularPages "Params.print_category" $c }} · <a class="print-link" href="{{ .RelPermalink }}?print=1">Print this section</a>{{ end }}{{ end }}</p>
 </article>
 {{ end }}

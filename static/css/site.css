@@ -201,3 +201,27 @@ p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 .donate-bar .donate-btn{display:inline-block;margin-left:.4rem;padding:.15rem .7rem;background:#fff;color:#b5541c;border-radius:4px;text-decoration:none;white-space:nowrap}
 .donate-bar-x{position:absolute;right:.4rem;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:1.4rem;cursor:pointer;padding:0 .4rem}
 @media (max-width:600px){.donate-bar{font-size:.85rem}}
+
+/* "Print the library" book (Cimiento, 19 December 2026). */
+.print-screen-note{border:1px solid var(--line);padding:.75rem 1rem;margin:0 0 1.5rem}
+.print-now{font:inherit;padding:.4rem 1.2rem;cursor:pointer}
+.print-cover h1{font-size:2.2rem;margin-top:2rem}
+.print-sub{font-size:1.4rem}
+.print-warning{border:2px solid var(--fg);padding:.75rem 1rem}
+.print-foot{font-size:.85rem;color:var(--muted)}
+.print-url{word-break:break-all}
+.print-entry{border-top:1px solid var(--line);margin-top:2rem;padding-top:1rem}
+.print-group-head{margin-top:3rem}
+@media print{
+@page{@bottom-center{content:"UnaMente Library \00B7  " counter(page);font:8pt Georgia,serif}}
+.print-screen-note,.donate-bar,.donate-box{display:none!important}
+.print-cover{break-after:page;page-break-after:always}
+.print-contents{break-after:page;page-break-after:always}
+.print-contents ol{columns:2}
+.print-group-head{break-before:page;page-break-before:always;font-size:20pt}
+.print-entry{break-before:page;page-break-before:always;border:0;margin:0;padding:0}
+.print-group-head+.print-entry{break-before:avoid;page-break-before:avoid}
+.print-foot{font-size:8pt;color:#000}
+.print-pk{break-before:page;page-break-before:always}
+.print-link{display:none}
+}

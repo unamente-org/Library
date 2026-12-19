@@ -1,0 +1,11 @@
+# "Print the library" (Daniela's go, 19 December 2026, 11:56; design under handoffs/2026-12-17_1508, Verus's rulings 18 December 09:31).
+# Wording is Verus's, word for word, except intro (Alba writes it; Verus passes it). {date} is the day the reader prints.
+book_title: "UnaMente Library"
+cover_warning: "Printed on {date}. This copy does not change. We correct entries online, including safety warnings, at https://library.unamente.org. If you can get online, check an entry there before you rely on it. If you can't, read the entry's safety box and its 'When it does not work' section before you start."
+page_foot: "Printed {date}. Latest version: {url}"
+intro: ""   # Alba's short cover and introduction text goes here once Verus passes it.
+pk_heading: "Preserved Knowledge"
+pk_line: "This knowledge belongs to the communities who keep it. Read it online, where they can ask us to change it."
+stories_heading: "Stories & People: these are stories, not build instructions."
+contents_heading: "Contents"
+other_heading: "Other solutions"

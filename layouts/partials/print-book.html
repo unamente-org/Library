@@ -1,0 +1,65 @@
+{{- /* "Print the library" (Daniela's go, 19 December 2026; design: handoffs/2026-12-17_1508; Verus's rulings 18 December 09:31).
+     Built from the live English entries at every publish, so it is never behind the website.
+     Verus's conditions: every printed entry keeps its trust rating, its safety box in full, its "When it does not work"
+     section and its Sources; nothing is shortened; only published pages print, never anything unchecked or a translation.
+     Preserved Knowledge entries are not printed: one page lists them with their addresses. Stories go at the back.
+     Calling All Minds pages are not printed. Whole book: each entry is printed once, under its first section (by section order). */ -}}
+{{- $P := hugo.Data.print -}}
+{{- $cat := .cat -}}
+{{- $all := where (where site.RegularPages "Section" "entries") "Params.status" "published" -}}
+{{- $pk := where $all "Params.lane" "intersect" (slice "Preserved Knowledge") -}}
+{{- $stories := where $all "Params.lane" "intersect" (slice "Story") -}}
+{{- $sol := where $all "Params.lane" "intersect" (slice "Solutions") -}}
+{{- $sections := slice }}{{ range (site.GetPage "/overview").RegularPages.ByWeight }}{{ if and .Params.section_category (not .Params.section_lane) }}{{ $sections = $sections | append . }}{{ end }}{{ end -}}
+{{- if $cat }}{{ $sections = where $sections "Params.section_category" $cat }}{{ if not $sections }}{{ errorf "Print page %q names print_category %q, which no section in content/overview/ has." .page.File.Path $cat }}{{ end }}{{ end -}}
+{{- /* Groups: one per section, each a list of solutions; then other solutions (whole book only); then stories. */ -}}
+{{- $groups := slice }}{{ $seen := dict -}}
+{{- range $sections }}{{ $c := .Params.section_category }}{{ $list := slice }}
+  {{- range sort (where $sol "Params.category" "intersect" (slice $c)) "Title" }}{{ if or $cat (not (index $seen .Params.id)) }}{{ $list = $list | append . }}{{ $seen = merge $seen (dict .Params.id true) }}{{ end }}{{ end }}
+  {{- if $list }}{{ $groups = $groups | append (dict "name" (.Params.section_name | default $c) "id" (urlize $c) "entries" $list) }}{{ end }}
+{{- end -}}
+{{- if not $cat }}{{ $rest := slice }}{{ range sort $sol "Title" }}{{ if not (index $seen .Params.id) }}{{ $rest = $rest | append . }}{{ end }}{{ end }}{{ with $rest }}{{ $groups = $groups | append (dict "name" $P.other_heading "id" "other" "entries" .) }}{{ end }}{{ end -}}
+{{- $st := $stories }}{{ if $cat }}{{ $st = where $stories "Params.category" "intersect" (slice $cat) }}{{ end -}}
+{{- with sort $st "Title" }}{{ $groups = $groups | append (dict "name" $P.stories_heading "id" "stories" "entries" .) }}{{ end -}}
+{{- $built := now.Format "2 January 2006" -}}
+<article class="print-book">
+  <div class="print-screen-note">
+    <p>This page is made for printing{{ with $cat }} the {{ . }} section of the library{{ else }} the whole library{{ end }}. In the print box, choose two-sided and black and white.</p>
+    <p><button type="button" class="print-now" onclick="window.print()">Print</button></p>
+  </div>
+  <section class="print-cover">
+    <h1>{{ $P.book_title }}</h1>
+    {{ with $cat }}<p class="print-sub">{{ . }}</p>{{ end }}
+    <p class="print-warning">{{ replace $P.cover_warning "{date}" (printf `<span class="print-date">%s</span>` $built) | safeHTML }}</p>
+    {{ with $P.intro }}<div class="print-intro">{{ . | markdownify }}</div>{{ end }}
+  </section>
+  <nav class="print-contents" aria-label="{{ $P.contents_heading }}">
+    <h2>{{ $P.contents_heading }}</h2>
+    {{ range $groups }}<h3>{{ .name }}</h3><ol>{{ range .entries }}<li><a href="#p-{{ .Params.id }}">{{ .Title }}</a></li>{{ end }}</ol>{{ end }}
+    {{ if and (not $cat) $pk }}<h3>{{ $P.pk_heading }}</h3><p>{{ $P.pk_line }}</p>{{ end }}
+  </nav>
+  {{ range $groups }}
+  <section class="print-group" id="g-{{ .id }}">
+    <h2 class="print-group-head">{{ .name }}</h2>
+    {{ range .entries }}{{ partial "print-entry.html" (dict "p" . "built" $built "P" $P) }}{{ end }}
+  </section>
+  {{ end }}
+  {{ if and (not $cat) $pk }}
+  <section class="print-group print-pk" id="g-preserved-knowledge">
+    <h2 class="print-group-head">{{ $P.pk_heading }}</h2>
+    <p>{{ $P.pk_line }}</p>
+    <ul>{{ range sort $pk "Title" }}<li><strong>{{ .Title }}</strong><br><span class="print-url">{{ .Permalink }}</span></li>{{ end }}</ul>
+  </section>
+  {{ end }}
+</article>
+<script>
+(function(){
+  try{
+    var d=new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+    document.querySelectorAll('.print-date').forEach(function(e){e.textContent=d;});
+    if(new URLSearchParams(location.search).get('print')==='1'){
+      window.addEventListener('load',function(){setTimeout(function(){window.print();},300);});
+    }
+  }catch(e){}
+})();
+</script>
