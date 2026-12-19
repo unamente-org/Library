@@ -22,6 +22,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
+live_updated_on: "2026-12-19"
 ---
 **Catégorie :** Eau et sols · **Origine :** communautés des hautes terres des Andes péruviennes · **Maturité :** usage à grande échelle · **Niveau de confiance :** modéré, avec une affirmation moins bien étayée signalée ci-dessous · **Licence :** le manuel de construction de desco ne comporte aucune mention de licence et se télécharge gratuitement · **Date de la fiche :** 28 novembre 2026 · **Documenté par :** UnaMente
 
