@@ -207,6 +207,8 @@ p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 .print-now{font:inherit;padding:.4rem 1.2rem;cursor:pointer}
 .print-cover{text-align:center}
 .print-cover h1{font-size:2.6rem;margin-top:2rem}
+.print-logo img{display:block;margin:0 auto;max-width:100%;height:auto}
+.print-logo-word{display:block;font-size:2rem;font-weight:normal}
 .print-tagline{font-style:italic}
 .print-sub{font-size:1.4rem}
 .print-warning{border:2px solid var(--fg);padding:.75rem 1rem}
@@ -219,6 +221,8 @@ p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 .print-screen-note,.donate-bar,.donate-box{display:none!important}
 .print-cover{break-after:page;page-break-after:always;text-align:center;padding-top:5cm}
 .print-cover h1{font-size:34pt;margin:0 0 6pt}
+.print-logo img{display:block;margin:0 auto;width:11cm;height:auto}
+.print-logo-word{display:block;font-size:26pt;margin-top:6pt;font-weight:normal}
 .print-tagline{font-size:15pt;font-style:italic;margin:0 0 1.2cm}
 .print-sub{font-size:22pt;margin:0 0 1cm}
 .print-site{font-size:12pt;margin:0 0 2.5cm}
