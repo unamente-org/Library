@@ -1,0 +1,26 @@
+{{- /* One entry in the printed book: the same parts as the entry page, nothing shortened (Verus's conditions, 18 December 2026). */ -}}
+{{- $p := .p }}{{ $P := .P -}}
+{{- $foot := replace (replace $P.page_foot "{date}" (printf `<span class="print-date">%s</span>` .built)) "{url}" $p.Permalink -}}
+<article class="print-entry" id="p-{{ $p.Params.id }}">
+  <h1>{{ $p.Title }}</h1>
+  <p class="print-foot">{{ $foot | safeHTML }}</p>
+  {{- with index hugo.Data.illustrations $p.Params.id }}{{ $d := . }}{{ with resources.Get (printf "illustrations/%s" $d.file) }}{{ $img := .Resize "750x q80" }}<figure class="hero"><img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $d.alt }}">{{ if or $d.caption $d.ai_generated }}<figcaption>{{ with $d.caption }}<span class="pic-caption">{{ . }}</span>{{ end }}{{ if $d.ai_generated }}{{ if $d.caption }}<br>{{ end }}{{ T "ai_caption" }}{{ end }}</figcaption>{{ end }}</figure>{{ end }}{{ end }}
+  {{ partial "badges.html" $p }}
+  {{ if or $p.Params.origin $p.Params.licence $p.Params.entry_date $p.Params.documented_by $p.Params.basis }}
+  <table class="glance">
+    {{ with $p.Params.origin }}<tr><th>{{ T "h_origin" }}</th><td>{{ . }}</td></tr>{{ end }}
+    {{ with $p.Params.licence }}<tr><th>{{ T "h_licence" }}</th><td>{{ . }}</td></tr>{{ end }}
+    {{ with $p.Params.entry_date }}<tr><th>{{ T "h_entry_date" }}</th><td>{{ . }}</td></tr>{{ end }}
+    {{ with $p.Params.documented_by }}<tr><th>{{ T "h_documented_by" }}</th><td>{{ . }}</td></tr>{{ end }}
+    {{ with $p.Params.basis }}<tr><th>{{ T "h_basis" }}</th><td>{{ . }}</td></tr>{{ end }}
+  </table>
+  {{ end }}
+  {{ partial "content.html" $p.Content }}
+  {{ with $p.Params.credits }}
+  <section class="credits"><h2>{{ T "contributors" }}</h2>
+    <ul>{{ range . }}<li>{{ .name }}{{ with .contributed }} — {{ . }}{{ end }}{{ with .date }} ({{ . }}){{ end }}{{ with .verified_by }} · {{ T "verified_by" }} {{ . }}{{ end }}</li>{{ end }}</ul>
+  </section>
+  {{ end }}
+  {{ partial "sources.html" $p }}
+  <p class="print-foot">{{ $foot | safeHTML }}</p>
+</article>

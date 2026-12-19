@@ -6,7 +6,7 @@
   {{ partial "mt-widget.html" . }}
   <h1>{{ site.Title }}</h1>
   <section class="intro">{{ partial "content.html" .Content }}</section>
-  <p class="ov-browse"><a href="{{ "/browse/" | relURL }}">Browse and filter all entries</a></p>
+  <p class="ov-browse"><a href="{{ "/browse/" | relURL }}">Browse and filter all entries</a>{{ with site.GetPage "/print" }} · <a class="print-link" href="{{ .RelPermalink }}?print=1">Print the library</a>{{ end }}</p>
   {{- range (site.GetPage "/overview").RegularPages.ByWeight }}
   <section class="ov-section">
     <h2><a href="{{ .RelPermalink }}">{{ .Params.section_name | default .Params.section_category }}</a></h2>
