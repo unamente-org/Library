@@ -1,9 +1,16 @@
 # "Print the library" (Daniela's go, 19 December 2026, 11:56; design under handoffs/2026-12-17_1508, Verus's rulings 18 December 09:31).
-# Wording is Verus's, word for word, except intro (Alba writes it; Verus passes it). {date} is the day the reader prints.
+# Wording is Verus's, word for word, except intro (Alba writes it; Verus passes it). "safety box" became "safety warnings" (Verus, 19 December 13:04). {date} is the day the reader prints.
 book_title: "UnaMente Library"
-cover_warning: "Printed on {date}. This copy does not change. We correct entries online, including safety warnings, at https://library.unamente.org. If you can get online, check an entry there before you rely on it. If you can't, read the entry's safety box and its 'When it does not work' section before you start."
+cover_warning: "Printed on {date}. This copy does not change. We correct entries online, including safety warnings, at https://library.unamente.org. If you can get online, check an entry there before you rely on it. If you can't, read the entry's safety warnings and its 'When it does not work' section before you start."
 page_foot: "Printed {date}. Latest version: {url}"
-intro: ""   # Alba's short cover and introduction text goes here once Verus passes it.
+intro: |   # Alba's cover introduction (claude/UnaMente_Library_PrintBook_CoverIntro_DRAFT_2026-12-19.md), passed by Verus 19 December 13:04 with one change ("Each solution says how it works…").
+  This book is a printed copy of the UnaMente Library, a free collection of community solutions for water, food, energy, soil, health, shelter and living with wildlife. Each solution says how it works and when it does not work. Each one also says how sure we are (Strong, Moderate or Limited) and lists the sources we checked, so you can check them too.
+
+  The entries are grouped by section, and each one starts on a new page. The contents list gives the titles in order. Stories about people and projects are at the back: they are stories, not build instructions. Entries that record a community's traditional knowledge are not printed here; one page lists them and says where to read them online.
+
+  Under each title is that entry's web address. If you can get online later, that is where to find the latest version.
+
+  Keep this book somewhere dry, and share it with anyone who can use it.
 pk_heading: "Preserved Knowledge"
 pk_line: "This knowledge belongs to the communities who keep it. Read it online, where they can ask us to change it."
 stories_heading: "Stories & People: these are stories, not build instructions."

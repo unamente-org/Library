@@ -236,4 +236,5 @@ p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 .print-foot{font-size:8pt;color:#000}
 .print-pk{break-before:page;page-break-before:always}
 .print-link{display:none}
+/* Long web addresses wrap instead of running off the paper (Umbral 13:04, Verus 13:04). */
 }
