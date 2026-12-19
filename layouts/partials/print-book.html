@@ -29,7 +29,9 @@
   </div>
   <section class="print-cover">
     <h1>{{ $P.book_title }}</h1>
+    <p class="print-tagline">{{ site.Params.tagline }}</p>
     {{ with $cat }}<p class="print-sub">{{ . }}</p>{{ end }}
+    <p class="print-site">https://library.unamente.org</p>
     <p class="print-warning">{{ replace $P.cover_warning "{date}" (printf `<span class="print-date">%s</span>` $built) | safeHTML }}</p>
     {{ with $P.intro }}<div class="print-intro">{{ . | markdownify }}</div>{{ end }}
   </section>
