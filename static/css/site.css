@@ -205,7 +205,8 @@ p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 /* "Print the library" book (Cimiento, 19 December 2026). */
 .print-screen-note{border:1px solid var(--line);padding:.75rem 1rem;margin:0 0 1.5rem}
 .print-now{font:inherit;padding:.4rem 1.2rem;cursor:pointer}
-.print-cover{text-align:center}
+/* Cover drawing by Lente (code-drawn, not AI), passed by Verus 20 December 08:41. A background only, so it prints only if the reader ticks "Background graphics"; never set print-color-adjust: exact on or above the cover. */
+.print-cover{text-align:center;background:url(../brand/print-cover-line-drawing-2026-12-19.svg) no-repeat bottom center/100% auto;padding-bottom:16rem}
 .print-cover h1{font-size:2.6rem;margin-top:2rem}
 .print-logo img{display:block;margin:0 auto;max-width:100%;height:auto}
 .print-logo-word{display:block;font-size:2rem;font-weight:normal}
@@ -219,15 +220,16 @@ p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 @media print{
 @page{@bottom-center{content:"UnaMente Library \00B7  " counter(page);font:8pt Georgia,serif}}
 .print-screen-note,.donate-bar,.donate-box{display:none!important}
-.print-cover{break-after:page;page-break-after:always;text-align:center;padding-top:5cm}
+.print-cover{break-after:page;page-break-after:always;text-align:center;padding-top:.3cm;height:24.6cm;box-sizing:border-box;padding-bottom:0;overflow:hidden;background:no-repeat bottom center/75% auto}
+.print-book .print-cover{background-image:url(../brand/print-cover-line-drawing-2026-12-19.svg)!important}
 .print-cover h1{font-size:34pt;margin:0 0 6pt}
-.print-logo img{display:block;margin:0 auto;width:11cm;height:auto}
+.print-logo img{display:block;margin:0 auto;width:9cm;height:auto}
 .print-logo-word{display:block;font-size:26pt;margin-top:6pt;font-weight:normal}
-.print-tagline{font-size:15pt;font-style:italic;margin:0 0 1.2cm}
-.print-sub{font-size:22pt;margin:0 0 1cm}
-.print-site{font-size:12pt;margin:0 0 2.5cm}
-.print-warning{font-size:11.5pt;line-height:1.5;text-align:left;padding:10pt 14pt;border:1.5pt solid #000}
-.print-intro{text-align:left;font-size:11.5pt;margin-top:1cm}
+.print-tagline{font-size:15pt;font-style:italic;margin:0 0 .5cm}
+.print-sub{font-size:22pt;margin:0 0 .5cm}
+.print-site{font-size:12pt;margin:0 0 .8cm}
+.print-warning{font-size:10.5pt;line-height:1.4;text-align:left;padding:10pt 14pt;border:1.5pt solid #000}
+.print-intro{text-align:left;font-size:10.5pt;line-height:1.4;margin-top:.6cm}
 .print-contents{break-after:page;page-break-after:always}
 .print-contents ol{columns:2}
 .print-group-head{break-before:page;page-break-before:always;font-size:20pt}
@@ -236,5 +238,6 @@ p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 .print-foot{font-size:8pt;color:#000}
 .print-pk{break-before:page;page-break-before:always}
 .print-link{display:none}
-/* Long web addresses wrap instead of running off the paper (Umbral 13:04, Verus 13:04). */
+/* Long web addresses break anywhere instead of running off the paper (Umbral 13:04, Verus 13:04). Without this, Chrome shrinks every page to fit the widest link. */
+.print-book a,.print-book a[data-p]::after{overflow-wrap:anywhere;word-break:break-all}
 }
