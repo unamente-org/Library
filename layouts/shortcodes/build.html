@@ -1,0 +1,54 @@
+{{- /* Build text (method: Cimiento 20 December 2026, 20:22; yes from Verus 20:55 and Daniela; built 21 December 2026).
+     Daniela, 20 December 2026 (20:05): on translated pages, build steps are translated, with a second check;
+     warnings about harm stay in English inside {{< safety >}}.
+     English pages: Alba wraps build steps, sizes, materials, "what you need" and "how it works" text in
+     {{< build >}} … {{< /build >}}, whole paragraphs, each marker on its own line. It renders as ordinary text.
+     Translated pages: each English build block appears once, in the same order, in one of two states:
+       {{< build lang="en" >}} … {{< /build >}}  the English, byte for byte, shown in the same box as safety text;
+       {{< build >}} … {{< /build >}}            translated. Shown only while build_checked (Verus's pass) is
+                                                   valid: by, on, and from_hash = the English file's hash at the check.
+     If the English changed since the check, the page shows the English block instead and the build log names
+     the page, so it goes back through Lupa and Verus. publish-guards.html checks counts, the English copies,
+     and that every number in a translated block matches the English block. */ -}}
+{{- if not (strings.Contains .Inner "\n") -}}
+  {{- errorf "Build marker in %q is inline. Put {{< build >}} and {{< /build >}} on their own lines around whole paragraphs." .Page.File.Path -}}
+{{- end -}}
+{{- $p := .Page -}}
+{{- $inner := strings.TrimSpace .Inner -}}
+{{- if eq $p.Language.Lang site.Params.defaultLang -}}
+{{ $p.RenderString (dict "display" "block") $inner }}
+{{- else -}}
+  {{- $showEN := eq (.Get "lang") "en" -}}
+  {{- if not $showEN -}}
+    {{- $bc := $p.Params.build_checked | default dict -}}
+    {{- $valid := false -}}
+    {{- range $p.Translations -}}{{- if eq .Language.Lang site.Params.defaultLang -}}
+      {{- if and $bc.by $bc.on (eq $bc.from_hash (substr (md5 .RawContent) 0 8)) -}}{{- $valid = true -}}{{- end -}}
+      {{- if not $valid -}}
+        {{- /* Fall back to the English block at the same position among build blocks. */ -}}
+        {{- $openers := findRE `\{\{<\s*(?:safety|build)\b[^>]*>\}\}` $p.RawContent -}}
+        {{- $n := 0 -}}{{- range $i, $o := $openers -}}{{- if and (lt $i $.Ordinal) (strings.Contains $o "build") -}}{{- $n = add $n 1 -}}{{- end -}}{{- end -}}
+        {{- $enBlocks := findRESubmatch `(?s)\{\{<\s*build\s*>\}\}\n?(.*?)\{\{<\s*/build\s*>\}\}` .RawContent -}}
+        {{- if lt $n (len $enBlocks) -}}
+          {{- $inner = strings.TrimSpace (index (index $enBlocks $n) 1) -}}
+          {{- $showEN = true -}}
+          {{- warnf "Build text: %q (%s) block %d shows the English, because its translation has no valid build_checked (Verus's pass) or the English changed since. Send it back through Lupa and Verus." $p.File.Path $p.Language.Lang (add $n 1) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}{{- end -}}
+  {{- end -}}
+  {{- $html := $p.RenderString (dict "display" "block") $inner -}}
+  {{- if $showEN -}}
+{{- $b := index hugo.Data.translated_banner $p.Language.Lang -}}
+{{- $en := index hugo.Data.translated_banner "en" -}}
+<div class="safety-box build-box-en">
+<p class="safety-note">{{ with $b }}{{ .safety_note }}{{ end }}</p>
+<p class="safety-note safety-note-en" lang="en">{{ $en.safety_note }}</p>
+<div class="safety-text" lang="en">
+{{ $html }}
+</div>
+</div>
+  {{- else -}}
+{{ $html }}
+  {{- end -}}
+{{- end -}}

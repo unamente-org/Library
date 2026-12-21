@@ -36,6 +36,42 @@
     {{ end }}{{ end }}
   {{ end }}
 {{ end }}
+{{- /* Build text (Daniela, 20 December 2026; Cimiento's mechanism, Verus yes 20:55). For every translated page whose
+     English has {{< build >}} blocks: the same number of blocks, in order; a block kept as {{< build lang="en" >}}
+     identical to the English to the character; and a translated block, once build_checked is valid, carrying the
+     same numbers as the English block (2,1 counts as 2.1), apart from any listed in build_checked.number_exceptions.
+     Spelled-out numbers are not seen here; Lupa's number list covers them (Verus note 2). */ -}}
+{{ if and (eq .Kind "page") (ne .Language.Lang site.Params.defaultLang) }}
+  {{ $me := . }}
+  {{ $blk := `(?s)\{\{<\s*build(\s+lang="en")?\s*>\}\}\n?(.*?)\{\{<\s*/build\s*>\}\}` }}
+  {{ range .Translations }}{{ if eq .Language.Lang site.Params.defaultLang }}
+    {{ $E := findRESubmatch $blk .RawContent }}
+    {{ $T := findRESubmatch $blk $me.RawContent }}
+    {{ if or $E $T }}
+      {{ if ne (len $E) (len $T) }}
+        {{ errorf "Build text: %q (%s) has %d build blocks; the English has %d. Copy each missing one from the English as {{< build lang=\"en\" >}} until its translation passes." $me.File.Path $me.Language.Lang (len $T) (len $E) }}
+      {{ else }}
+        {{ $bc := $me.Params.build_checked | default dict }}
+        {{ $valid := and $bc.by $bc.on (eq $bc.from_hash (substr (md5 .RawContent) 0 8)) }}
+        {{ $skip := $bc.number_exceptions | default slice }}
+        {{ range $i, $e := $E }}{{ $t := index $T $i }}
+          {{ if index $e 1 }}{{ errorf "Build text: the English page of %q marks block %d lang=\"en\"; English blocks take no lang." $me.File.Path (add $i 1) }}{{ end }}
+          {{ if index $t 1 }}
+            {{ if ne (strings.TrimSpace (index $t 2)) (strings.TrimSpace (index $e 2)) }}
+              {{ errorf "Build text: block %d in %q (%s) is marked English but differs from the English. Copy it again, unchanged." (add $i 1) $me.File.Path $me.Language.Lang }}
+            {{ end }}
+          {{ else if $valid }}
+            {{ $ne := slice }}{{ range findRE `\d+(?:[.,]\d+)?` (index $e 2) }}{{ $v := replace . "," "." }}{{ if not (in $skip $v) }}{{ $ne = $ne | append $v }}{{ end }}{{ end }}
+            {{ $nt := slice }}{{ range findRE `\d+(?:[.,]\d+)?` (index $t 2) }}{{ $v := replace . "," "." }}{{ if not (in $skip $v) }}{{ $nt = $nt | append $v }}{{ end }}{{ end }}
+            {{ if ne (delimit (sort $ne) " ") (delimit (sort $nt) " ") }}
+              {{ errorf "Build text: the numbers in translated block %d of %q (%s) differ from the English block. English: [%s]. Translation: [%s]. Check it with Lupa's number list; a deliberate difference goes in build_checked.number_exceptions with Verus's pass." (add $i 1) $me.File.Path $me.Language.Lang (delimit (sort $ne) " ") (delimit (sort $nt) " ") }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
+  {{ end }}{{ end }}
+{{ end }}
 {{- /* A translation must have its own address. If its header repeats the English url, it would silently
      replace the English page at that address (found in a test, 20 November 2026). */ -}}
 {{ if and (eq .Kind "page") (ne .Language.Lang site.Params.defaultLang) }}
