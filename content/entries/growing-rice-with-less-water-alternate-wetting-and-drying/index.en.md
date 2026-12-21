@@ -64,7 +64,7 @@ These savings are measured per field. They don't tell you how much water a whole
 
 **The work.** There is no equipment cost beyond a pipe, but the method takes attention. Someone has to check the tube and time each flooding, and fields with poor control of water can't follow the rule.
 
-**Arsenic and cadmium.** Don't count on this method to make rice safer to eat. In a California study (Carrijo and others, 2019), drying the field once to 15 cm below the surface did not lower arsenic in the grain, whatever the timing. Drying harder lowered total arsenic by 41–61%, but the most toxic form, inorganic arsenic, did not always go down. Other studies have found cadmium in the grain going up when fields were dried: in a California project, and in an Arkansas study only for varieties that take up more arsenic (we read its summary, not the full paper). Where soils are known to carry cadmium, ask your local agricultural extension office before you start.
+**Arsenic and cadmium.** Don't count on this method to make rice safer to eat. In a California study (Carrijo and others, 2019), drying the field once to 15 cm below the surface did not lower arsenic in the grain, whatever the timing. Drying harder lowered total arsenic by 41–61%, but the most toxic form, inorganic arsenic, did not always go down. Other studies have found cadmium in the grain going up when fields were dried: in a California project, where the report says the levels stayed below levels of concern, and in an Arkansas study only for varieties that take up more arsenic (we read its summary, not the full paper). Where soils are known to carry cadmium, ask your local agricultural extension office before you start.
 
 ### When it does not work
 

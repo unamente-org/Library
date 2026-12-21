@@ -51,7 +51,7 @@ PACC describes three kinds, depending on the ground under the water:
 - some hold it, because the ground does not let it through ("almacenamiento", storage);
 - and some do both ("función mixta").
 
-**How big?** For small community ponds (*espejos de agua*), the desco manual gives a dike 6 meters wide at the base, 1.5 meters high and 1.5 meters wide at the top. The same manual allows up to 5 meters of height only for larger small dams (*microrrepresas*), which are a bigger job. The qochas PACC helped build held about 570 cubic meters each, on average (our figure, from PACC's totals: 83 177 cubic meters in 146 qochas).
+**How big?** For small community ponds (*espejos de agua*), the desco manual gives a dike 6 meters wide at the base, 1.5 meters high and 1.5 meters wide at the top. The same manual allows up to 5 meters of height only for larger small dams (*microrrepresas*), which are a bigger job. The qochas PACC helped build could hold about 570 cubic meters each, on average (our figure, from PACC's estimate of their total capacity: 83 177 cubic meters in 146 qochas).
 
 **A warning about the word.** In Peru today, "qocha" also names much larger dams built by the state fund Sierra Azul. For example, Agraria.pe reported in October 2025 that Sierra Azul would build 13 qochas in Junín and Pasco for 5.9 million soles, storing more than a million cubic meters. That is a different scale of project. This entry is about the small ones a community builds itself.
 {{< /safety >}}
@@ -65,7 +65,7 @@ PACC describes three kinds, depending on the ground under the water:
 - A fence or wall, so animals do not trample the pasture that feeds the qocha.
 - The desco manual, which is free and linked below. It shows how to choose the site and build the dike, and which parts each size needs. We link to it rather than copy its drawings, because it is desco's work.
 
-**The cost.** PACC estimated that its qochas cost about 3 soles per cubic meter of water stored, against about 142 soles for a concrete reservoir and 10 soles for an earth dam. These are the program's own estimates. In total, PACC's 146 qochas cost about 250 000 soles, or about 1 712 soles each (our figure, from PACC's totals).
+**The cost.** PACC estimated that its qochas cost about 3 soles per cubic meter of storage capacity, against about 142 soles for a concrete reservoir and 10 soles for an earth dam. These are the program's own estimates. In total, PACC's 146 qochas cost about 250 000 soles, or about 1 712 soles each (our figure, from PACC's totals).
 
 **The work.** Most of that cost was people's work. PACC says that 68% of the investment was the families' and communities' own labor and tools, and 32% came from the program. That is heavy digging, carrying and building, high in the mountains. We did not find a figure for how many days of work one qocha takes. The desco manual does give figures for protecting the pasture around it: about 15 days of work per hectare for a wire fence, 20 for a mesh fence, and about 4 meters of double stone wall per worker per day.
 {{< /safety >}}
@@ -92,7 +92,7 @@ The desco manual is the guide. In outline:
 
 **It stores water.** That part is not in doubt. A sealed hollow with a sound dike holds rain into the dry season.
 
-**Springs below may come back, but nobody has measured how much.** PACC reports that, below the dams it helped build, "diversos manantiales y fuentes de agua suelen aparecer o recuperar su caudal" (several springs and water sources often appear or recover their flow). That comes from what families and field staff saw. The same brief says plainly: "aún se desconoce el volumen que pueden llegar a infiltrar estos sistemas" (the volume these systems can soak into the ground is still unknown). It calls its supporting studies preliminary. **This is the weakest claim in this entry.** Treat any promise of more spring water as hopeful, not proven.
+**Springs below may come back, but PACC says the volume is still unknown.** PACC reports that, below the dams it helped build, "diversos manantiales y fuentes de agua suelen aparecer o recuperar su caudal" (several springs and water sources often appear or recover their flow). That comes from what families and field staff saw. The same brief says plainly: "aún se desconoce el volumen que pueden llegar a infiltrar estos sistemas" (the volume these systems can soak into the ground is still unknown). It calls its supporting studies preliminary. **This is the weakest claim in this entry.** Treat any promise of more spring water as hopeful, not proven.
 
 **One qocha is not enough.** PACC says building them in large numbers "sí significaría una contribución significativa para la cuenca" (would make a significant contribution to the catchment). It also says these systems "por sí solas, no solucionarán los problemas del agua" (will not, on their own, solve water problems). PACC built them alongside pasture protection and other work.
 
@@ -140,7 +140,7 @@ Highland communities of the Andes describe this as ancestral knowledge, handed d
 
 **Quispillaccta** and the **Asociación Bartolomé Aripaylla**, the association of the Machaca sisters, Magdalena, Marcela and Lidia, brought the practice back in their community. Their *crianza del agua* is their own living practice, and is not part of what this entry teaches.
 
-**desco**'s Programa Regional Sur published the build manual, written by Yordy Santa Cruz Cárdenas, Pablo Ordóñez Sánchez, Urbano Jacobo Huamaní and Fernando Camiloaga Jiménez. **PACC Perú** and the authors of its brief, Ronal Cervantes Zavala and Victor Bustinza Urviola, measured what 146 qochas cost and stored.
+**desco**'s Programa Regional Sur published the build manual, written by Yordy Santa Cruz Cárdenas, Pablo Ordóñez Sánchez, Urbano Jacobo Huamaní and Fernando Camiloaga Jiménez. **PACC Perú** and the authors of its brief, Ronal Cervantes Zavala and Victor Bustinza Urviola, estimated what 146 qochas cost and how much water they could hold.
 
 The desco manual is free to download. It carries no license statement, so UnaMente links to it and does not copy it.
 

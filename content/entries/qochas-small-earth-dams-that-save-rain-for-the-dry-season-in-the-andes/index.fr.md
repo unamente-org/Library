@@ -48,7 +48,7 @@ PACC describes three kinds, depending on the ground under the water:
 - some hold it, because the ground does not let it through ("almacenamiento", storage);
 - and some do both ("función mixta").
 
-**How big?** For small community ponds (*espejos de agua*), the desco manual gives a dike 6 meters wide at the base, 1.5 meters high and 1.5 meters wide at the top. The same manual allows up to 5 meters of height only for larger small dams (*microrrepresas*), which are a bigger job. The qochas PACC helped build held about 570 cubic meters each, on average (our figure, from PACC's totals: 83 177 cubic meters in 146 qochas).
+**How big?** For small community ponds (*espejos de agua*), the desco manual gives a dike 6 meters wide at the base, 1.5 meters high and 1.5 meters wide at the top. The same manual allows up to 5 meters of height only for larger small dams (*microrrepresas*), which are a bigger job. The qochas PACC helped build could hold about 570 cubic meters each, on average (our figure, from PACC's estimate of their total capacity: 83 177 cubic meters in 146 qochas).
 
 **A warning about the word.** In Peru today, "qocha" also names much larger dams built by the state fund Sierra Azul. For example, Agraria.pe reported in October 2025 that Sierra Azul would build 13 qochas in Junín and Pasco for 5.9 million soles, storing more than a million cubic meters. That is a different scale of project. This entry is about the small ones a community builds itself.
 {{< /safety >}}
@@ -62,7 +62,7 @@ PACC describes three kinds, depending on the ground under the water:
 - A fence or wall, so animals do not trample the pasture that feeds the qocha.
 - The desco manual, which is free and linked below. It shows how to choose the site and build the dike, and which parts each size needs. We link to it rather than copy its drawings, because it is desco's work.
 
-**The cost.** PACC estimated that its qochas cost about 3 soles per cubic meter of water stored, against about 142 soles for a concrete reservoir and 10 soles for an earth dam. These are the program's own estimates. In total, PACC's 146 qochas cost about 250 000 soles, or about 1 712 soles each (our figure, from PACC's totals).
+**The cost.** PACC estimated that its qochas cost about 3 soles per cubic meter of storage capacity, against about 142 soles for a concrete reservoir and 10 soles for an earth dam. These are the program's own estimates. In total, PACC's 146 qochas cost about 250 000 soles, or about 1 712 soles each (our figure, from PACC's totals).
 
 **The work.** Most of that cost was people's work. PACC says that 68% of the investment was the families' and communities' own labor and tools, and 32% came from the program. That is heavy digging, carrying and building, high in the mountains. We did not find a figure for how many days of work one qocha takes. The desco manual does give figures for protecting the pasture around it: about 15 days of work per hectare for a wire fence, 20 for a mesh fence, and about 4 meters of double stone wall per worker per day.
 {{< /safety >}}
@@ -89,7 +89,7 @@ The desco manual is the guide. In outline:
 
 **La qocha retient l’eau.** Une cuvette étanche fermée par une digue solide retient l’eau des pluies pendant une partie de la saison sèche.
 
-**Des sources en contrebas peuvent réapparaître, mais le volume n’a pas été mesuré.** PACC rapporte que « diversos manantiales y fuentes de agua suelen aparecer o recuperar su caudal » en contrebas des ouvrages qu’il a aidé à construire. Autrement dit, plusieurs sources apparaissent ou retrouvent souvent leur débit. L’observation vient des familles et des équipes de terrain. La même note précise : « aún se desconoce el volumen que pueden llegar a infiltrar estos sistemas ». Le volume d’eau que ces systèmes peuvent faire infiltrer dans le sol reste inconnu. La note qualifie les études à l’appui de préliminaires. **C’est l’affirmation la moins bien étayée de cette fiche.** L’augmentation du débit des sources reste une possibilité à confirmer.
+**Des sources en contrebas peuvent réapparaître, mais PACC indique que le volume reste inconnu.** PACC rapporte que « diversos manantiales y fuentes de agua suelen aparecer o recuperar su caudal » en contrebas des ouvrages qu’il a aidé à construire. Autrement dit, plusieurs sources apparaissent ou retrouvent souvent leur débit. L’observation vient des familles et des équipes de terrain. La même note précise : « aún se desconoce el volumen que pueden llegar a infiltrar estos sistemas ». Le volume d’eau que ces systèmes peuvent faire infiltrer dans le sol reste inconnu. La note qualifie les études à l’appui de préliminaires. **C’est l’affirmation la moins bien étayée de cette fiche.** L’augmentation du débit des sources reste une possibilité à confirmer.
 
 **Une qocha ne suffit pas.** Selon PACC, en construire un grand nombre « sí significaría una contribución significativa para la cuenca », c’est-à-dire que cela contribuerait sensiblement à l’échelle du bassin versant. PACC précise aussi : « por sí solas, no solucionarán los problemas del agua ». Les qochas ne peuvent résoudre à elles seules les problèmes d’eau. Le programme a associé leur construction à la protection des pâturages et à d’autres travaux.
 
@@ -137,7 +137,7 @@ Les communautés des hautes terres andines décrivent cette pratique comme un sa
 
 **Quispillaccta** et l’**Asociación Bartolomé Aripaylla**, l’association des sœurs Machaca, Magdalena, Marcela et Lidia, ont fait revivre la pratique dans leur communauté. Leur *crianza del agua* demeure leur propre pratique vivante. Cette fiche n’enseigne pas cette pratique.
 
-Le Programa Regional Sur de **desco** a publié le manuel de construction, rédigé par Yordy Santa Cruz Cárdenas, Pablo Ordóñez Sánchez, Urbano Jacobo Huamaní et Fernando Camiloaga Jiménez. **PACC Perú** et les auteurs de sa note, Ronal Cervantes Zavala et Victor Bustinza Urviola, ont mesuré le coût de 146 qochas et le volume d’eau qu’elles ont stocké.
+Le Programa Regional Sur de **desco** a publié le manuel de construction, rédigé par Yordy Santa Cruz Cárdenas, Pablo Ordóñez Sánchez, Urbano Jacobo Huamaní et Fernando Camiloaga Jiménez. **PACC Perú** et les auteurs de sa note, Ronal Cervantes Zavala et Victor Bustinza Urviola, ont estimé le coût de 146 qochas et le volume d’eau qu’elles pouvaient contenir.
 
 Le manuel de desco est téléchargeable gratuitement. Il ne porte aucune mention de licence. UnaMente fournit un lien vers le document sans le reproduire.
 
