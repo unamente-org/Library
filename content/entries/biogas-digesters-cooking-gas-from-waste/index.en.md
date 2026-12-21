@@ -32,7 +32,7 @@ Turn a settlement’s own waste into clean cooking fuel — with no electricity 
 **The problem it solves.** In dense, low-income settlements two problems collide: there is no safe way to handle human and organic waste, and no clean, affordable way to cook. Wood and charcoal smoke harms lungs and costs money households do not have. A biodigester turns the first problem into the answer to the second — the waste becomes the fuel.
 
 {{< safety >}}
-**What you need.** Feedstock — animal dung, human waste, and/or food and organic scraps. A sealed digester — a low-cost polyethylene tubular bag for a household, or a masonry fixed-dome tank for a community-scale plant. Water to mix the waste into a slurry, and gas piping to a burner. As a rule of thumb, cattle dung is fed at about 6 kg per cubic meter of digester per day, and the digester is sized roughly 50–60 times the daily slurry volume. Once built, the gas itself costs nothing — but someone feeds it, carries water, and handles slurry every day; that is real labor, not “free energy.”
+**What you need.** Feedstock — animal dung, human waste, and/or food and organic scraps. A sealed digester — a low-cost polyethylene tubular bag for a household, or a masonry fixed-dome tank for a community-scale plant. Water to mix the waste into a slurry, and gas piping to a burner. FAO's training manual, written for Nepal, recommends about 6 kg of cattle dung per cubic meter of digester per day, and a digester about 50 to 60 times the volume of slurry added each day; in other climates these numbers change. Once built, the gas itself costs nothing — but someone feeds it, carries water, and handles slurry every day; that is real labor, not “free energy.”
 {{< /safety >}}
 
 {{< safety >}}
