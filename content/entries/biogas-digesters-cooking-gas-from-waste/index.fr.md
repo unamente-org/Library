@@ -22,6 +22,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
+live_updated_on: "2026-12-20"
 ---
 Une communauté peut transformer ses propres déchets en combustible propre pour cuisiner, sans électricité.
 
