@@ -246,3 +246,12 @@ p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 /* Long web addresses break anywhere instead of running off the paper (Umbral 13:04, Verus 13:04). Without this, Chrome shrinks every page to fit the widest link. */
 .print-book a,.print-book a[data-p]::after{overflow-wrap:anywhere;word-break:break-all}
 }
+
+/* Numbered sources pilot (Beehive Fences, 20 December 2026). */
+sup .footnote-ref{text-decoration:none;font-weight:600;padding:0 .1em}
+.footnotes ol{margin:.3rem 0 0;padding-left:1.6rem}
+.footnotes li{margin:.35rem 0;overflow-wrap:anywhere}
+.footnotes li p{margin:0;display:inline}
+.footnote-backref{text-decoration:none;margin-left:.25rem}
+@media print{.footnote-backref{display:none}sup .footnote-ref::after{content:none!important}}
+.footnote-backref ~ .footnote-backref{display:none}

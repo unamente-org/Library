@@ -2,4 +2,11 @@
        Hugo's typographer turns an opening single quote before a letter n into a closing one
        ("copes 'not well'" became "copes ’not well’"). A closing quote straight after a space,
        an opening bracket or an opening tag (never a closing tag: "desco’s"), and before a letter, is always an opening one. */ -}}
-{{- replaceRE `(\s|\(|<[a-z][^>]*>)&rsquo;([A-Za-z])` "${1}&lsquo;${2}" . | safeHTML -}}
+{{- /* Numbered sources (pilot, Beehive Fences only, 20 December 2026): Hugo writes [^n] as a raised number linking to a numbered list.
+       These two replacements only touch pages that use [^n], which today is the pilot alone. A screen reader hears "source 3", not "3". */ -}}
+{{- $h := replaceRE `(\s|\(|<[a-z][^>]*>)&rsquo;([A-Za-z])` "${1}&lsquo;${2}" . -}}
+{{- $h = replaceRE `class="footnote-ref" role="doc-noteref">(\d+)</a>` `class="footnote-ref" role="doc-noteref" aria-label="source ${1}">${1}</a>` $h -}}
+{{- $h = replaceRE `class="footnote-backref" role="doc-backlink">` `class="footnote-backref" role="doc-backlink" aria-label="back to the text">` $h -}}
+{{- $h = replace $h `<div class="footnotes" role="doc-endnotes">
+<hr>` `<div class="footnotes" role="doc-endnotes">` -}}
+{{- $h | safeHTML -}}
