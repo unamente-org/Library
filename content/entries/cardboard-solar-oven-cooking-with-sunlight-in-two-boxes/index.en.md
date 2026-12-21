@@ -41,14 +41,14 @@ Cooking takes fuel, and fuel costs money or hours of gathering wood. On a sunny 
 Sunlight passes through the clear lid and is turned into heat by the black inside and the dark pot. The foil reflects light inward, the insulation between the boxes keeps the heat from escaping, and the lid holds it in. The oven warms slowly and cooks at lower temperatures than a stove, so food takes hours, not minutes.
 
 **How to build it.** The full guide is CENEAM's slide presentation by Daniel Casado González, *Qué es un horno solar y como hacerlo con cartón* ("What a solar oven is and how to make one with cardboard"). We link it rather than copy it: [the guide (PDF, in Spanish)](https://www.miteco.gob.es/es/ceneam/programas-de-educacion-ambiental/hogares-verdes/presentacion-hornos-solares_tcm30-171918.pdf). Its eight steps (pages 7 to 13) are:
-1. Line the boxes with aluminium foil.
+1. Line the boxes with aluminum foil.
 2. Set the large box upside down with the small box centred on top, and cut the opening.
 3. Put one box inside the other.
 4. Glue the tabs.
 5. Paint the inside of the cardboard black.
 6. Fill the gap with insulation.
 7. Make the lid.
-8. Make a rod to prop the oven at an angle to the sun.
+8. Make a rod to hold the lid open at an angle.
 
 The guide says the glue and the paint must not be toxic. It suggests a flour-and-water paste (*engrudo*) as glue. For the lid it suggests plastic, or better, glass.
 
@@ -69,9 +69,9 @@ The guide says the glue and the paint must not be toxic. It suggests a flour-and
 ### What you need
 
 - Two cardboard boxes of different sizes, plus a flat sheet of cardboard for the lid.
-- Aluminium foil, non-toxic black paint, and a non-toxic glue such as flour paste.
+- Aluminum foil, non-toxic black paint, and a non-toxic glue such as flour paste.
 - Insulation for the gap between the boxes.
-- Glass or clear plastic for the lid, and a rod for the prop.
+- Glass or clear plastic for the lid, and a rod to hold the lid open.
 - Dark or glass pots with lids, a food thermometer and oven gloves.
 - A sunny spot, and a stove as backup.
 
