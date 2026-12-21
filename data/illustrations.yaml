@@ -12,12 +12,13 @@
 #            Word for word from the latest passed draft; Verus has the last word. Translated pages show caption_fr / caption_pt only if set, else no caption.
 
 fog-nets-drinking-water-from-mist:
-  file: "fog-nets-drinking-water-from-mist.jpg"
-  card_file: "cards/fog-nets-drinking-water-from-mist.jpg"   # FOG_NETS_card_2026-11-19.jpg, passed by Verus 19 November
-  original_file: "fog_nets_1500x1500.jpg"
+  # Replaced 20 December 2026: Lente's watercolour (Daniela ran the Gemini prompt), passed by Verus 13:06 under handoffs/2026-12-20_1302. The old labelled diagram was fog_nets_1500x1500.jpg.
+  file: "fog-nets-drinking-water-from-mist-2026-12-20.jpg"   # FOG_NETS_2026-12-20.jpg, SHA-256 add78b48…fe40c15f0
+  card_file: "cards/fog-nets-drinking-water-from-mist-2026-12-20.jpg"   # FOG_NETS_card_2026-12-20.jpg, SHA-256 7484a96a…eda197b97
+  original_file: "FOG_NETS_2026-12-20.jpg"
   ai_generated: true
   status: current
-  alt: "A fine mesh net stretched between two wooden posts; labels show fog droplets collecting on the mesh, merging and running down into a collection gutter, and a pipe carrying the water to a storage tank."
+  alt: "A watercolour of a dry, rocky coastal hillside above the sea. Fog rolls in off the ocean over the ridge, and thin mist drifts through three large mesh nets held up by wooden poles and ropes. Water droplets run down the nets into troughs, and pipes carry the water to a small filter box and a closed round tank. A small village sits far below by the shore."
 
 biosand-filter-cleaner-drinking-water-from-sand-gravel-and-a-living-layer:
   file: "biosand-filter-cleaner-drinking-water-from-sand-gravel-and-a-living-layer.jpg"
