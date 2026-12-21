@@ -16,3 +16,16 @@ ai:
   - Pregón   # the Ad Grant helper's first name; renamed Eco on 23 November 2026 (handoff 2026-11-23_0823). Kept so an old line still reads right.
   - Eco
   - Cuenta   # bookkeeping helper, started 24 November 2026 (Puente 1233)
+
+# Outside AI helpers (run outside Claude: ChatGPT, Gemini and others). Daniela, 15 December 2026 (18:45): outside AIs
+# are never named on public pages; they appear only as "one of UnaMente's AI helpers". So they are NOT in the ai list
+# above (that list adds the phrase after a name), and the build stops if a "Who searched" line names one of them.
+# Added 21 December 2026 by Cimiento for Montaje (Puente 0840). Add each new outside helper here when it starts.
+outside:
+  - Pip
+  - Lupa
+  - Miga
+  - Contraste
+  - Huella
+  - Monocle
+  - Montaje   # video and podcasts, in Gemini, started 21 December 2026 (Puente 0840)
