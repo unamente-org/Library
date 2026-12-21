@@ -22,6 +22,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
+live_updated_on: "2026-12-20"
 ---
 **Texte de remplacement.** Un foyer en terre enduit de boue est construit contre un mur. Un petit feu de bois brûle dans l’une des deux ouvertures en arc. Deux marmites métalliques reposent dans des anneaux sur le foyer. L’une dégage de la vapeur. Un fagot de bois se trouve au sol à côté du foyer.
 
