@@ -13,6 +13,7 @@ trust: ["Strong"]
 maturity: "Scaled"
 setting: "Rural"
 entry_type: "Technical"
+safety_figures: false   # Verus, 19 December 2026 (10:25): no marked safety box; the arsenic and cadmium paragraph is translated and back-checked
 entry_date: "2026-12-11"
 documented_by: "UnaMente"
 published_on: "2026-12-11"

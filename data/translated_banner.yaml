@@ -37,3 +37,15 @@ pt:
   checked_anon: "Uma pessoa que fala bem este idioma"
   safety_note: "Esta instrução de segurança está em inglês. Uma palavra errada aqui poderia machucar alguém, e nenhuma pessoa verificou ainda uma tradução dela. Se você não lê bem inglês, peça a alguém que leia com você."
   safety_checked: "Esta instrução de segurança foi traduzida e depois verificada por {name} em {date}. O inglês está abaixo, para você comparar."
+# Hindi: translated by Pip, checked by Lupa (treadle-pump-hi-checked, 20 December 2026), passed for the preview by Verus (1752). Native reader pending.
+hi:
+  heading: "इस पृष्ठ का अनुवाद एक AI प्रोग्राम ने किया है"
+  p1: "एक AI प्रोग्राम ने इस पृष्ठ का अंग्रेज़ी से अनुवाद किया है। अभी तक किसी व्यक्ति ने अनुवाद की जाँच नहीं की है, इसलिए कुछ शब्द गलत हो सकते हैं। हमने अंग्रेज़ी वाले पृष्ठ की जाँच की है।"
+  p2: "अगर यह आपकी भाषा है, तो कृपया इसे सुधारने में हमारी मदद करें। अपने सुधार या सुझाव हमारे संपर्क फ़ॉर्म [https://www.unamente.org/contact](https://www.unamente.org/contact) के ज़रिए भेजें या [info@unamente.org](mailto:info@unamente.org) पर हमें लिखें।"
+  read_english: "यह पृष्ठ अंग्रेज़ी में पढ़ें"
+  how_ai: "हम AI का उपयोग कैसे करते हैं"
+  checked_heading: "इस पृष्ठ का अनुवाद एक AI प्रोग्राम ने किया है और एक व्यक्ति ने इसकी जाँच की है"
+  checked_text: "एक AI प्रोग्राम ने इस पृष्ठ का अंग्रेज़ी से अनुवाद किया है। इसके बाद {name} ने {date} को इसे पढ़ा और सुधारा। अगर आपको कोई गलती दिखे, तो कृपया हमारे संपर्क फ़ॉर्म [https://www.unamente.org/contact](https://www.unamente.org/contact) के ज़रिए हमें बताएँ या [info@unamente.org](mailto:info@unamente.org) पर हमें लिखें।"
+  checked_anon: "एक व्यक्ति जो यह भाषा अच्छी तरह बोलता है"
+  safety_note: "सुरक्षा का यह निर्देश अंग्रेज़ी में है। यहाँ एक गलत शब्द से किसी को चोट लग सकती है और अभी तक किसी व्यक्ति ने इसके अनुवाद की जाँच नहीं की है। अगर आप अंग्रेज़ी अच्छी तरह नहीं पढ़ पाते हैं, तो कृपया किसी ऐसे व्यक्ति से इसे अपने साथ पढ़ने को कहें जो अंग्रेज़ी अच्छी तरह पढ़ सकता हो।"
+  safety_checked: "सुरक्षा के इस निर्देश का अनुवाद किया गया और फिर {name} ने {date} को इसकी जाँच की। नीचे अंग्रेज़ी में मूल निर्देश दिया गया है ताकि आप दोनों की तुलना कर सकें।"
