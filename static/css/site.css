@@ -255,3 +255,4 @@ sup .footnote-ref{text-decoration:none;font-weight:600;padding:0 .1em}
 .footnote-backref{text-decoration:none;margin-left:.25rem}
 @media print{.footnote-backref{display:none}sup .footnote-ref::after{content:none!important}}
 .footnote-backref ~ .footnote-backref{display:none}
+

@@ -29,7 +29,7 @@ GO_LIVE = "0813a61"   # "Go-live, step 5", 22 November 2026 10:01 Pacific
 BASE = "origin/main"
 FILE_RE = re.compile(r"^content/entries/[^/]+/index\.[a-z]{2}\.md$")
 DATE_LINE = re.compile(r'(?m)^live_updated_on:.*\n?')
-MARKER = re.compile(r'(?m)^\{\{<\s*/?safety\s*>\}\}[ \t]*\n?')
+MARKER = re.compile(r'(?m)^\{\{<\s*/?(?:safety|build)\b[^>]*>\}\}[ \t]*\n?')   # build markers added 21 December 2026
 
 
 def git(*a, check=True):
