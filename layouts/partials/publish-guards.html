@@ -94,6 +94,9 @@
   {{ if not (in (slice "open" "testing" "answered") .Params.question_status) }}
     {{ errorf "Calling All Minds %q: question_status must be open, testing or answered." .File.Path }}
   {{ end }}
+  {{ range .Params.searched }}{{ if in (hugo.Data.helpers.outside | default slice) .by }}
+    {{ errorf "Calling All Minds %q names %q, an outside AI helper. Outside AIs are never named on public pages (Daniela, 15 December 2026); write the in-house helper who ran the search, or \"UnaMente's AI helpers\"." $q.File.Path .by }}
+  {{ end }}{{ end }}
   {{ $searched := where (.Params.searched | default slice) "by" "!=" "" }}
   {{ if not $searched }}
     {{ errorf "Calling All Minds %q: say who searched, when and in which languages (searched:). We never say nobody has tried it." .File.Path }}
