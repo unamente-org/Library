@@ -20,7 +20,8 @@
       {{ if ne .Params.safety_figures false }}
         {{ $enBoxes := findRE $box .RawContent }}
         {{ $myBoxes := findRE $box $me.RawContent }}
-        {{ if eq (len $enBoxes) 0 }}
+        {{- /* Since 21 December 2026 an English page marked by Alba may hold only build blocks (Verus 11:54: no sentence warns of harm), so a page counts as marked if it has safety or build blocks. */ -}}
+        {{ if and (eq (len $enBoxes) 0) (not (findRE `\{\{<\s*build\s*>\}\}` .RawContent 1)) }}
           {{ errorf "Translation rule: %q (%s) translates an entry with safety figures whose English has no safety boxes yet. Alba marks the passages and Verus passes them first." $me.File.Path $me.Language.Lang }}
         {{ else if ne (len $enBoxes) (len $myBoxes) }}
           {{ errorf "Translation rule: %q (%s) has %d safety boxes; the English has %d. Every box must be copied from the English unchanged." $me.File.Path $me.Language.Lang (len $myBoxes) (len $enBoxes) }}
