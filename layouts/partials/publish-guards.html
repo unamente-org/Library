@@ -15,7 +15,8 @@
   {{ if not $ok }}
     {{ $me := . }}
     {{- /* 22 December 2026 (Daniela 15:43, Verus's handoff 1543): a passage may be translated, marked translated="yes",
-         once safety_checked passes it (and, outside es and fr, a native reader has read it). English copies stay byte for byte. */ -}}
+         once safety_checked passes it. Outside es and fr, until safety_checked.native_reader is set, the page also shows a
+         "not yet checked by a native speaker" note and the English below (Verus, rule 4 as changed at 16:10). English copies stay byte for byte. */ -}}
     {{ $box := `(?s)\{\{<\s*safety(\s+translated="yes")?\s*>\}\}\n?(.*?)\{\{<\s*/safety\s*>\}\}` }}
     {{ $src := `(?m)^\**\s*Sources\s*:.*$` }}
     {{ range .Translations }}{{ if eq .Language.Lang site.Params.defaultLang }}
@@ -30,8 +31,6 @@
           {{ errorf "Translation rule: %q (%s) has %d safety boxes; the English has %d. Every box must be there, in English or as a passed translation." $me.File.Path $me.Language.Lang (len $myBoxes) (len $enBoxes) }}
         {{ else }}
           {{ $sc := $me.Params.safety_checked | default dict }}
-          {{ $native := in (slice "es" "fr") $me.Language.Lang }}
-          {{ $nr := $sc.native_reader | default dict }}
           {{ $valid := and $sc.by $sc.on (eq $sc.from_hash $enHash) }}
           {{ $skip := $sc.number_exceptions | default slice }}
           {{ range $i, $e := $enBoxes }}{{ $t := index $myBoxes $i }}
@@ -43,8 +42,6 @@
             {{ else }}
               {{ if not (and $sc.by $sc.on $sc.from_hash) }}
                 {{ errorf "Safety text: box %d in %q (%s) is translated but has no pass. Add safety_checked (by, on, from_hash) only after Verus has checked Lupa's back-translation and figure list." (add $i 1) $me.File.Path $me.Language.Lang }}
-              {{ else if and (not $native) (not (and $nr.name $nr.on)) }}
-                {{ errorf "Safety text: %q (%s) has translated warnings but no native reader in safety_checked.native_reader (name, on). In languages none of us reads natively, warnings stay in English until a native reader has checked them (Verus, 22 December 2026)." $me.File.Path $me.Language.Lang }}
               {{ else if $valid }}
                 {{ $ne := slice }}{{ range findRE `\d+(?:[.,]\d+)?` (index $e 2) }}{{ $v := replace . "," "." }}{{ if not (in $skip $v) }}{{ $ne = $ne | append $v }}{{ end }}{{ end }}
                 {{ $nt := slice }}{{ range findRE `\d+(?:[.,]\d+)?` (index $t 2) }}{{ $v := replace . "," "." }}{{ if not (in $skip $v) }}{{ $nt = $nt | append $v }}{{ end }}{{ end }}

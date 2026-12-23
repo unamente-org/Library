@@ -15,6 +15,7 @@ en:
   checked_anon: "A person who speaks this language well"
   safety_note: "This safety instruction is in English. A wrong word here could hurt someone, and no person has checked a translation of it yet. If you cannot read English well, please ask someone who can to read it with you."
   safety_checked: "This safety instruction was translated and then checked by {name} on {date}. The English is below it, so you can compare."
+  safety_native_pending: "This warning has not yet been checked by a native speaker. The English original is below."   # Cimiento draft 22 December 2026 for Verus rule 4 (16:10); needs Verus's pass; each language's version comes through Pip, Lupa and Verus
 fr:
   heading: "Cette page a été traduite par un programme d'IA"
   p1: "Un programme d'IA a traduit cette page de l'anglais. Personne n'a encore vérifié la traduction, donc certains mots peuvent être faux. C'est la page en anglais que nous avons vérifiée."

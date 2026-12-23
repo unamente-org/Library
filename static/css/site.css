@@ -256,3 +256,5 @@ sup .footnote-ref{text-decoration:none;font-weight:600;padding:0 .1em}
 @media print{.footnote-backref{display:none}sup .footnote-ref::after{content:none!important}}
 .footnote-backref ~ .footnote-backref{display:none}
 
+/* Translated warning not yet checked by a native speaker: the English original sits below it (22 December 2026). */
+.safety-original{margin-top:.6rem;padding-top:.5rem;border-top:1px dashed currentColor;opacity:.9}

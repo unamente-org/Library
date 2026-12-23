@@ -7,8 +7,9 @@
        {{< safety translated="yes" >}} … {{< /safety >}}  translated (Daniela, 22 December 2026, 15:43: "people should
          understand what the safety warning say"). Shown only while the page header's safety_checked is valid:
          by, on and from_hash (the English file's hash when Verus passed Lupa's back-translation and figure list),
-         plus native_reader for any language other than es and fr (Verus's guard, rule 4). If the English changed
-         since, the English passage shows instead and the build log names the page.
+         If the English changed since, the English passage shows instead and the build log names the page.
+         Outside es and fr, until safety_checked.native_reader (name, on) is set, the box also shows the note
+         safety_native_pending in the page's language and the English original below (Verus, 22 December 16:10).
      publish-guards.html stops the build if an English copy differs by one character, if a translated passage has
      no pass, or if its numbers differ from the English passage. */ -}}
 {{- if not (strings.Contains .Inner "\n") -}}
@@ -37,10 +38,31 @@
   {{- end -}}
   {{- $html := $p.RenderString (dict "display" "block") $inner -}}
   {{- if $translated -}}
+  {{- $sc := $p.Params.safety_checked | default dict -}}
+  {{- $nr := $sc.native_reader | default dict -}}
+  {{- $pending := and (not (in (slice "es" "fr") $p.Language.Lang)) (not (and $nr.name $nr.on)) -}}
 <div class="safety-box safety-translated">
+{{- if $pending -}}
+{{- $b := index hugo.Data.translated_banner $p.Language.Lang -}}
+{{- $en := index hugo.Data.translated_banner "en" -}}
+{{- $note := "" -}}{{- with $b -}}{{- $note = .safety_native_pending -}}{{- end -}}
+<p class="safety-note">{{ $note | default $en.safety_native_pending }}</p>
+{{- end }}
 <div class="safety-text">
 {{ $html }}
 </div>
+{{- if $pending -}}
+{{- $openers := findRE `\{\{<\s*(?:safety|build)\b[^>]*>\}\}` $p.RawContent -}}
+{{- $n := 0 -}}{{- range $i, $o := $openers -}}{{- if and (lt $i $.Ordinal) (strings.Contains $o "safety") -}}{{- $n = add $n 1 -}}{{- end -}}{{- end -}}
+{{- range $p.Translations -}}{{- if eq .Language.Lang site.Params.defaultLang -}}
+{{- $enBlocks := findRESubmatch `(?s)\{\{<\s*safety\s*>\}\}\n?(.*?)\{\{<\s*/safety\s*>\}\}` .RawContent -}}
+{{- if lt $n (len $enBlocks) }}
+<div class="safety-text safety-original" lang="en">
+{{ $p.RenderString (dict "display" "block") (strings.TrimSpace (index (index $enBlocks $n) 1)) }}
+</div>
+{{- end -}}
+{{- end -}}{{- end -}}
+{{- end }}
 </div>
   {{- else -}}
 {{- $b := index hugo.Data.translated_banner $p.Language.Lang -}}
