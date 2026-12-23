@@ -14,7 +14,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: false # Verus, 20 November 2026
 published_on: "2026-09-21"
-live_updated_on: "2026-12-11"
+live_updated_on: "2026-12-23"
 source_page: "https://www.unamente.org/library/treadle-pump-irrigation-by-foot"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1790005599251-65TZA3JAHCOO1YB5RRNU/treadle_pump_1500x1500.jpg"
 place:
@@ -82,6 +82,8 @@ E a história da bomba carrega a mesma lição que a UnaMente não para de encon
 Projeto original de Gunnar Barnes com o Rangpur Dinajpur Rural Service (RDRS), Bangladesh; levado a grande escala pelo trabalho de construção de mercado de Paul Polak e da International Development Enterprises (iDE). O projeto básico é livre de patente e aberto.
 
 Para a versão em escala comercial, a KickStart International fabrica a conhecida bomba MoneyMaker; o projeto aberto, para fazer você mesmo, está documentado na Akvopedia.
+
+We found no complete set of workshop drawings for the low-cost suction pump described here. Carl Bielenberg and Hugh Allen’s book *How to Make and Use the Treadle Irrigation Pump* (1995) has a set of engineering drawings, but they are for a later, workshop-built pump that also pushes water under pressure, not for this one.
 
 Encontrou um erro ou conhece uma fonte que deixamos passar? [Conte para nós](https://www.unamente.org/contact), e nós vamos verificar.
 
