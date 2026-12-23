@@ -14,7 +14,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: false # Verus, 20 November 2026
 published_on: "2026-09-21"
-live_updated_on: "2026-12-11"
+live_updated_on: "2026-12-23"
 source_page: "https://www.unamente.org/library/treadle-pump-irrigation-by-foot"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1790005599251-65TZA3JAHCOO1YB5RRNU/treadle_pump_1500x1500.jpg"
 place:
@@ -82,6 +82,8 @@ Et son histoire porte la même leçon qu'UnaMente retrouve sans cesse : la pompe
 Conception d'origine de Gunnar Barnes avec le Rangpur Dinajpur Rural Service (RDRS), Bangladesh ; diffusion à grande échelle grâce au travail de construction de marché de Paul Polak et d'International Development Enterprises (iDE). La conception de base est libre de brevet et ouverte.
 
 Pour la version à l'échelle commerciale, KickStart International fabrique la pompe MoneyMaker, bien connue ; la conception libre à faire soi-même est documentée sur Akvopedia.
+
+We found no complete set of workshop drawings for the low-cost suction pump described here. Carl Bielenberg and Hugh Allen’s book *How to Make and Use the Treadle Irrigation Pump* (1995) has a set of engineering drawings, but they are for a later, workshop-built pump that also pushes water under pressure, not for this one.
 
 Vous avez repéré une erreur, ou vous connaissez une source qui nous a échappé ? [Dites-le-nous](https://www.unamente.org/contact), et nous vérifierons.
 

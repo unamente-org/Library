@@ -14,7 +14,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: false # Verus, 20 November 2026
 published_on: "2026-09-21"
-live_updated_on: "2026-12-11"
+live_updated_on: "2026-12-23"
 source_page: "https://www.unamente.org/library/beehive-fences-keeping-elephants-out-with-bees"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1790005626000-2T1PF2X006FL3GB191Z7/beehive_fence_1500x1500.jpg"
 place:
@@ -62,6 +62,10 @@ As cercas de colmeias resolvem um problema específico em um lugar específico: 
 As colmeias são penduradas em mourões e ligadas por um arame ao redor da propriedade, alternando colmeias habitadas com colmeias falsas, mais baratas. Quando um elefante empurra o arame, toda a linha balança e sacode, incomodando as abelhas. O elefante as percebe e dá meia-volta.
 
 O truque das colmeias falsas — alternar as verdadeiras com as falsas — reduz pela metade, mais ou menos, o custo e o número de colônias necessárias, com pouca perda de efeito. Um manual de construção passo a passo, escrito pela Dra. King, é publicado gratuitamente pela Save the Elephants.
+
+{{< safety >}}
+The bees sting people too: the manual says to cover all exposed skin, and not to open occupied hives when it is raining or windy (King 2019, p. 25).
+{{< /safety >}}
 
 **O que esperar — e o que não esperar**
 

@@ -14,7 +14,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: false # Verus, 20 November 2026
 published_on: "2026-09-21"
-live_updated_on: "2026-12-11"
+live_updated_on: "2026-12-23"
 source_page: "https://www.unamente.org/library/beehive-fences-keeping-elephants-out-with-bees"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1790005626000-2T1PF2X006FL3GB191Z7/beehive_fence_1500x1500.jpg"
 place:
@@ -62,6 +62,10 @@ Les clôtures de ruches répondent à un problème précis dans un lieu précis 
 Les ruches sont suspendues à des poteaux et reliées par un fil tout autour de la ferme, les ruches habitées alternant avec des ruches factices, moins coûteuses. Quand un éléphant pousse le fil, toute la ligne oscille et s'agite, ce qui dérange les abeilles. L'éléphant les perçoit et fait demi-tour.
 
 L'astuce des ruches factices — alterner les vraies et les fausses — réduit à peu près de moitié le coût et le nombre de colonies nécessaires, pour une perte d'efficacité minime. Un manuel de construction pas à pas, rédigé par la Dre King, est publié gratuitement par Save the Elephants.
+
+{{< safety >}}
+The bees sting people too: the manual says to cover all exposed skin, and not to open occupied hives when it is raining or windy (King 2019, p. 25).
+{{< /safety >}}
 
 **Ce à quoi s'attendre — et ce à quoi il ne faut pas s'attendre**
 
