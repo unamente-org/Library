@@ -1,17 +1,49 @@
 {{- /* Safety passage (method: Cimiento 27 November 2026, passed by Verus 28 November 14:40; built 4 December 2026).
      Alba wraps each safety passage of an English entry in {{< safety >}} … {{< /safety >}}, as whole paragraphs,
      each marker on its own line. On the English page it renders exactly as the text would without it.
-     On a translated page the passage stays in English, word for word, in a box, under the note in the page's
-     language with the English note beneath it (wording: Alba 28b, passed by Verus; data/translated_banner.yaml).
-     publish-guards.html stops the build if a translated page's passages differ from the English by one character. */ -}}
+     On a translated page a passage is in one of two states:
+       {{< safety >}} … {{< /safety >}}  the English, word for word, in a box, under the note in the page's
+         language with the English note beneath it (wording: Alba 28b, passed by Verus; data/translated_banner.yaml);
+       {{< safety translated="yes" >}} … {{< /safety >}}  translated (Daniela, 22 December 2026, 15:43: "people should
+         understand what the safety warning say"). Shown only while the page header's safety_checked is valid:
+         by, on and from_hash (the English file's hash when Verus passed Lupa's back-translation and figure list),
+         plus native_reader for any language other than es and fr (Verus's guard, rule 4). If the English changed
+         since, the English passage shows instead and the build log names the page.
+     publish-guards.html stops the build if an English copy differs by one character, if a translated passage has
+     no pass, or if its numbers differ from the English passage. */ -}}
 {{- if not (strings.Contains .Inner "\n") -}}
   {{- errorf "Safety marker in %q is inline. Put {{< safety >}} and {{< /safety >}} on their own lines around whole paragraphs." .Page.File.Path -}}
 {{- end -}}
-{{- $html := .Page.RenderString (dict "display" "block") (strings.TrimSpace .Inner) -}}
-{{- if eq .Page.Language.Lang site.Params.defaultLang -}}
-{{ $html }}
+{{- $p := .Page -}}
+{{- $inner := strings.TrimSpace .Inner -}}
+{{- if eq $p.Language.Lang site.Params.defaultLang -}}
+{{ $p.RenderString (dict "display" "block") $inner }}
 {{- else -}}
-{{- $b := index hugo.Data.translated_banner .Page.Language.Lang -}}
+  {{- $translated := eq (.Get "translated") "yes" -}}
+  {{- if $translated -}}
+    {{- $sc := $p.Params.safety_checked | default dict -}}
+    {{- range $p.Translations -}}{{- if eq .Language.Lang site.Params.defaultLang -}}
+      {{- if not (and $sc.by $sc.on (eq $sc.from_hash (substr (md5 .RawContent) 0 8))) -}}
+        {{- $openers := findRE `\{\{<\s*(?:safety|build)\b[^>]*>\}\}` $p.RawContent -}}
+        {{- $n := 0 -}}{{- range $i, $o := $openers -}}{{- if and (lt $i $.Ordinal) (strings.Contains $o "safety") -}}{{- $n = add $n 1 -}}{{- end -}}{{- end -}}
+        {{- $enBlocks := findRESubmatch `(?s)\{\{<\s*safety\s*>\}\}\n?(.*?)\{\{<\s*/safety\s*>\}\}` .RawContent -}}
+        {{- if lt $n (len $enBlocks) -}}
+          {{- $inner = strings.TrimSpace (index (index $enBlocks $n) 1) -}}
+          {{- $translated = false -}}
+          {{- warnf "Safety text: %q (%s) safety block %d shows the English, because the English changed since Verus passed the translation. Send it back through Lupa and Verus." $p.File.Path $p.Language.Lang (add $n 1) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}{{- end -}}
+  {{- end -}}
+  {{- $html := $p.RenderString (dict "display" "block") $inner -}}
+  {{- if $translated -}}
+<div class="safety-box safety-translated">
+<div class="safety-text">
+{{ $html }}
+</div>
+</div>
+  {{- else -}}
+{{- $b := index hugo.Data.translated_banner $p.Language.Lang -}}
 {{- $en := index hugo.Data.translated_banner "en" -}}
 <div class="safety-box">
 <p class="safety-note">{{ with $b }}{{ .safety_note }}{{ end }}</p>
@@ -20,4 +52,5 @@
 {{ $html }}
 </div>
 </div>
+  {{- end -}}
 {{- end -}}

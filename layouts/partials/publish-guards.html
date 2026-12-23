@@ -14,21 +14,46 @@
   {{ $ok := false }}{{ if eq $t.status "checked" }}{{ range .Translations }}{{ if eq .Language.Lang site.Params.defaultLang }}{{ if eq $t.from_hash (substr (md5 .RawContent) 0 8) }}{{ $ok = true }}{{ end }}{{ end }}{{ end }}{{ end }}
   {{ if not $ok }}
     {{ $me := . }}
-    {{ $box := `(?s)\{\{<\s*safety\s*>\}\}.*?\{\{<\s*/safety\s*>\}\}` }}
+    {{- /* 22 December 2026 (Daniela 15:43, Verus's handoff 1543): a passage may be translated, marked translated="yes",
+         once safety_checked passes it (and, outside es and fr, a native reader has read it). English copies stay byte for byte. */ -}}
+    {{ $box := `(?s)\{\{<\s*safety(\s+translated="yes")?\s*>\}\}\n?(.*?)\{\{<\s*/safety\s*>\}\}` }}
     {{ $src := `(?m)^\**\s*Sources\s*:.*$` }}
     {{ range .Translations }}{{ if eq .Language.Lang site.Params.defaultLang }}
+      {{ $enHash := substr (md5 .RawContent) 0 8 }}
       {{ if ne .Params.safety_figures false }}
-        {{ $enBoxes := findRE $box .RawContent }}
-        {{ $myBoxes := findRE $box $me.RawContent }}
+        {{ $enBoxes := findRESubmatch $box .RawContent }}
+        {{ $myBoxes := findRESubmatch $box $me.RawContent }}
         {{- /* Since 21 December 2026 an English page marked by Alba may hold only build blocks (Verus 11:54: no sentence warns of harm), so a page counts as marked if it has safety or build blocks. */ -}}
         {{ if and (eq (len $enBoxes) 0) (not (findRE `\{\{<\s*build\s*>\}\}` .RawContent 1)) }}
           {{ errorf "Translation rule: %q (%s) translates an entry with safety figures whose English has no safety boxes yet. Alba marks the passages and Verus passes them first." $me.File.Path $me.Language.Lang }}
         {{ else if ne (len $enBoxes) (len $myBoxes) }}
-          {{ errorf "Translation rule: %q (%s) has %d safety boxes; the English has %d. Every box must be copied from the English unchanged." $me.File.Path $me.Language.Lang (len $myBoxes) (len $enBoxes) }}
+          {{ errorf "Translation rule: %q (%s) has %d safety boxes; the English has %d. Every box must be there, in English or as a passed translation." $me.File.Path $me.Language.Lang (len $myBoxes) (len $enBoxes) }}
         {{ else }}
-          {{ range $i, $b := $enBoxes }}{{ if ne $b (index $myBoxes $i) }}
-            {{ errorf "Translation rule: safety box %d in %q (%s) differs from the English. Safety passages stay in English, identical to the character." (add $i 1) $me.File.Path $me.Language.Lang }}
-          {{ end }}{{ end }}
+          {{ $sc := $me.Params.safety_checked | default dict }}
+          {{ $native := in (slice "es" "fr") $me.Language.Lang }}
+          {{ $nr := $sc.native_reader | default dict }}
+          {{ $valid := and $sc.by $sc.on (eq $sc.from_hash $enHash) }}
+          {{ $skip := $sc.number_exceptions | default slice }}
+          {{ range $i, $e := $enBoxes }}{{ $t := index $myBoxes $i }}
+            {{ if index $e 1 }}{{ errorf "Translation rule: the English page of %q marks safety box %d translated; English boxes take no attribute." $me.File.Path (add $i 1) }}{{ end }}
+            {{ if not (index $t 1) }}
+              {{ if ne (strings.TrimSpace (index $t 2)) (strings.TrimSpace (index $e 2)) }}
+                {{ errorf "Translation rule: safety box %d in %q (%s) differs from the English. A box kept in English stays identical to the character; a translated one is marked translated=\"yes\" and needs Verus's pass." (add $i 1) $me.File.Path $me.Language.Lang }}
+              {{ end }}
+            {{ else }}
+              {{ if not (and $sc.by $sc.on $sc.from_hash) }}
+                {{ errorf "Safety text: box %d in %q (%s) is translated but has no pass. Add safety_checked (by, on, from_hash) only after Verus has checked Lupa's back-translation and figure list." (add $i 1) $me.File.Path $me.Language.Lang }}
+              {{ else if and (not $native) (not (and $nr.name $nr.on)) }}
+                {{ errorf "Safety text: %q (%s) has translated warnings but no native reader in safety_checked.native_reader (name, on). In languages none of us reads natively, warnings stay in English until a native reader has checked them (Verus, 22 December 2026)." $me.File.Path $me.Language.Lang }}
+              {{ else if $valid }}
+                {{ $ne := slice }}{{ range findRE `\d+(?:[.,]\d+)?` (index $e 2) }}{{ $v := replace . "," "." }}{{ if not (in $skip $v) }}{{ $ne = $ne | append $v }}{{ end }}{{ end }}
+                {{ $nt := slice }}{{ range findRE `\d+(?:[.,]\d+)?` (index $t 2) }}{{ $v := replace . "," "." }}{{ if not (in $skip $v) }}{{ $nt = $nt | append $v }}{{ end }}{{ end }}
+                {{ if ne (delimit (sort $ne) " ") (delimit (sort $nt) " ") }}
+                  {{ errorf "Safety text: the numbers in translated safety box %d of %q (%s) differ from the English. English: [%s]. Translation: [%s]." (add $i 1) $me.File.Path $me.Language.Lang (delimit (sort $ne) " ") (delimit (sort $nt) " ") }}
+                {{ end }}
+              {{ end }}
+            {{ end }}
+          {{ end }}
         {{ end }}
         {{ with findRE $src .RawContent 1 }}{{ if not (strings.Contains $me.RawContent (index . 0)) }}
           {{ errorf "Translation rule: %q (%s) does not carry the English Sources line unchanged. On translated pages of entries with safety figures, the Sources line stays in English, whole." $me.File.Path $me.Language.Lang }}
