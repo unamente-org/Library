@@ -43,10 +43,12 @@
               {{ if not (and $sc.by $sc.on $sc.from_hash) }}
                 {{ errorf "Safety text: box %d in %q (%s) is translated but has no pass. Add safety_checked (by, on, from_hash) only after Verus has checked Lupa's back-translation and figure list." (add $i 1) $me.File.Path $me.Language.Lang }}
               {{ else if $valid }}
-                {{ $ne := slice }}{{ range findRE `\d+(?:[.,]\d+)?` (index $e 2) }}{{ $v := replace . "," "." }}{{ if not (in $skip $v) }}{{ $ne = $ne | append $v }}{{ end }}{{ end }}
-                {{ $nt := slice }}{{ range findRE `\d+(?:[.,]\d+)?` (index $t 2) }}{{ $v := replace . "," "." }}{{ if not (in $skip $v) }}{{ $nt = $nt | append $v }}{{ end }}{{ end }}
-                {{ if ne (delimit (sort $ne) " ") (delimit (sort $nt) " ") }}
-                  {{ errorf "Safety text: the numbers in translated safety box %d of %q (%s) differ from the English. English: [%s]. Translation: [%s]." (add $i 1) $me.File.Path $me.Language.Lang (delimit (sort $ne) " ") (delimit (sort $nt) " ") }}
+                {{ $ne := partial "numbers-of.html" (dict "text" (index $e 2) "skip" $skip) }}
+                {{ $nt := partial "numbers-of.html" (dict "text" (index $t 2) "skip" $skip) }}
+                {{ if ne $ne $nt }}
+                  {{ errorf "Safety text: the numbers in translated safety box %d of %q (%s) differ from the English. English: [%s]. Translation: [%s]." (add $i 1) $me.File.Path $me.Language.Lang $ne $nt }}
+                {{ else if eq $ne "" }}
+                  {{ warnf "Safety text: box %d of %q (%s) has no digits to compare; any numbers in it are spelled out and are on Lupa's list for Verus." (add $i 1) $me.File.Path $me.Language.Lang }}
                 {{ end }}
               {{ end }}
             {{ end }}
@@ -84,10 +86,12 @@
               {{ errorf "Build text: block %d in %q (%s) is marked English but differs from the English. Copy it again, unchanged." (add $i 1) $me.File.Path $me.Language.Lang }}
             {{ end }}
           {{ else if $valid }}
-            {{ $ne := slice }}{{ range findRE `\d+(?:[.,]\d+)?` (index $e 2) }}{{ $v := replace . "," "." }}{{ if not (in $skip $v) }}{{ $ne = $ne | append $v }}{{ end }}{{ end }}
-            {{ $nt := slice }}{{ range findRE `\d+(?:[.,]\d+)?` (index $t 2) }}{{ $v := replace . "," "." }}{{ if not (in $skip $v) }}{{ $nt = $nt | append $v }}{{ end }}{{ end }}
-            {{ if ne (delimit (sort $ne) " ") (delimit (sort $nt) " ") }}
-              {{ errorf "Build text: the numbers in translated block %d of %q (%s) differ from the English block. English: [%s]. Translation: [%s]. Check it with Lupa's number list; a deliberate difference goes in build_checked.number_exceptions with Verus's pass." (add $i 1) $me.File.Path $me.Language.Lang (delimit (sort $ne) " ") (delimit (sort $nt) " ") }}
+            {{ $ne := partial "numbers-of.html" (dict "text" (index $e 2) "skip" $skip) }}
+            {{ $nt := partial "numbers-of.html" (dict "text" (index $t 2) "skip" $skip) }}
+            {{ if ne $ne $nt }}
+              {{ errorf "Build text: the numbers in translated block %d of %q (%s) differ from the English block. English: [%s]. Translation: [%s]. Check it with Lupa's number list; a deliberate difference goes in build_checked.number_exceptions with Verus's pass." (add $i 1) $me.File.Path $me.Language.Lang $ne $nt }}
+            {{ else if eq $ne "" }}
+              {{ warnf "Build text: block %d of %q (%s) has no digits to compare; any numbers in it are spelled out and are on Lupa's list for Verus." (add $i 1) $me.File.Path $me.Language.Lang }}
             {{ end }}
           {{ end }}
         {{ end }}

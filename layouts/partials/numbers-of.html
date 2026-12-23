@@ -1,0 +1,10 @@
+{{- /* Numbers in a build or safety block, for the translation guards (Cimiento, 23 December 2026; Verus check 1,
+     22 December 16:35). Devanagari (०–९) and Bengali (০–৯) digits are read as 0–9, and a decimal comma as a point,
+     so "२,५" and "2.5" match. Numbers listed in .skip are left out. Returns the numbers sorted, joined by spaces;
+     an empty string means the block has no digits (spelled-out numbers are Lupa's list and Verus's to check). */ -}}
+{{- $t := .text -}}
+{{- $map := dict "०" "0" "१" "1" "२" "2" "३" "3" "४" "4" "५" "5" "६" "6" "७" "7" "८" "8" "९" "9" "০" "0" "১" "1" "২" "2" "৩" "3" "৪" "4" "৫" "5" "৬" "6" "৭" "7" "৮" "8" "৯" "9" -}}
+{{- range $k, $v := $map -}}{{- $t = replace $t $k $v -}}{{- end -}}
+{{- $out := slice -}}
+{{- range findRE `\d+(?:[.,]\d+)?` $t -}}{{- $v := replace . "," "." -}}{{- if not (in ($.skip | default slice) $v) -}}{{- $out = $out | append $v -}}{{- end -}}{{- end -}}
+{{- return (delimit (sort $out) " ") -}}
