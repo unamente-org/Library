@@ -19,7 +19,7 @@ translation:
   status: unchecked
 place:
   country: "Niger"
-  region: "Tahoua region; now used across the Sahel"
+  region: "Tahoua region; now used in Niger, Burkina Faso and Chad"
   climate: "not stated"
 credits: []
 sources: []
