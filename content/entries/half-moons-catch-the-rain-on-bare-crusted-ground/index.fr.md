@@ -23,7 +23,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-12"
+live_updated_on: "2026-12-24"
 ---
 **Catégorie :** Sol et alimentation · **Origine :** région de Tahoua, Niger, aujourd’hui pratiquée dans tout le Sahel · **Déploiement :** à grande échelle · **Niveau de confiance :** Modérée · **Licence :** guides de construction gratuits sur WOCAT (CC BY-NC-SA 4.0) · **Date de la fiche :** 5 décembre 2026 · **Documentation :** UnaMente
 
