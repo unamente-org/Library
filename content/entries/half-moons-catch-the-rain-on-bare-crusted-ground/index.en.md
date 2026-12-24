@@ -23,12 +23,12 @@ published_on: "2026-12-05"
 live_updated_on: "2026-12-14"
 place:
   country: "Niger"
-  region: "Tahoua region; now used across the Sahel"
+  region: "Tahoua region; now used in Niger, Burkina Faso and Chad"
   climate: "not stated"
 credits: []
 sources: []   # the entry's Sources list is in the body
 ---
-**Category:** Soil and food · **Origin:** Tahoua region, Niger; now used across the Sahel · **Maturity:** Scaled · **Trust tier:** Moderate · **License:** Build guides free on WOCAT (CC BY-NC-SA 4.0) · **Entry date:** 5 December 2026 · **Documented by:** UnaMente
+**Category:** Soil and food · **Origin:** Tahoua region, Niger; now used in Niger, Burkina Faso and Chad · **Maturity:** Scaled · **Trust tier:** Moderate · **License:** Build guides free on WOCAT (CC BY-NC-SA 4.0) · **Entry date:** 5 December 2026 · **Documented by:** UnaMente
 
 ### The story
 
@@ -115,9 +115,9 @@ Half-moons are documented almost entirely in the Sahel. We do not know whether t
 
 ### Credit and license
 
-Half-moons are dug and kept up by farmers and herders across the Sahel, many of whom, the Niger records say, took them up without any outside support. The records we read credit their spread to Niger's government services and to programs including the Tahoua Rural Development Project (PDRT), the Tillabéri-Nord project (PASP), GIZ, and ZAMTAPO with HEKS.
+Half-moons are dug and kept up by farmers and herders in Niger, Burkina Faso and Chad, many of whom, the Niger records say, took them up without any outside support. The records we read credit their spread to Niger's government services and to programs including the Tahoua Rural Development Project (PDRT), the Tillabéri-Nord project (PASP), GIZ, and ZAMTAPO with HEKS.
 
-The build guides on WOCAT were compiled by **Dieter Nill**, with **Mamadou Abdou Sani** of PROMAP in Niamey, and by **Maman Aicha**, with **Aichatou Maman** of ZAMTAPO. The Burkina trial is the work of **R. Zougmoré** and colleagues **Z. Zida** and **F. N. Kambou**. The training study is by **Jenny C. Aker** and **B. Kelsey Jack**, with Sahel Consulting and Niger's Ministry of the Environment.
+The build guides on WOCAT were compiled by **Dieter Nill**, with **Mamadou Abdou Sani** of PROMAP in Niamey, and by **Maman Aicha**, who names **Aichatou Maman**, a land user with ZAMTAPO, as the key resource person. The Burkina trial is the work of **R. Zougmoré** and colleagues **Z. Zida** and **F. N. Kambou**. The training study is by **Jenny C. Aker** and **B. Kelsey Jack**, with the Sahel Consulting Group and Niger's Ministry of the Environment.
 
 Both WOCAT records were written by people working for the programs that built the half-moons, so the sizes are theirs and the adoption figures are their own estimates. The Burkina trial is the one controlled measurement on this page.
 
