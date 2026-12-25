@@ -23,7 +23,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-12"
+live_updated_on: "2026-12-25"
 ---
 **Catégorie :** Sol et alimentation · **Origine :** régions de Maradi, Zinder et Tahoua, Niger · **Déploiement :** à grande échelle · **Niveau de confiance :** Solide, avec une affirmation moins bien étayée signalée ci-dessous · **Licence :** sans propriétaire · **Date de la fiche :** 27 novembre 2026 · **Documentation :** UnaMente
 
