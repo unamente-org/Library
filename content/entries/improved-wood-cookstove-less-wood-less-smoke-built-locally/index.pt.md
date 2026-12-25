@@ -15,7 +15,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-12-11"
+live_updated_on: "2026-12-25"
 source_page: "https://www.unamente.org/library/improved-wood-cookstove-less-wood-less-smoke-built-locally"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1795283107542-GR1BGDKLJAUW8AT6C1ZB/IMPROVED_WOOD_COOKSTOVE_2026-11-19.jpg"
 place:
