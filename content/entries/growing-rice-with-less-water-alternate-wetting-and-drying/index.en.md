@@ -17,7 +17,7 @@ safety_figures: false   # Verus, 19 December 2026 (10:25): no marked safety box;
 entry_date: "2026-12-11"
 documented_by: "UnaMente"
 published_on: "2026-12-11"
-live_updated_on: "2026-12-11"
+live_updated_on: "2026-12-25"
 place:
   country: "not stated"
   region: "Asia, where most guides come from; field studies worldwide"
