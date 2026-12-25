@@ -18,7 +18,7 @@ safety_figures: true
 entry_date: "2026-12-11"
 documented_by: "UnaMente"
 published_on: "2026-12-11"
-live_updated_on: "2026-12-11"
+live_updated_on: "2026-12-25"
 place:
   country: "Spain"
   region: "not stated"
