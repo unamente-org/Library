@@ -96,6 +96,8 @@ The desco manual is the guide. In outline:
 
 **One qocha is not enough.** PACC says building them in large numbers "sí significaría una contribución significativa para la cuenca" (would make a significant contribution to the catchment). It also says these systems "por sí solas, no solucionarán los problemas del agua" (will not, on their own, solve water problems). PACC built them alongside pasture protection and other work.
 
+**Why we rate it Moderate.** How to build a qocha comes from one free manual, published by desco in 2008. The figures for what the dams cost, how much water they could hold and how much of the work the families did all come from one brief by PACC Perú, the program that helped build those 146 qochas, and the cost and capacity figures are the program's own estimates. That springs come back below the dams rests on what families and field staff saw, and the same brief says the volume that soaks into the ground is still unknown. Nobody we have read has documented how often a dike or spillway needs repair, who does the work, or what happens to the qochas when a supporting program moves on. The evidence we found is all from Peru. What the sources do show is that a sealed qocha holds rain into the dry season, that PACC Perú helped communities in Cusco and Apurímac build 146 of them in 2012 and 2013, and that a free manual gives the dike sizes, the conditions and the warnings.
+
 ### When it does not work
 
 {{< safety >}}
