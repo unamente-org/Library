@@ -41,15 +41,15 @@ Quand les terres agricoles du Sahel perdent leurs arbres, elles perdent aussi la
 
 ### Ce dont vous avez besoin
 
-{{< safety >}}
+{{< build lang="en" >}}
 Nothing you have to buy. No nursery, no seedlings, no inputs. A cutting tool, knowledge of which stumps are worth keeping, and — this is the real requirement — an agreement with your neighbors about livestock.
 
 The cost is not money, it is sustained work and sustained discipline. Selecting and tagging stems, pruning them every few months, and protecting the regrowth from grazing animals and fire across years, not weeks. A practice that depends on nobody's goats eating your regrowth is a social undertaking before it is a technical one, and the protection has to hold season after season for the trees to reach a size where they can look after themselves.
-{{< /safety >}}
+{{< /build >}}
 
 ### Comment faire
 
-{{< safety >}}
+{{< build lang="en" >}}
 The current field manual from World Vision Australia sets the practice out in five steps. The detail belongs in the manual itself, which is free to download and linked below — we link rather than reproduce it, because it is its authors' work and they deserve the visit.
 
 1. **Find.** With the community, choose which tree species you want and why — fodder, firewood, fruit, soil, windbreak. Then survey the land for living stumps and seedlings, and select and tag the best ones.
@@ -57,7 +57,7 @@ The current field manual from World Vision Australia sets the practice out in fi
 3. **Protect.** Shield the regrowth from livestock, fire and damage — mainly through community agreements, "social fencing," rather than physical fences nobody can afford.
 4. **Grow.** Keep pruning every two to six months so the main stems grow strong and straight.
 5. **Use** (the manual calls this step Utilise). Harvest sustainably once the trees can bear it — for example one stem per tree per year on a rotation — so the trees keep producing instead of being cleared again.
-{{< /safety >}}
+{{< /build >}}
 
 ### Les résultats et leurs limites
 
@@ -77,7 +77,7 @@ Dans cet essai, le mil a mieux poussé à mi-ombre et **a entièrement dépéri 
 
 **La pratique améliore certains rendements sans suffire à assurer la sécurité alimentaire.** La synthèse de 2023 indique que même avec la RNA, les rendements céréaliers au Niger restent trop faibles pour une population qui augmente de 3,9 % par an. Le progrès est réel compte tenu de la situation de départ, très difficile. Les données disponibles ne justifient pas une promesse de sécurité alimentaire.
 
-{{< safety >}}
+{{< build lang="en" >}}
 **Conditions it needs.** Something alive to regenerate from — living stumps, or a seed bank in the soil. Where land has been fully cleared for decades, there is nothing to release and planting is the only option. It also needs protection from free-grazing livestock, which in practice means a community grazing agreement. That is an arrangement between people, not a technique, and it is the part that most often fails.
 
 **It needs farmers to believe the trees are theirs.** Farmers in Niger have perceived a right to the trees on their own land since the late 1980s. In 2020 Niger adopted a decree regulating the practice, Décret n° 2020-602/PRN/ME/SU/DD of 30 July 2020, and according to the review it states that planted or regenerated trees belong to the producer. The review expects that to encourage further investment. There is a striking comparison here that should be handled carefully: northern Nigeria has similar rainfall, similar soils, similar population density and the same Hausa population — and far fewer trees. The review's explanation is that farmers there do not feel they own them. **The review also states that no study has tested this.** It is the authors' hypothesis, and a plausible one, not a finding.
@@ -87,13 +87,13 @@ Dans cet essai, le mil a mieux poussé à mi-ombre et **a entièrement dépéri 
 **More trees is not always better.** Some farmers report that high tree density cuts their yields through shade — which sits consistently with the 1992 study's own unanswered question about what canopy density is actually optimal.
 
 **Common failures, and how to avoid them.** Pruning too hard or too rarely — the stems need the regular cycle, not one heroic session. Leaving regrowth unprotected for a single bad season, which can undo years. Treating the grazing agreement as a formality rather than the load-bearing part of the practice. And letting density rise without thinning, on the assumption that more trees must be better.
-{{< /safety >}}
+{{< /build >}}
 
 ### Ce qui permet de maintenir la pratique dans la durée
 
-{{< safety >}}
+{{< build lang="en" >}}
 The upkeep never really stops. The farmer, or the family, prunes the kept stems every two to six months, protects the regrowth from animals and fire every season, and later harvests on a rotation so the trees are not cleared again. The manual gives the cycle, not the hours; nobody we read has measured how much time it takes a household in a year. What undoes it is grazing animals, fire, or a return to clearing, and one bad season without protection can undo years. Putting it right needs nothing bought: a cutting tool and the knowledge of which stems to keep. The harder part is the grazing agreement with neighbors, and that only the community can mend. It spread mostly farmer to farmer for forty years after the first project, and the 2023 review credits farmers with most of the adoption, so it does not depend on one organization staying. But the same review found tree loss where village management committees were missing or there was conflict, and it names a lack of maintenance and ownership by the people projects were meant to serve as a standing risk. The regreened area given above shows how far the practice has spread; it is not a count of how many farmers kept it up, or how many stopped. Still in use, years later: not measured.
-{{< /safety >}}
+{{< /build >}}
 
 ### Où la pratique a été reprise
 
