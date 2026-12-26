@@ -86,13 +86,15 @@ Les gains étaient les plus élevés sur les parcelles qui produisaient le moins
 
 **Ce que l’engrais apporte.** Deux applications apporteraient environ 10 kilogrammes d’azote, 0,8 kilogramme de phosphore et 4 kilogrammes de potassium par hectare. Ce sont des estimations, car l’urine n’a pas été analysée lors de ces essais. Le guide de Rich Earth indique une teneur habituelle en azote d’environ 0,57%. L’apport principal est donc l’azote.
 
-{{< safety >}}
+{{< build lang="en" >}}
 **Conditions it needs.** Rainfed pearl millet in Sahelian conditions is what has actually been tested. Storage time has to be allowed for. The soil's moisture at the time of application decides the dose. And the practice has to be socially acceptable where it is used — in the Niger setting the researchers consulted religious leaders and medical experts and found no religious, cultural, social or sanitary objection, but that is a finding about that setting, not a general one.
-{{< /safety >}}
+{{< /build >}}
+
+{{< build lang="en" >}}
+**Where it does not work.** It is nitrogen, not a complete fertilizer. On ground that is short of phosphorus or potassium, Oga alone will disappoint, and no amount of it will fix a phosphorus problem. Urine is also salty, so repeated heavy application to the same bed builds up salt over time.
+{{< /build >}}
 
 {{< safety >}}
-**Where it does not work.** It is nitrogen, not a complete fertilizer. On ground that is short of phosphorus or potassium, Oga alone will disappoint, and no amount of it will fix a phosphorus problem. Urine is also salty, so repeated heavy application to the same bed builds up salt over time.
-
 **Not suitable for.** Any use where feces have entered the container. Urine collected from several households, or for crops grown to sell or give away, without first storing it. And for anything eaten raw, treat the one-month-before-harvest rule as the floor and work the urine into the soil rather than applying it to the surface — the American guide gives no pre-harvest interval at all, which is a real gap in it.
 
 **Common failures, and how to avoid them.** Cutting the storage time short is the first one: the months of standing are the treatment, not a delay before it. Mixing in feces is the second, and it is not recoverable by storing longer. The third is a dosing error that is easy to make from a summary rather than the protocol: a widely circulated brief of this same work gives the diluted mixture at the undiluted dose, which delivers about half the nitrogen the study's dry-soil protocol intends. Dilute one to one and apply the larger dose, or apply undiluted at the smaller one. The fourth is an unsealed container, which loses nitrogen to the air and wastes the point of storing it.
