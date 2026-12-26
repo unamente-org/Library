@@ -15,7 +15,7 @@ setting: "Both"
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-11-17"
-live_updated_on: "2026-12-25"
+live_updated_on: "2026-12-26"
 source_page: "https://www.unamente.org/library/biosand-filter-cleaner-drinking-water-from-sand-gravel-and-a-living-layer"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1794935122288-FMJUEIGJ007BYAR4V72B/BIOSAND_2026-11-17b.jpg"
 place:
@@ -27,6 +27,11 @@ sources: []   # the entry's Sources line is in the body, copied unchanged
 translation:
   from_revision: "f342d8e"
   status: unchecked
+build_checked:
+  by: Verus
+  on: "2026-12-26"
+  from_hash: "82985302"   # Verus 2026-12-26 12:56 under handoffs/2026-12-26_1256 (box "Replacing parts and sand.", Pip's Doc 1AZgQ3_…, modified 11:12 Pacific); English index.en.md on main 9682a7d
+  number_exceptions: ["2025"]   # PREVIEW ONLY, awaiting Verus: Pip repeats "2025" (the CAWST 2025 sheets) in the second sentence; English has it once. Not for main until Verus passes this line.
 ---
 **Categoria:** Água e saúde · **Origem:** University of Calgary, Canadá, primeiros testes na Nicarágua · **Maturidade:** usado em larga escala · **Confiança:** Moderada · **Licença:** instruções de construção gratuitas da CAWST · **Data da ficha:** 16 de novembro de 2026 · **Documentação:** UnaMente
 
@@ -58,8 +63,8 @@ A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water i
 
 **O custo.** A ficha da CAWST de 2025 indica de 12 a 100 dólares dos Estados Unidos, dependendo do material do corpo do filtro e do custo da mão de obra. A ficha de 2009 indicava de 12 a 40 dólares para um filtro de concreto. Os valores excluem treinamento, transporte e orientação às famílias. Depois disso, há pouco a comprar. A CAWST estima que o filtro dure dez anos ou mais.
 
-{{< build lang="en" >}}
-**Replacing parts and sand.** CAWST's 2025 sheets say the sand never needs replacing, and that the lid and diffuser may need replacing every few years. DINEPA, in Haiti, gives different advice in its 2013 sheet: renew part of the sand once a year by taking off the top 2 to 5 cm, and add clean sand when the sand bed is down to 60 cm. We give both, because the two do not agree.
+{{< build >}}
+**Substituição das peças e da areia.** Segundo as fichas de 2025 da CAWST, nunca é preciso trocar a areia. As fichas de 2025 da CAWST também dizem que pode ser necessário trocar a tampa e o difusor a cada poucos anos. No Haiti, a DINEPA dá uma orientação diferente na ficha de 2013. Recomenda renovar parte da areia uma vez por ano, retirando os 2 a 5 cm de cima, e acrescentar areia limpa quando a espessura da camada de areia cair para 60 cm. Apresentamos as duas orientações porque elas não estão de acordo.
 {{< /build >}}
 
 {{< build lang="en" >}}
