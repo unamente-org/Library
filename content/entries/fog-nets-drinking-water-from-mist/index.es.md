@@ -55,9 +55,9 @@ Los atrapanieblas ofrecen una alternativa pasiva, sin electricidad y que se pued
 
 **Cómo funciona**
 
-{{< safety >}}
+{{< build lang="en" >}}
 A fine double-layer mesh is stretched between two poles, facing the fog-bearing wind. As fog passes through, tiny droplets cling to the threads, merge, and run down into a collection trough, then through a simple sand filter to a storage tank.
-{{< /safety >}}
+{{< /build >}}
 
 La elección del sitio es el paso más importante. La ubicación influye más que la calidad de la construcción. Instale siempre un colector pequeño de prueba de 1 m² durante una temporada completa de niebla antes de construir un sistema mayor. Así podrá comprobar cuánta agua se puede obtener en ese lugar.
 
@@ -67,13 +67,15 @@ El rendimiento varía mucho de un lugar a otro. Una revisión mundial de 2012, e
 
 {{< safety >}}
 •      Have the water tested before anyone drinks it. A 2012 review of fog collection worldwide found fog water safe in most cases, but not all. But fog forms close to the ground and picks up more from the air than rain does. Near power plants or industry, researchers measured higher levels of some metals in fog at a site on the Chilean coast. Boiling kills germs but does not remove metals — it concentrates them — and the sand filter does not remove them either.
+{{< /safety >}}
 
+{{< build lang="en" >}}
 •      Can last 10+ years with basic maintenance.
 
 •      Needs regular fog with wind behind it — visibility must drop below roughly 100 meters for effective collection (a useful rule of thumb rather than a hard threshold — measure the yield at your own site). Humidity or haze alone won't do.
 
 •      Does NOT work inland without coastal/mountain fog, on flat low-lying land, or for high-demand urban water needs. It cannot produce water on demand — yield depends entirely on the weather.
-{{< /safety >}}
+{{< /build >}}
 
 **Cuándo deja de funcionar**
 
