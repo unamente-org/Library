@@ -62,9 +62,9 @@ The same team estimated what similar systems might do if they were used across t
 
 ### What to understand, and what not to assume
 
-{{< safety >}}
+{{< build >}}
 **This is living cultural property, not a blueprint.** The *mamanteo* belongs to the community that keeps it working. This page describes it; it does not teach it, and nothing here is meant to be followed elsewhere.
-{{< /safety >}}
+{{< /build >}}
 
 **It depends on the place.** It works because of Huamantanga's own slopes, rock and springs, and because there is water in the ravines to divert. The researchers say the ground still needs more study. Whether such conditions are common elsewhere is unclear.
 

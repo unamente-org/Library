@@ -55,9 +55,9 @@ Fog nets offer a passive, electricity-free, locally maintainable alternative —
 
 **How it works**
 
-{{< safety >}}
+{{< build >}}
 A fine double-layer mesh is stretched between two poles, facing the fog-bearing wind. As fog passes through, tiny droplets cling to the threads, merge, and run down into a collection trough, then through a simple sand filter to a storage tank.
-{{< /safety >}}
+{{< /build >}}
 
 The single most important step is site selection — the right location matters more than the quality of construction. Always install a small 1m² test collector for a full fog season before building anything larger, to confirm how much water your site can actually produce.
 
@@ -67,13 +67,15 @@ Yields vary greatly from site to site. A 2012 review of fog collection projects 
 
 {{< safety >}}
 •      Have the water tested before anyone drinks it. A 2012 review of fog collection worldwide found fog water safe in most cases, but not all. But fog forms close to the ground and picks up more from the air than rain does. Near power plants or industry, researchers measured higher levels of some metals in fog at a site on the Chilean coast. Boiling kills germs but does not remove metals — it concentrates them — and the sand filter does not remove them either.
+{{< /safety >}}
 
+{{< build >}}
 •      Can last 10+ years with basic maintenance.
 
 •      Needs regular fog with wind behind it — visibility must drop below roughly 100 meters for effective collection (a useful rule of thumb rather than a hard threshold — measure the yield at your own site). Humidity or haze alone won't do.
 
 •      Does NOT work inland without coastal/mountain fog, on flat low-lying land, or for high-demand urban water needs. It cannot produce water on demand — yield depends entirely on the weather.
-{{< /safety >}}
+{{< /build >}}
 
 **When it doesn't work — the honest part**
 

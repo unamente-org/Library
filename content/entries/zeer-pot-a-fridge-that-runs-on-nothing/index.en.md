@@ -55,37 +55,39 @@ It matters most in hot arid and semi-arid regions with little or no electricity:
 
 **How it works**
 
-{{< safety >}}
+{{< build >}}
 
 Put a 5cm layer of sand in the bottom of a large unglazed clay pot, set a smaller unglazed pot inside, and fill the gap between them with sand. Soak the sand with water, put food in the inner pot, and cover it with a damp cloth.
 
 As water evaporates from the wet sand through the porous outer clay, it draws heat away from the inner chamber — the same physics that makes you feel cold stepping out of a pool. Re-wet the sand once or twice a day, enough to keep it wet. That's the whole machine.
 
-{{< /safety >}}
+{{< /build >}}
 
 **What to expect — and what not to**
 
-{{< safety >}}
+{{< build >}}
 
 Practical Action reports tomatoes lasting about three weeks instead of two to three days. An outside evaluation in Mali measured the inside of a pot-in-pot at about 7 °C cooler than the air, and much more humid, in hot dry weather; it did not measure days of shelf life.
 
 •      On a hot, dry day the inner pot stays noticeably cooler than the outside air. How much cooler depends on heat, dryness and airflow, so measure it where you live.
 
 •      Needs a hot, DRY climate and good airflow — the drier the air, the better it works. Keep it shaded; direct sun overheats the outer pot.
+{{< /build >}}
 
+{{< safety >}}
 •      Does NOT work in humid or tropical climates (the Mali study measured it in air below 40% humidity; in humid air it cools little), in enclosed airless spaces, or for meat, dairy, or anything needing true-cold storage.
 
 {{< /safety >}}
 
 **When it doesn't work — the honest part**
 
-{{< safety >}}
+{{< build >}}
 
 The most common reason it underperforms is simple: humidity. People try it in the wrong climate and are disappointed. The honest rule is that this is a dry-climate tool — brilliant where it fits, useless where it doesn't. Check your local humidity before you build.
 
 The other frequent failure is a glazed pot bought by mistake — glaze blocks evaporation and the cooling never happens. Wet a small patch before buying: on the right pot, the water soaks straight into the clay.
 
-{{< /safety >}}
+{{< /build >}}
 
 **Credit & license**
 
