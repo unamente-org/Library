@@ -27,8 +27,8 @@ translation:
   status: unchecked
 build_checked:
   by: Verus
-  on: "2026-12-23"
-  from_hash: "1407def0"   # the English file (scaffold, 4 build blocks) at the pass; Verus read the live English text (same words)
+  on: "2026-12-25"
+  from_hash: "8f81e41e"   # Verus 2026-12-25 18:53 under handoffs/2026-12-25_1420 (5b): English heading line only changed since the 23 December pass; build blocks byte for byte the same (Cimiento 18:40)
   number_exceptions: []
 ---
 **Categoría:** Suelo y alimentación · **Origen:** Malawi, donde Tiyeni desarrolló y enseña el método · **Grado de desarrollo:** Ha dado resultado en su entorno de origen · **Nivel de confianza:** Moderado · **Licencia:** El manual de campo se puede descargar gratis de Tiyeni (© Tiyeni 2023) · **Fecha de la ficha:** 5 de diciembre de 2026 · **Documentado por:** UnaMente
