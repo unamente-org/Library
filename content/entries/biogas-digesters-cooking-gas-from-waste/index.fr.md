@@ -32,9 +32,9 @@ Une communauté peut transformer ses propres déchets en combustible propre pour
 
 **À quel problème répond le biodigesteur ?** Dans les quartiers densément peuplés où les revenus sont faibles, il manque à la fois des moyens sûrs de traiter les excréments humains et les déchets organiques, et des moyens propres et abordables de cuisiner. La fumée du bois et du charbon de bois nuit aux poumons. Ces combustibles coûtent aussi de l’argent dont les ménages ne disposent pas toujours. Le biodigesteur transforme les déchets en combustible.
 
-{{< safety >}}
+{{< build lang="en" >}}
 **What you need.** Feedstock — animal dung, human waste, and/or food and organic scraps. A sealed digester — a low-cost polyethylene tubular bag for a household, or a masonry fixed-dome tank for a community-scale plant. Water to mix the waste into a slurry, and gas piping to a burner. FAO's training manual, written for Nepal, recommends about 6 kg of cattle dung per cubic meter of digester per day, and a digester about 50 to 60 times the volume of slurry added each day; in other climates these numbers change. Once built, the gas itself costs nothing — but someone feeds it, carries water, and handles slurry every day; that is real labor, not “free energy.”
-{{< /safety >}}
+{{< /build >}}
 
 {{< safety >}}
 **How to build and use it.** We don’t reinvent build instructions that already exist for free. For the step-by-step, use an established manual — the FAO biogas training manual, the Green Empowerment tubular-digester manual, or a fixed-dome construction manual for the masonry type (SNV’s manual for the Modified GGC model, written for household plants). In outline: build a sealed digester sized to your daily feedstock; mix the waste with water and feed it in daily; let it ferment at a warm, steady temperature; pipe the biogas to a burner. Slurry from animal dung or food scraps can go on fields as fertilizer. Slurry from a digester fed with human waste is different: it still carries germs and worm eggs, so it must be treated further before it is used on land — see below.
@@ -48,9 +48,9 @@ Une communauté peut transformer ses propres déchets en combustible propre pour
 Slurry from human waste is not safe to use just because it has been in the digester a long time. The FAO training manual says that leaving it to ferment works for a digester filled once and then left alone. For a digester that gets fresh human waste every day — which every toilet-linked digester does — the manual says the slurry has to be treated to kill germs and worm eggs before it is used. Even in a warm digester, it reports roundworm eggs falling by as little as 30 to 40 percent. Sulabh, which builds these plants, says the same about its own: the leftover liquid still carries more germs than is safe to release into a river or lake, which limits its use on farms, and Sulabh added an extra treatment stage for that reason. This page does not cover how to treat it. Do not put slurry from human waste on food crops unless it has been treated.
 {{< /safety >}}
 
-{{< safety >}}
+{{< build lang="en" >}}
 **Does NOT work:** cold is the big one — as the temperature falls toward 10 °C, gas production virtually stops, so cold climates or seasons need insulation or heating, or it fails. Common failures: overloading (feed steadily, or acids build up and halt the gas); chemical imbalance (too much ammonium or salt poisons the microbes); and, biggest of all, abandonment. A 2025 Nepal study surveyed 2 559 households with a biogas plant, across ten districts, and found 54% of the plants abandoned — mostly broken parts with no local repair or spares, plus shrinking livestock and out-migration. A digester that works on day one can be dead within a few years without a repair chain and a steady feedstock supply. Not suitable for cold climates without heating, or any place without a reliable way to repair it and keep feeding it.
-{{< /safety >}}
+{{< /build >}}
 
 **Où la technique a-t-elle été utilisée ?** En Inde, Sulabh International développe depuis 1970 des installations de biogaz reliées à des toilettes publiques. Ses propres décomptes en indiquent environ 145 à 200. Au Kenya, les deux (2) premiers biocentres d’Umande Trust et d’Athi Water ont ouvert à Kibera en novembre 2022. En novembre 2023, l’AFD indiquait que cinq (5) des dix (10) centres prévus étaient achevés ou devaient l’être prochainement.
 

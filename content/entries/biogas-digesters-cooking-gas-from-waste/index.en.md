@@ -31,9 +31,9 @@ Turn a settlement’s own waste into clean cooking fuel — with no electricity 
 
 **The problem it solves.** In dense, low-income settlements two problems collide: there is no safe way to handle human and organic waste, and no clean, affordable way to cook. Wood and charcoal smoke harms lungs and costs money households do not have. A biodigester turns the first problem into the answer to the second — the waste becomes the fuel.
 
-{{< safety >}}
+{{< build >}}
 **What you need.** Feedstock — animal dung, human waste, and/or food and organic scraps. A sealed digester — a low-cost polyethylene tubular bag for a household, or a masonry fixed-dome tank for a community-scale plant. Water to mix the waste into a slurry, and gas piping to a burner. FAO's training manual, written for Nepal, recommends about 6 kg of cattle dung per cubic meter of digester per day, and a digester about 50 to 60 times the volume of slurry added each day; in other climates these numbers change. Once built, the gas itself costs nothing — but someone feeds it, carries water, and handles slurry every day; that is real labor, not “free energy.”
-{{< /safety >}}
+{{< /build >}}
 
 {{< safety >}}
 **How to build and use it.** We don’t reinvent build instructions that already exist for free. For the step-by-step, use an established manual — the FAO biogas training manual, the Green Empowerment tubular-digester manual, or a fixed-dome construction manual for the masonry type (SNV’s manual for the Modified GGC model, written for household plants). In outline: build a sealed digester sized to your daily feedstock; mix the waste with water and feed it in daily; let it ferment at a warm, steady temperature; pipe the biogas to a burner. Slurry from animal dung or food scraps can go on fields as fertilizer. Slurry from a digester fed with human waste is different: it still carries germs and worm eggs, so it must be treated further before it is used on land — see below.
@@ -47,9 +47,9 @@ Turn a settlement’s own waste into clean cooking fuel — with no electricity 
 Slurry from human waste is not safe to use just because it has been in the digester a long time. The FAO training manual says that leaving it to ferment works for a digester filled once and then left alone. For a digester that gets fresh human waste every day — which every toilet-linked digester does — the manual says the slurry has to be treated to kill germs and worm eggs before it is used. Even in a warm digester, it reports roundworm eggs falling by as little as 30 to 40 percent. Sulabh, which builds these plants, says the same about its own: the leftover liquid still carries more germs than is safe to release into a river or lake, which limits its use on farms, and Sulabh added an extra treatment stage for that reason. This page does not cover how to treat it. Do not put slurry from human waste on food crops unless it has been treated.
 {{< /safety >}}
 
-{{< safety >}}
+{{< build >}}
 **Does NOT work:** cold is the big one — as the temperature falls toward 10 °C, gas production virtually stops, so cold climates or seasons need insulation or heating, or it fails. Common failures: overloading (feed steadily, or acids build up and halt the gas); chemical imbalance (too much ammonium or salt poisons the microbes); and, biggest of all, abandonment. A 2025 Nepal study surveyed 2 559 households with a biogas plant, across ten districts, and found 54% of the plants abandoned — mostly broken parts with no local repair or spares, plus shrinking livestock and out-migration. A digester that works on day one can be dead within a few years without a repair chain and a steady feedstock supply. Not suitable for cold climates without heating, or any place without a reliable way to repair it and keep feeding it.
-{{< /safety >}}
+{{< /build >}}
 
 **Where it has been used.** India — Sulabh International, from 1970 — about 145 to 200 public-toilet biogas plants, by Sulabh's own counts. Kenya — Umande Trust / Athi Water — the first 2 bio-centers opened in Kibera in November 2022; by November 2023 AFD reported 5 of a planned 10 completed or due soon.
 

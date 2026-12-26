@@ -49,20 +49,20 @@ The fire burns inside a small mud-brick box instead of in the open, and the heat
 
 ### What you need
 
-{{< safety >}}
+{{< build >}}
 
 - 26 small bricks, burnt or unburnt. The guide says to make 30, and gives the ideal size as 22.5 × 11 × 6.5 cm.
 - Mortar: 7.5 liters of clay soil and 7.5 liters of sandy soil, mixed with about 5 liters of water.
 - A 20-liter bucket, a 5-liter cooking pot, a hoe and a trowel.
 - A place in the kitchen, under a roof.
 
-{{< /safety >}}
+{{< /build >}}
 
-{{< safety >}}
+{{< build >}}
 
 **The work.** The bricks have to be made and dried before anything else. Ripple Africa's page says the stove "takes just one hour to make"; it does not say whether that includes making the bricks, and the guide gives no time. The mud then needs two to three days to dry before the stove is used. Nobody has measured how long making the bricks takes. After that, the stove needs regular upkeep (see What keeps it running).
 
-{{< /safety >}}
+{{< /build >}}
 
 ### How to do it
 
@@ -98,11 +98,11 @@ Nothing here has been measured. These limits come from the design, not from evid
 
 ### What keeps it running
 
-{{< safety >}}
+{{< build >}}
 
 **Regular upkeep is part of the deal.** The guide says to re-plaster mud onto the outside and remake the pot rests every two to four weeks. That is the household's own time, mud and water, between 13 and 26 times a year by our arithmetic. Nobody has measured how long each time takes.
 
-{{< /safety >}}
+{{< /build >}}
 
 **Repairs.** Between those, Ripple Africa says the stove "can be easily repaired by householders when broken", and that householders are taught to care for, repair and even replace their stoves. There are no bought parts.
 

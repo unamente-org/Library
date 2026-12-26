@@ -36,21 +36,21 @@ L’eau sale ressort beaucoup plus propre après avoir traversé un lit de vers,
 
 **Le problème traité.** Des milliards de personnes n’ont pas accès à des installations sanitaires sûres ni à une eau sûre. Le traitement conventionnel des eaux usées coûte cher, consomme beaucoup d’énergie et produit des boues. Il est souvent hors de portée des petites collectivités et des foyers. La vermifiltration permet de traiter les eaux sur place avec peu ou pas d’énergie et très peu de boues. Elle produit une eau plus propre et un compost utile. Rajiv K. Sinha et ses collègues, qui promeuvent la méthode, indiquent qu’aucune boue ne s’est formée. En Inde, l’essai mené par les concepteurs de la « Tiger Toilet » a relevé peu d’accumulation de matières solides au bout de douze mois.
 
-{{< safety >}}
+{{< build lang="en" >}}
 **What you need.** A container or lined bed; a bottom layer of gravel; a middle layer of sand; and a thick top “vermibed” of organic material (wood chips, sawdust, coir, bark, or straw) where the worms live. Composting earthworms (Eisenia fetida is most common). A way to apply the wastewater slowly across the top, and a pipe to collect the treated water below. A vermibed depth of around 60 cm is commonly recommended. Low material cost and little or no energy — but it is a living system that needs tending: keep the bed moist but not flooded, keep anything toxic to worms out, and harvest castings as they build up.
-{{< /safety >}}
+{{< /build >}}
 
-{{< safety >}}
+{{< build lang="en" >}}
 **How to build and use it.** [Vermifilter.com](https://sites.google.com/view/vermifilter-com/construction/secondary-treatment-vermifilters) has free construction pages; the page linked here covers the secondary filter, and the site has separate pages for the whole system and the primary vermidigester. In outline: build a bed with gravel at the bottom, sand above, and a thick organic vermibed on top stocked with composting worms. Apply the wastewater slowly across the surface so it trickles down rather than ponding — the trickling keeps the bed aerated, which is essential. Collect the treated water from the drain below, keep the bed moist (about 60–75% moisture), keep it shaded and well below 35 °C, and harvest castings periodically. Loading rates depend on the strength of the wastewater, how well it has been settled or screened first, and the bed itself, so we don’t give a single figure. Follow a design guide written for your kind of wastewater, and start below its loading rate.
-{{< /safety >}}
+{{< /build >}}
 
 {{< safety >}}
 **What to expect — and what NOT to expect.** Figures vary by design and scale, so treat these as ranges. Rajiv K. Sinha and colleagues, who promote the method, report that worm filters remove about 80 to 90% of COD. A 2017 study of a small single-stage worm filter treating town wastewater (Lourenço and Nunes) removed about 91% of BOD, 80 to 88% of COD depending on the filter material, and 98% of suspended solids, and it removed all worm eggs. But it could not bring fecal bacteria down to the WHO guideline values for irrigating with treated wastewater. Do not use water from a filter like this on food crops without further treatment. The household Tiger Toilet, tested for twelve months in ten homes in rural India by the team that developed it, cut fecal coliforms by 99% but chemical oxygen demand by only 57%. Conditions required: warmth but not heat. The usual worm, Eisenia fetida, does best at about 20 to 25 °C and only tolerates up to about 35 °C, so keep the bed well below that. (One 2024 review of worm filters gives 25 to 35 °C as the working range for the filter; the worms themselves are safer at the cooler end.) Also needed: a moist-not-flooded bed, oxygen (the water must trickle, not pond), a gentle loading rate, and influent that isn’t toxic to worms. **Does NOT work:** cold or baking heat kills the worms, so freezing winters or unshaded hot climates need protection; salty or chemically harsh wastewater kills them too — this is for domestic and organic wastewater, not industrial effluent with heavy metals or high salinity. Common failures: clogging is the most common — solids and surface sludge choke the bed; avoid it with coarse, well-drained media, no overloading, and a healthy worm population. Not suitable for industrial or chemically contaminated water, or unprotected sites at temperature extremes.
 {{< /safety >}}
 
-{{< safety >}}
+{{< build lang="en" >}}
 **Where it has been used.** India — “Tiger Toilet” household units, by 2017 — over 2 000 installed; 99% fecal-coliform but only 57% COD reduction in the developers’ twelve-month trial. India — Sinha et al. pilot, ~2008 — vermifiltration of up to ~1 000 m³/day of sewage. Liberia and others — Oxfam “tiger worm toilets” in refugee camps and peri-urban areas. Ghana, Australia and New Zealand — domestic and community systems sold and serviced.
-{{< /safety >}}
+{{< /build >}}
 
 **Qui assure le suivi ?** Le Dr José Tohá Castellá a mis au point le procédé à l’Universidad de Chile en 1992. Rajiv K. Sinha et ses collègues l’ont diffusé à l’international à partir de 2008. Aujourd’hui, les ménages (Tiger Toilets), les ONG (Oxfam) et des fournisseurs commerciaux assurent l’entretien. Ces toilettes ont été conçues pour demander peu d’entretien. Les vers se maintiennent en grande partie d’eux-mêmes s’ils ont de quoi se nourrir et si les conditions leur conviennent. Des milliers de toilettes restent en service. Les données indépendantes à long terme et à grande échelle restent en cours de collecte.
 

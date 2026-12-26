@@ -46,25 +46,25 @@ Muitas famílias usam água de rios, lagoas, poços rasos ou reservatórios cuja
 
 O filtro é um recipiente alto, geralmente de concreto, com camadas de areia fina e brita. Você coloca a água pela parte de cima. Ela desce devagar pela areia e sai por um tubo para um recipiente limpo.
 
-{{< safety >}}
+{{< build lang="en" >}}
 A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water is flowing. In that layer, and in the top of the sand, a living film of tiny organisms grows. It is called the biolayer. Germs from the dirty water get trapped in the sand, eaten by the organisms in the biolayer, or simply die. CAWST describes four ways the filter removes them: trapping, sticking to the sand, being eaten, and dying off.
-{{< /safety >}}
+{{< /build >}}
 
 ### O que você precisa
 
-{{< safety >}}
+{{< build lang="en" >}}
 **To build one:** a concrete box cast in a mould, or another container that is waterproof, rustproof and safe for drinking water. Sand and gravel that have been sorted to the right sizes and washed. A diffuser plate so the water you pour does not stir up the top of the sand. A pipe and a clean container with a lid for the filtered water. The steps are in CAWST's construction manual, which is free and linked below.
-{{< /safety >}}
+{{< /build >}}
 
 **O custo.** A ficha da CAWST de 2025 indica de 12 a 100 dólares dos Estados Unidos, dependendo do material do corpo do filtro e do custo da mão de obra. A ficha de 2009 indicava de 12 a 40 dólares para um filtro de concreto. Os valores excluem treinamento, transporte e orientação às famílias. Depois disso, há pouco a comprar. A CAWST estima que o filtro dure dez anos ou mais.
 
-{{< safety >}}
+{{< build lang="en" >}}
 **Replacing parts and sand.** CAWST's 2025 sheets say the sand never needs replacing, and that the lid and diffuser may need replacing every few years. DINEPA, in Haiti, gives different advice in its 2013 sheet: renew part of the sand once a year by taking off the top 2 to 5 cm, and add clean sand when the sand bed is down to 60 cm. We give both, because the two do not agree.
-{{< /safety >}}
+{{< /build >}}
 
-{{< safety >}}
+{{< build lang="en" >}}
 **The work.** Building one is real work: mixing and casting concrete, and sorting and washing a lot of sand and gravel. Using it is daily work too. CAWST's 2025 sheet says a household filter treats up to 48 liters a day, poured in as one to four batches spread through the day, and the water comes out at 0.29 to 0.6 liters a minute. After each batch you wait at least an hour before pouring in more. Someone has to fetch and carry all of that water.
-{{< /safety >}}
+{{< /build >}}
 
 ### Como usar
 
@@ -86,7 +86,7 @@ A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water i
 
 ### O que esperar e quais são os limites
 
-{{< safety >}}
+{{< build lang="en" >}}
 **It cut diarrhoea in a careful trial.** In 2005 and 2006, researchers tested the filter in Bonao, in the Dominican Republic. They picked at random which households got a filter: 75 homes with one and 79 without completed the study. Over six months, the families with a filter had about half the odds of diarrhoea (0.53) compared with families without one.
 
 **But not in the rainy months.** In the dry season the filter homes did much better (0.40). In the rainy season the difference was small (0.86) and could have been chance. The researchers think the main reason is that diarrhoea also fell in the homes without a filter during the rainy months. Either way, this trial cannot promise the same benefit all year round.
@@ -94,7 +94,7 @@ A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water i
 **The water got cleaner, but not as clean as in the lab.** In the trial, water from filter homes had 11 E. coli bacteria per 100 millilitres, against 19 in homes without a filter. The researchers say the filter removed about 83% of E. coli in their study, less than the 90 to 99% usually found in earlier lab and field studies.
 
 **What CAWST's own summary says it removes.** CAWST's 2009 fact sheet says the filter is very effective against bacteria, protozoa and worms (CAWST's figure for worms is an assumption, not a measurement), and against cloudiness. It says the filter is only somewhat effective against viruses. Quoting earlier studies, it gives up to 96.5% of bacteria removed in the lab, more than 99.9% of protozoa in the lab, 70 to more than 99% of viruses in the lab, and 87.9 to 98.5% of bacteria in homes. For cloudiness it gives 95% in the lab and 85% in homes. We have not yet checked those earlier studies ourselves.
-{{< /safety >}}
+{{< /build >}}
 
 ### Quando não funciona
 
@@ -110,11 +110,13 @@ A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water i
 
 **Não dá para mudar de lugar.** Depois de instalado, o filtro fica no mesmo local. O corpo de concreto vazio pesa de 70 a 135 kg. Por isso, o modelo é pouco adequado para famílias que se mudam com frequência.
 
-{{< safety >}}
+{{< build lang="en" >}}
 **The trial did not show a benefit in the rainy season.** See above. Plan for that, especially if floods or heavy rain bring dirtier water.
 
 **The trial relied on what families reported, and nobody checked how the filters were used.** The researchers say families with a filter may have reported less illness simply because they had one, and they could not measure how well families used the filters. They also say the results may not apply everywhere.
+{{< /build >}}
 
+{{< safety >}}
 **Clean water can get dirty again.** Water stored for a long time in the home can lose its quality, as the trial's authors note. A clean container with a lid matters as much as the filter.
 
 **It does not work well if it is used badly.** Pouring in water too often, leaving it unused for days, switching water sources or stirring the sand too often all weaken the biolayer.
