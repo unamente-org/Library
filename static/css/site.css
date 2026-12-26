@@ -241,3 +241,6 @@ p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 /* Long web addresses break anywhere instead of running off the paper (Umbral 13:04, Verus 13:04). Without this, Chrome shrinks every page to fit the widest link. */
 .print-book a,.print-book a[data-p]::after{overflow-wrap:anywhere;word-break:break-all}
 }
+
+/* Translated warning not yet checked by a native speaker: the English original sits below it (22 December 2026). */
+.safety-original{margin-top:.6rem;padding-top:.5rem;border-top:1px dashed currentColor;opacity:.9}
