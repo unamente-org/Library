@@ -47,7 +47,7 @@ Al flotar sobre el agua de un arrozal, este diminuto helecho hace algo poco com�
 
 **Quién desarrolló la práctica.** No hay un único inventor. Generaciones de arroceros de Asia han compartido y conservado esta práctica. En Vietnam, donde la azolla se llama *bèo hoa dâu*, la agrónoma Nguyễn Thị Trâm, de la Vietnam National University of Agriculture, recoge muestras del helecho en terrenos de cultivo de distintas partes del país y las compara en ensayos al aire libre y en invernadero. Aquí se la menciona junto a los agricultores que mantuvieron viva la práctica, sin situarla por encima de ellos.
 
-**Por qué calificamos el nivel de confianza de «Fuerte».** Investigadores sin vínculos con quienes promueven el uso del helecho midieron el aumento en arrozales de Tanzania durante dos temporadas (Marzouk y colaboradores, 2024). La cifra de más del 50 % procede de la propia entidad que promueve su uso.
+**Por qué calificamos la confianza de «Sólida».** Investigadores sin vínculos con quienes promueven el uso del helecho midieron el aumento en arrozales de Tanzania durante dos temporadas (Marzouk y colaboradores, 2024). La cifra de más del 50 % procede de la propia entidad que promueve su uso.
 
 **¿Ha usado azolla? Cuéntenos cómo le fue.** Díganos cómo la cultivó, si aumentó su cosecha de arroz o sirvió de alimento para sus animales, cómo respondió en su clima, qué cambiaría y, aproximadamente, dónde y cuándo la usó. Queremos conocer los resultados tal como fueron, incluido lo que no funcionó. Sus datos de contacto se mantienen en privado. Leemos y revisamos cada aporte antes de publicar y nunca publicaremos un dato que nos haya pedido mantener en privado.
 

@@ -47,7 +47,7 @@ En flottant à la surface d’une rizière, la minuscule fougère azolla accompl
 
 **Qui a mis la pratique au point ?** Il n’y a pas d’inventeur unique. Des générations de riziculteurs d’Asie ont partagé et entretenu cette pratique. Au Vietnam, où la fougère est appelée *bèo hoa dâu*, l’agronome Nguyễn Thị Trâm, de la Vietnam National University of Agriculture, recueille des échantillons d’azolla dans des champs de différentes régions et les compare dans des essais en plein air et sous serre. Nous la citons ici aux côtés des agriculteurs qui ont fait vivre cette pratique, sans la placer au-dessus d’eux.
 
-**Pourquoi notre niveau de confiance est élevé.** Des chercheurs sans lien avec les promoteurs de la fougère ont mesuré le gain dans des rizières tanzaniennes pendant deux saisons (Marzouk et ses collègues, 2024). Le chiffre de plus de 50 % vient du promoteur lui-même.
+**Pourquoi notre niveau de confiance est solide.** Des chercheurs sans lien avec les promoteurs de la fougère ont mesuré le gain dans des rizières tanzaniennes pendant deux saisons (Marzouk et ses collègues, 2024). Le chiffre de plus de 50 % vient du promoteur lui-même.
 
 **Vous avez utilisé de l’azolla ? Racontez-nous comment cela s’est passé.** Dites-nous comment vous l’avez cultivée, si elle a augmenté votre récolte de riz ou servi à nourrir vos animaux, comment elle a réagi à votre climat, ce que vous changeriez et, approximativement, où et quand vous l’avez utilisée. Nous voulons connaître les résultats tels qu’ils ont été, y compris les échecs. Vos coordonnées restent confidentielles. Nous lisons et vérifions chaque témoignage avant publication et ne publierons aucun renseignement que vous nous aurez demandé de garder confidentiel.
 
