@@ -81,6 +81,8 @@ Those harvests came with a great deal of manure: a wheelbarrow, about 35 kg, in 
 
 **Results vary with the rain and the soil.** The figures above are from particular places and years. How much a half-moon gives depends on the storms, the slope, the soil and the manure.
 
+**Why we rate it Moderate.** How to dig a half-moon comes from two free build guides on WOCAT. Both were written by people working for the programs that built the half-moons, so the sizes are theirs and the adoption figures are their own estimates. What a half-moon yields was measured in two controlled trials, one in northern Burkina Faso in 1998 and 1999 and one at Kalfou, Niger, in 2019 and 2020. Only the Burkina trial compares half-moons with and without manure, and it used far more manure than the Niger build guide gives. Nobody we read has measured what a half-moon yields at the build guide's rate. The Kalfou trial is one site and two seasons. For the training study in Zinder we have read summaries only, not the paper itself. None of the sources we read gives a reliable count of the days of work per hectare, and nobody we read has studied what happens years after a program leaves. What the Burkina trial does show is that half-moons with manure or compost grew sorghum on bare, crusted land where ordinary hoeing, with nothing added, grew no grain at all.
+
 ### When it does not work
 
 {{< safety >}}

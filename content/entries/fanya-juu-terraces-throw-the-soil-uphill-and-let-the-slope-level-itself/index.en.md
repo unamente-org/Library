@@ -74,6 +74,8 @@ Build it from the guides, not from this summary. They are linked below.
 
 **Less soil lost, more water held.** The Kenya records list less soil loss and runoff, more soil moisture in dry areas and better drainage in wetter ones. Over the years the strips level out: in the record's example, a 15% slope became about 3%. The records give no measured soil loss figure we could use.
 
+**Why we rate it Moderate.** How to build the terraces, and the work they take, come from two records. But those two records share two authors, Kithinji Mutunga and Hanspeter Liniger, so they are one account given twice, not two separate ones. A third guide, a Kiswahili poster, is by a different organization, Justdiggit, and gives the same ditch size, and upkeep each year. It is a guide to digging, not a measurement of what the terraces do. The yield figures were gathered by FAO from other studies, and we have not read those studies. The figures for how far the terraces have spread are estimates by the person who compiled the WOCAT record, from field work in 1995. We found no measured figure for soil loss that we could use, and nobody we read has measured how many terraces are still kept up. What the records do show is a method that farmers in Kenya have dug by hand for decades, with the sizes, the steps and the days of work written down.
+
 ### When it does not work
 
 {{< build >}}

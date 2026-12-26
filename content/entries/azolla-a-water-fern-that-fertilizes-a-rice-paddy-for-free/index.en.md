@@ -37,7 +37,7 @@ Floating on the water of a rice paddy, the tiny fern Azolla does something unusu
 
 **Who made it.** No single inventor — a shared practice of generations of Asian rice farmers. In Vietnam (where it is called bèo hoa dâu) the agronomist Nguyễn Thị Trâm, of the Vietnam National University of Agriculture, collects azolla from fields around the country and tests the samples side by side, outdoors and in a greenhouse. She is named here alongside, not above, the farmers who kept it alive.
 
-**Why Strong.** Researchers with no tie to the fern's promoters measured the gain in Tanzanian rice paddies over two seasons (Marzouk and colleagues, 2024). The figure of more than 50% is the promoter's own.
+**Why we rate it Strong.** Researchers with no tie to the fern's promoters measured the gain in Tanzanian rice paddies over two seasons (Marzouk and colleagues, 2024). The figure of more than 50% is the promoter's own.
 
 **Used it? Tell us how it went** — how you grew it, whether it lifted your rice or fed your animals, how it handled your climate, what you’d change, and roughly where and when. We want the honest result, including what didn’t work. Your contact details stay private; we read and check every report before anything is published, and we’ll never publish a detail you’ve asked us to keep private.
 
