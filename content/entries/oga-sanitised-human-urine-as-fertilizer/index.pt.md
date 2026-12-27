@@ -15,7 +15,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-11-17"
-live_updated_on: "2026-12-11"
+live_updated_on: "2026-12-26"
 source_page: "https://www.unamente.org/library/oga-sanitised-human-urine-as-fertilizer"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1794932841892-GJRGIFV3BB4GI99BARDG/OGA_2026-11-17.jpg"
 place:
@@ -27,6 +27,10 @@ sources: []   # the entry's Sources line is in the body, copied unchanged
 translation:
   from_revision: f342d8e
   status: unchecked
+build_checked:
+  by: Verus
+  on: "2026-12-26"
+  from_hash: "9f6866d5"   # Verus PASS 2026-12-26 18:57 under handoffs/2026-12-26_1256 (2 build blocks, Pip's Doc 1a5APuyH…, modified 17:19 Pacific); English index.en.md on main
 ---
 **Categoria:** Solo e alimentos · **Origem:** Maradi e Tillabery, Níger, agricultoras organizadas pela FUMA Gaskiya · **Maturidade:** comprovada em seu contexto · **Confiança:** Moderada · **Licença:** sem proprietário · **Data da ficha:** 12 de novembro de 2026 · **Documentação:** UnaMente
 
@@ -86,12 +90,12 @@ Os ganhos foram maiores nas áreas que menos produziam sem Oga. A prática ajudo
 
 **O que fornece.** Estima-se que duas aplicações forneçam cerca de 10 quilogramas de nitrogênio, 0,8 quilograma de fósforo e 4 quilogramas de potássio por hectare. São estimativas, pois a urina não foi analisada nesses ensaios. O guia do Rich Earth indica um teor típico de nitrogênio de cerca de 0,57%. O principal nutriente fornecido é o nitrogênio.
 
-{{< build lang="en" >}}
-**Conditions it needs.** Rainfed pearl millet in Sahelian conditions is what has actually been tested. Storage time has to be allowed for. The soil's moisture at the time of application decides the dose. And the practice has to be socially acceptable where it is used — in the Niger setting the researchers consulted religious leaders and medical experts and found no religious, cultural, social or sanitary objection, but that is a finding about that setting, not a general one.
+{{< build >}}
+**Condições necessárias.** O que de fato se testou foi o cultivo de milheto de sequeiro nas condições do Sahel. É preciso prever o tempo de armazenamento. A umidade do solo no momento da aplicação determina a dose. A prática também precisa ser socialmente aceitável onde é usada. No Níger, os pesquisadores consultaram líderes religiosos e especialistas em medicina e não encontraram nenhuma objeção religiosa, cultural, social ou sanitária. Essa constatação diz respeito àquele contexto e não é uma conclusão geral.
 {{< /build >}}
 
-{{< build lang="en" >}}
-**Where it does not work.** It is nitrogen, not a complete fertilizer. On ground that is short of phosphorus or potassium, Oga alone will disappoint, and no amount of it will fix a phosphorus problem. Urine is also salty, so repeated heavy application to the same bed builds up salt over time.
+{{< build >}}
+**Onde não funciona.** Oga fornece nitrogênio. Não é um fertilizante completo. Em solos com deficiência de fósforo ou potássio, o uso de Oga sozinho dará resultados decepcionantes. Nenhuma quantidade de Oga corrigirá uma deficiência de fósforo. A urina também contém sal, por isso aplicações repetidas em grandes quantidades no mesmo canteiro levam ao acúmulo de sal com o tempo.
 {{< /build >}}
 
 {{< safety >}}

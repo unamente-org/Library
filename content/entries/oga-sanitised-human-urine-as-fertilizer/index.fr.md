@@ -15,7 +15,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-11-17"
-live_updated_on: "2026-12-11"
+live_updated_on: "2026-12-26"
 source_page: "https://www.unamente.org/library/oga-sanitised-human-urine-as-fertilizer"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1794932841892-GJRGIFV3BB4GI99BARDG/OGA_2026-11-17.jpg"
 place:
@@ -27,6 +27,10 @@ sources: []   # the entry's Sources line is in the body, copied unchanged
 translation:
   from_revision: f342d8e
   status: unchecked
+build_checked:
+  by: Verus
+  on: "2026-12-26"
+  from_hash: "9f6866d5"   # Verus PASS 2026-12-26 18:57 under handoffs/2026-12-26_1256 (2 build blocks, Pip's Doc 1xtLxQBl…, modified 17:18 Pacific); English index.en.md on main
 ---
 **Catégorie :** Sol et alimentation · **Origine :** Maradi et Tillabery, Niger, agricultrices réunies au sein de FUMA Gaskiya · **Maturité :** éprouvée dans son contexte · **Confiance :** Modérée · **Licence :** sans propriétaire · **Date de la fiche :** 12 novembre 2026 · **Documentation :** UnaMente
 
@@ -86,12 +90,12 @@ Les gains étaient les plus élevés sur les parcelles qui produisaient le moins
 
 **Ce que l’engrais apporte.** Deux applications apporteraient environ 10 kilogrammes d’azote, 0,8 kilogramme de phosphore et 4 kilogrammes de potassium par hectare. Ce sont des estimations, car l’urine n’a pas été analysée lors de ces essais. Le guide de Rich Earth indique une teneur habituelle en azote d’environ 0,57%. L’apport principal est donc l’azote.
 
-{{< build lang="en" >}}
-**Conditions it needs.** Rainfed pearl millet in Sahelian conditions is what has actually been tested. Storage time has to be allowed for. The soil's moisture at the time of application decides the dose. And the practice has to be socially acceptable where it is used — in the Niger setting the researchers consulted religious leaders and medical experts and found no religious, cultural, social or sanitary objection, but that is a finding about that setting, not a general one.
+{{< build >}}
+**Les conditions nécessaires.** Les essais ont effectivement porté sur le mil perlé cultivé sous pluie dans les conditions du Sahel. Il faut prévoir le temps de stockage. C’est l’humidité du sol au moment de l’application qui détermine la dose. Il faut aussi que la pratique soit socialement acceptable là où elle est utilisée. Au Niger, les chercheurs ont consulté des responsables religieux et des spécialistes en médecine. Ils n’ont relevé aucune objection d’ordre religieux, culturel, social ou sanitaire. Ce constat vaut pour le contexte étudié et n’est pas un constat général.
 {{< /build >}}
 
-{{< build lang="en" >}}
-**Where it does not work.** It is nitrogen, not a complete fertilizer. On ground that is short of phosphorus or potassium, Oga alone will disappoint, and no amount of it will fix a phosphorus problem. Urine is also salty, so repeated heavy application to the same bed builds up salt over time.
+{{< build >}}
+**Quand cette pratique ne fonctionne pas.** Oga apporte de l’azote. Ce n’est pas un engrais complet. Sur un sol pauvre en phosphore ou en potassium, Oga seul donnera des résultats décevants. Quelle que soit la quantité apportée, il ne corrigera pas une carence en phosphore. L’urine contient aussi du sel. Des apports importants et répétés sur la même planche de culture y entraînent donc une accumulation de sel au fil du temps.
 {{< /build >}}
 
 {{< safety >}}
