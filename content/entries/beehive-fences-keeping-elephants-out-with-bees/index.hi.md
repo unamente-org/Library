@@ -1,4 +1,5 @@
 ---
+# Rebuilt 27 December 2026 by Cimiento from Lupa's checked texts of 10:12 (Drive), passed by Verus 13:01 (handoffs/2026-12-27_0848): changed passages only, the rest unchanged; warnings outside a safety box in {{< with-english >}}. Goes live labelled unchecked after Contraste's letter-for-letter read and Umbral's read-back.
 # Hindi, translated by Pip, checked by Lupa (2026-12-20_1357_beehive-fences-hi-checked), passed for the preview by Verus (Drive 2026-12-20_1453). Built by Cimiento 20 December 2026. Native Hindi review pending.
 id: "beehive-fences-keeping-elephants-out-with-bees"
 url: "/hi/library/beehive-fences-keeping-elephants-out-with-bees/"
@@ -22,7 +23,7 @@ place:
 credits: []
 sources: []   # the entry's Sources line is in the body, copied unchanged
 translation:
-  from_revision: "1aa5270"
+  from_revision: "985684e"
   status: unchecked
 ---
 *हाथियों को मधुमक्खियों से डर लगता है। जीवित मधुमक्खियों वाले बक्सों की बाड़ इसी डर से हाथियों को रोकती है और शहद भी देती है।*
@@ -59,7 +60,11 @@ Africa और Asia में वन्यजीव संरक्षण की 
 
 खेत के किनारे खंभों से मधुमक्खियों के बक्से लटकाकर उन्हें तार से जोड़ा जाता है। एक असली बक्से के बाद एक सस्ता नकली बक्सा लगाया जाता है। हाथी तार को धकेलता है तो पूरी कतार झूलती और हिलती है, जिससे मधुमक्खियों में हलचल होती है। हाथी उनकी मौजूदगी भाँपकर मुड़ जाता है।
 
-बारी-बारी से असली और नकली बक्से लगाने से लागत और ज़रूरी मधुमक्खी परिवारों की संख्या लगभग आधी हो जाती है और असर में बहुत कम कमी आती है। Save the Elephants ने Dr. King की लिखी मुफ़्त मार्गदर्शिका प्रकाशित की है जिसमें बाड़ बनाने का तरीका चरण-दर-चरण दिया गया है। मधुमक्खियाँ लोगों को भी डंक मारती हैं। मार्गदर्शिका कहती है कि शरीर की सारी खुली त्वचा ढकें और जब बारिश हो रही हो या तेज़ हवा चल रही हो, तब जिन बक्सों में मधुमक्खियाँ बसी हों उन्हें न खोलें (King 2019, p. 25)।
+बारी-बारी से असली और नकली बक्से लगाने से लागत और ज़रूरी मधुमक्खी परिवारों की संख्या लगभग आधी हो जाती है और असर में बहुत कम कमी आती है। Save the Elephants ने Dr. King की लिखी मुफ़्त मार्गदर्शिका प्रकाशित की है जिसमें बाड़ बनाने का तरीका चरण-दर-चरण दिया गया है।
+
+{{< with-english en="The bees sting people too: the manual says to cover all exposed skin, and not to open occupied hives when it is raining or windy (King 2019, p. 25)." >}}
+मधुमक्खियाँ लोगों को भी डंक मारती हैं। मार्गदर्शिका कहती है कि शरीर की सारी खुली त्वचा ढकें और जब बारिश हो रही हो या हवा चल रही हो, तब जिन बक्सों में मधुमक्खियाँ बसी हों उन्हें न खोलें (King 2019, p. 25)।
+{{< /with-english >}}
 
 **क्या उम्मीद रखें और क्या नहीं**
 

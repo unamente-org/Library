@@ -1,4 +1,5 @@
 ---
+# Rebuilt 27 December 2026 by Cimiento from Lupa's checked texts of 10:12 (Drive), passed by Verus 13:01 (handoffs/2026-12-27_0848): changed passages only, the rest unchanged; warnings outside a safety box in {{< with-english >}}. Goes live labelled unchecked after Contraste's letter-for-letter read and Umbral's read-back.
 # Hindi, translated by Pip, checked by Lupa (2026-12-20_1601_growing-rice-with-less-water-hi-checked), passed for the preview by Verus (Drive 2026-12-20_1752). Built by Cimiento 20 December 2026. Native Hindi review pending.
 # 11 December 2026, about 07:50 (four edits, all in b); no second check needed. Archives by Umbral 11 December.
 # Header values from the draft's "set in the editor" block. Maturity "Scaled" as the draft gives it; Cimiento to check against the list.
@@ -23,7 +24,7 @@ place:
 credits: []
 sources: []   # the entry's Sources list is in the body
 translation:
-  from_revision: "b913c1a"
+  from_revision: "985684e"
   status: unchecked
 ---
 **श्रेणी** पानी और भोजन · **शुरुआत** International Rice Research Institute (IRRI) ने Asia की राष्ट्रीय कृषि प्रसार सेवाओं के साथ मिलकर यह तरीका विकसित किया और सिखाया · **भरोसे का स्तर** मज़बूत, केवल हल्का सुखाने के लिए · **लाइसेंस** इस पर किसी का मालिकाना हक नहीं है। मार्गदर्शिकाएँ मुफ़्त हैं · **प्रविष्टि की तारीख** 11 दिसंबर 2026 · **दर्ज किया** UnaMente ने
@@ -66,7 +67,9 @@ translation:
 
 **मेहनत।** पाइप के अलावा किसी उपकरण का खर्च नहीं है, लेकिन इस तरीके में ध्यान देना पड़ता है। किसी को नली देखकर हर बार पानी भरने का समय तय करना होता है। जिन खेतों में पानी पर पर्याप्त नियंत्रण नहीं है, वहाँ इस नियम का पालन नहीं हो सकता।
 
-**आर्सेनिक और कैडमियम।** इस बात पर भरोसा न करें कि इस तरीके से चावल खाना ज़्यादा सुरक्षित हो जाएगा। California के एक अध्ययन (Carrijo और अन्य, 2019) में एक बार खेत को इतना सूखने देने से कि पानी सतह से 15 cm नीचे पहुँच जाए, दाने में आर्सेनिक कम नहीं हुआ, चाहे ऐसा किसी भी समय किया गया हो। ज़्यादा सुखाने से कुल आर्सेनिक 41–61% घटा, लेकिन उसका सबसे ज़हरीला रूप, अकार्बनिक आर्सेनिक, हमेशा कम नहीं हुआ। दूसरे अध्ययनों में खेत सुखाने पर दाने में कैडमियम बढ़ता देखा गया। ऐसा California की एक परियोजना में और Arkansas के एक अध्ययन में पाया गया। Arkansas में ऐसा केवल उन किस्मों में हुआ जो ज़्यादा आर्सेनिक सोखती हैं (हमने उस अध्ययन का सार पढ़ा, पूरा शोधपत्र नहीं)। जहाँ मिट्टी में कैडमियम होने की जानकारी है, वहाँ शुरू करने से पहले अपने स्थानीय कृषि प्रसार कार्यालय से पूछें।
+{{< with-english en="**Arsenic and cadmium.** Don't count on this method to make rice safer to eat. In a California study (Carrijo and others, 2019), drying the field once to 15 cm below the surface did not lower arsenic in the grain, whatever the timing. Drying harder lowered total arsenic by 41–61%, but the most toxic form, inorganic arsenic, did not always go down. Other studies have found cadmium in the grain going up when fields were dried: in a California project, where the report says the levels stayed below levels of concern, and in an Arkansas study only for varieties that take up more arsenic (we read its summary, not the full paper). Where soils are known to carry cadmium, ask your local agricultural extension office before you start." >}}
+**आर्सेनिक और कैडमियम।** इस बात पर भरोसा न करें कि इस तरीके से चावल खाना ज़्यादा सुरक्षित हो जाएगा। California के एक अध्ययन (Carrijo और अन्य, 2019) में एक बार खेत को इतना सूखने देने से कि पानी सतह से 15 cm नीचे पहुँच जाए, दाने में आर्सेनिक कम नहीं हुआ, चाहे ऐसा किसी भी समय किया गया हो। ज़्यादा सुखाने से कुल आर्सेनिक 41–61% घटा, लेकिन उसका सबसे ज़हरीला रूप, अकार्बनिक आर्सेनिक, हमेशा कम नहीं हुआ। दूसरे अध्ययनों में खेत सुखाने पर दाने में कैडमियम बढ़ता देखा गया। ऐसा California की एक परियोजना में, जिसकी रिपोर्ट के अनुसार कैडमियम का स्तर चिंता की सीमा से नीचे ही रहा, और Arkansas के एक अध्ययन में पाया गया। Arkansas में ऐसा केवल उन किस्मों में हुआ जो ज़्यादा आर्सेनिक सोखती हैं (हमने उस अध्ययन का सार पढ़ा, पूरा शोधपत्र नहीं)। जहाँ मिट्टी में कैडमियम होने की जानकारी है, वहाँ शुरू करने से पहले अपने स्थानीय कृषि प्रसार कार्यालय से पूछें।
+{{< /with-english >}}
 
 ### यह कब काम नहीं करता
 
