@@ -27,7 +27,7 @@ live_updated_on: "2026-12-26"
 build_checked:
   by: Verus
   on: "2026-12-26"
-  from_hash: "53bd70a4"   # Verus PASS 2026-12-26 14:56 under handoffs/2026-12-26_1256 (all 4 build blocks, Pip's Doc 1DkMo1z1…, modified 13:16 Pacific); English index.en.md on main
+  from_hash: "c448afb4"   # PREVIEW: moved from 53bd70a4 by Cimiento 2026-12-27 for the millet words only (handoffs/2026-12-27_1056; outside every box, English build blocks asserted unchanged by script); Verus to confirm before main. Was: Verus PASS 2026-12-26 14:56 under handoffs/2026-12-26_1256 (all 4 build blocks, Pip's Doc 1DkMo1z1…, modified 13:16 Pacific); English index.en.md on main
 ---
 **Catégorie :** Sol et alimentation · **Origine :** régions de Maradi, Zinder et Tahoua, Niger · **Déploiement :** à grande échelle · **Niveau de confiance :** Solide, avec une affirmation moins bien étayée signalée ci-dessous · **Licence :** sans propriétaire · **Date de la fiche :** 27 novembre 2026 · **Documentation :** UnaMente
 
@@ -65,7 +65,7 @@ Le manuel de terrain actuel de World Vision Australia présente la pratique en c
 
 ### Les résultats et leurs limites
 
-**Quand les conditions sont favorables.** D’après les études rassemblées dans la synthèse de 2023, la RNA a augmenté les rendements d’environ 31 à 350 kilogrammes par hectare. L’ampleur du gain dépend du lieu, de l’espèce et de l’âge et de la densité des arbres. Dans une étude au Niger, le mil cultivé dans un parc à *Faidherbia albida* a produit environ 690 kilogrammes par hectare, contre environ 350 kilogrammes par hectare sur les parcelles témoins, soit presque le double. Des mesures plus prudentes indiquent un gain d’environ 120 à 200 kilogrammes par hectare dans des peuplements de RNA de plus de six ans, selon l’espèce, l’âge et la densité des arbres. Pour le mil, une étude donne une fourchette de 120 à 209.
+**Quand les conditions sont favorables.** D’après les études rassemblées dans la synthèse de 2023, la RNA a augmenté les rendements d’environ 31 à 350 kilogrammes par hectare. L’ampleur du gain dépend du lieu, de l’espèce et de l’âge et de la densité des arbres. Dans une étude au Niger, le mil (une céréale à petits grains) cultivé dans un parc à *Faidherbia albida* a produit environ 690 kilogrammes par hectare, contre environ 350 kilogrammes par hectare sur les parcelles témoins, soit presque le double. Des mesures plus prudentes indiquent un gain d’environ 120 à 200 kilogrammes par hectare dans des peuplements de RNA de plus de six ans, selon l’espèce, l’âge et la densité des arbres. Pour le mil, une étude donne une fourchette de 120 à 209.
 
 L’effet le plus important apparaît les mauvaises années. Pendant la sécheresse de 2011, le département de Kantché a produit un excédent de céréales de près de 13 000 tonnes métriques.
 

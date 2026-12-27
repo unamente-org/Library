@@ -30,7 +30,7 @@ translation:
 build_checked:
   by: Verus
   on: "2026-12-26"
-  from_hash: "9f6866d5"   # Verus PASS 2026-12-26 18:57 under handoffs/2026-12-26_1256 (2 build blocks, Pip's Doc 1a5APuyH…, modified 17:19 Pacific); English index.en.md on main
+  from_hash: "e729bdf6"   # PREVIEW: moved from 9f6866d5 by Cimiento 2026-12-27 for the millet words only (handoffs/2026-12-27_1056; outside every box, English build blocks asserted unchanged by script); Verus to confirm before main. Was: Verus PASS 2026-12-26 18:57 under handoffs/2026-12-26_1256 (2 build blocks, Pip's Doc 1a5APuyH…, modified 17:19 Pacific); English index.en.md on main
 ---
 **Categoria:** Solo e alimentos · **Origem:** Maradi e Tillabery, Níger, agricultoras organizadas pela FUMA Gaskiya · **Maturidade:** comprovada em seu contexto · **Confiança:** Moderada · **Licença:** sem proprietário · **Data da ficha:** 12 de novembro de 2026 · **Documentação:** UnaMente
 
@@ -48,7 +48,7 @@ Entre 2014 e 2016, mulheres de duas regiões conduziram 681 ensaios em seus pró
 
 ### O problema que resolve
 
-Os solos do Sahel têm pouco nitrogênio. O milheto, alimento básico da região, cresce mal sem esse nutriente. O fertilizante mineral pode suprir essa falta, mas muitas famílias não têm acesso a ele. Oga usa um recurso que toda família já produz e normalmente descarta.
+Os solos do Sahel têm pouco nitrogênio. O milheto, cereal de grãos pequenos e alimento básico da região, cresce mal sem esse nutriente. O fertilizante mineral pode suprir essa falta, mas muitas famílias não têm acesso a ele. Oga usa um recurso que toda família já produz e normalmente descarta.
 
 ### O que você precisa
 

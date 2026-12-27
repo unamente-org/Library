@@ -34,7 +34,7 @@ sources: []   # the entry's Sources list is in the body
 
 Across the Sahel, large stretches of land have lost their plant cover and baked into a hard crust. When the rain comes, it runs straight off. A half-moon (demi-lune in French) is a shallow basin dug in the shape of a half circle, with the soil heaped into a low curved bank on the downhill side, so the open side faces uphill and catches the rain that runs down the slope, holding it where a crop, grass or tree can use it.
 
-The technique began in Niger's Tahoua region through development work, according to the records we read, and was spread from the 1980s by government and aid programs and by farmers themselves. In northern Burkina Faso it was still described as new in 1999. Today farmers dig half-moons in Niger, Burkina Faso and Chad, for millet and sorghum, for grazing land and for trees. The exact start is not settled in what we read.
+The technique began in Niger's Tahoua region through development work, according to the records we read, and was spread from the 1980s by government and aid programs and by farmers themselves. In northern Burkina Faso it was still described as new in 1999. Today farmers dig half-moons in Niger, Burkina Faso and Chad, for millet (a small-grained cereal) and sorghum, for grazing land and for trees. The exact start is not settled in what we read.
 
 ### The problem it solves
 

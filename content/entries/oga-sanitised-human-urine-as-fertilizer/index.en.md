@@ -39,7 +39,7 @@ Between 2014 and 2016, women across two regions ran 681 trials on their own fiel
 
 ### The problem it solves
 
-Sahelian soils are short of nitrogen, and pearl millet — the staple the region depends on — grows poorly without it. Mineral fertilizer is the obvious answer and often not a reachable one. Oga addresses exactly that gap, using something every household already produces and otherwise discards.
+Sahelian soils are short of nitrogen, and pearl millet — a small-grained cereal, and the staple the region depends on — grows poorly without it. Mineral fertilizer is the obvious answer and often not a reachable one. Oga addresses exactly that gap, using something every household already produces and otherwise discards.
 
 ### What you need
 

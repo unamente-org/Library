@@ -27,7 +27,7 @@ live_updated_on: "2026-12-26"
 build_checked:
   by: Verus
   on: "2026-12-26"
-  from_hash: "506d3504"   # Verus PASS 2026-12-26 14:56 under handoffs/2026-12-26_1256 (all 5 build blocks, Pip's Doc 1IJqk0m0…, modified 13:16 Pacific); English index.en.md on main
+  from_hash: "474ee45f"   # PREVIEW: moved from 506d3504 by Cimiento 2026-12-27 for the millet words only (handoffs/2026-12-27_1056; outside every box, English build blocks asserted unchanged by script); Verus to confirm before main. Was: Verus PASS 2026-12-26 14:56 under handoffs/2026-12-26_1256 (all 5 build blocks, Pip's Doc 1IJqk0m0…, modified 13:16 Pacific); English index.en.md on main
 ---
 **Catégorie :** Sol et alimentation · **Origine :** région de Tahoua, Niger, aujourd’hui pratiquée dans tout le Sahel · **Déploiement :** à grande échelle · **Niveau de confiance :** Modérée · **Licence :** guides de construction gratuits sur WOCAT (CC BY-NC-SA 4.0) · **Date de la fiche :** 5 décembre 2026 · **Documentation :** UnaMente
 
@@ -35,7 +35,7 @@ build_checked:
 
 Dans le Sahel, de vastes étendues ont perdu leur couvert végétal et une croûte dure s’est formée à la surface du sol. Lorsqu’il pleut, l’eau ruisselle aussitôt. Une demi-lune est une cuvette peu profonde creusée en demi-cercle. La terre retirée forme un petit bourrelet arrondi du côté aval. L’ouverture, orientée vers l’amont, recueille l’eau qui descend la pente et la retient là où une culture, de l’herbe ou un arbre peut en profiter.
 
-D’après les documents que nous avons lus, la technique est née d’actions de développement dans la région de Tahoua, au Niger. Les pouvoirs publics, les programmes d’aide et les agriculteurs eux-mêmes l’ont diffusée à partir des années 1980. En 1999, elle était encore présentée comme nouvelle dans le nord du Burkina Faso. Aujourd’hui, les agriculteurs creusent des demi-lunes au Niger, au Burkina Faso et au Tchad, pour le mil et le sorgho, les pâturages et les arbres. Les documents consultés ne permettent pas de dater précisément ses débuts.
+D’après les documents que nous avons lus, la technique est née d’actions de développement dans la région de Tahoua, au Niger. Les pouvoirs publics, les programmes d’aide et les agriculteurs eux-mêmes l’ont diffusée à partir des années 1980. En 1999, elle était encore présentée comme nouvelle dans le nord du Burkina Faso. Aujourd’hui, les agriculteurs creusent des demi-lunes au Niger, au Burkina Faso et au Tchad, pour le mil (une céréale à petits grains) et le sorgho, les pâturages et les arbres. Les documents consultés ne permettent pas de dater précisément ses débuts.
 
 ### Le problème auquel la technique répond
 

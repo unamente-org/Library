@@ -30,7 +30,7 @@ translation:
 build_checked:
   by: Verus
   on: "2026-12-26"
-  from_hash: "9f6866d5"   # Verus PASS 2026-12-26 18:57 under handoffs/2026-12-26_1256 (2 build blocks, Pip's Doc 1xtLxQBl…, modified 17:18 Pacific); English index.en.md on main
+  from_hash: "e729bdf6"   # PREVIEW: moved from 9f6866d5 by Cimiento 2026-12-27 for the millet words only (handoffs/2026-12-27_1056; outside every box, English build blocks asserted unchanged by script); Verus to confirm before main. Was: Verus PASS 2026-12-26 18:57 under handoffs/2026-12-26_1256 (2 build blocks, Pip's Doc 1xtLxQBl…, modified 17:18 Pacific); English index.en.md on main
 ---
 **Catégorie :** Sol et alimentation · **Origine :** Maradi et Tillabery, Niger, agricultrices réunies au sein de FUMA Gaskiya · **Maturité :** éprouvée dans son contexte · **Confiance :** Modérée · **Licence :** sans propriétaire · **Date de la fiche :** 12 novembre 2026 · **Documentation :** UnaMente
 
@@ -48,7 +48,7 @@ Entre 2014 et 2016, des femmes de deux régions ont mené 681 essais sur leurs p
 
 ### Le problème traité
 
-Les sols sahéliens manquent d’azote. Le mil perlé, aliment de base de la région, pousse mal sans cet élément. Les engrais minéraux peuvent combler ce manque, mais beaucoup de familles n’y ont pas accès. Oga utilise une ressource que chaque foyer produit déjà et jette habituellement.
+Les sols sahéliens manquent d’azote. Le mil perlé, céréale à petits grains et aliment de base de la région, pousse mal sans cet élément. Les engrais minéraux peuvent combler ce manque, mais beaucoup de familles n’y ont pas accès. Oga utilise une ressource que chaque foyer produit déjà et jette habituellement.
 
 ### Ce qu’il vous faut
 

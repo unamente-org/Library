@@ -61,7 +61,7 @@ Each pit does four things at once. It breaks the hardened crust so water can ent
 
 Where it works: degraded, crusted dryland soil on slopes under 5%, in the 300–800 mm rainfall band, where soil-dwelling termites are present.
 
-Yields: gains vary widely by site, soil and season. In on-farm trials on degraded land in Niger in 1999 and 2000, researchers from ICRISAT and partner institutes measured 3 to 4 times more millet grain from zaï pits than from flat planting, with no manure in either, and in one case 19 times more. Adding manure raised yields further. Multiples that large happen where flat planting yields almost nothing, so treat them as a best case, not a planning baseline. Most farmers should expect real improvement, not a multiple like these.
+Yields: gains vary widely by site, soil and season. In on-farm trials on degraded land in Niger in 1999 and 2000, researchers from ICRISAT and partner institutes measured 3 to 4 times more grain of millet (a small-grained cereal) from zaï pits than from flat planting, with no manure in either, and in one case 19 times more. Adding manure raised yields further. Multiples that large happen where flat planting yields almost nothing, so treat them as a best case, not a planning baseline. Most farmers should expect real improvement, not a multiple like these.
 
 Where it does not work: slopes above 5%, where pits can worsen erosion instead of preventing it. Wetter climates above about 800 mm, where waterlogging becomes the risk instead of drought. And regions without soil-dwelling termites, where results are meaningfully weaker.
 
