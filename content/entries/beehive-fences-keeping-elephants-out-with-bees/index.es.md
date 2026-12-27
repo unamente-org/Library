@@ -23,7 +23,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-25"
+live_updated_on: "2026-12-27"
 ---
 *Los elefantes les tienen miedo a las abejas. Una cerca de colmenas vivas convierte ese miedo en una barrera que además produce miel.*
 
@@ -31,7 +31,7 @@ live_updated_on: "2026-12-25"
 
 •      Origen: Kenia: la Dra. Lucy King (Save the Elephants / Universidad de Oxford), a partir del saber de los pastores.
 
-•      Madurez: a gran escala: probada en fincas de Kenia a lo largo de nueve años de estudio.
+•      Etapa: implementada a gran escala: probada en fincas de Kenia a lo largo de nueve años de estudio.
 
 •      Costo: más o menos entre 1,50 y 5 dólares por metro de cerca. Una finca de un acre necesita unos 240 m: unas 12 colmenas reales y 12 colmenas falsas, alternadas.
 

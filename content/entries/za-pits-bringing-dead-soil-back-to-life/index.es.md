@@ -23,7 +23,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-15"
+live_updated_on: "2026-12-27"
 ---
 *Pequeños hoyos cavados a mano en una tierra demasiado dura para que entre la lluvia. Un puñado de estiércol en cada uno. En el Sahel, esto recuperó tierras que todos habían dado por perdidas.*
 
@@ -31,7 +31,7 @@ live_updated_on: "2026-12-15"
 
 •      Origen: provincia de Yatenga, norte de Burkina Faso: Yacouba Sawadogo (fallecido el 3 de diciembre de 2023), agricultor. Una técnica antigua que él revivió y mejoró.
 
-•      Madurez: a gran escala: se practica en Burkina Faso, Malí y Níger, y se ha probado en Kenia, donde un ensayo encontró que el estiércol importaba más que la profundidad del hoyo.
+•      Etapa: implementada a gran escala: se practica en Burkina Faso, Malí y Níger, y se ha probado en Kenia, donde un ensayo encontró que el estiércol importaba más que la profundidad del hoyo.
 
 •      Costo: no hace falta dinero. Una azada o un pico, y el estiércol que ya tiene.
 

@@ -23,11 +23,11 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-25"
+live_updated_on: "2026-12-27"
 ---
 Quienes cultivan maíz y sorgo en África Oriental se enfrentan a dos ladrones silenciosos: las orugas barrenadoras, que perforan los tallos, y la Striga, una maleza de flor morada que se prende a las raíces y puede llevarse la mayor parte de la cosecha antes de que nadie la vea. Push-Pull (empujar y atraer) combate a ambas con plantas en lugar de químicos. Se «empuja» a las plagas plantando Desmodium entre los surcos, y se las «atrae» fuera del campo con un borde de pasto Napier o Brachiaria que atrapa a las polillas que ponen los huevos.
 
-**De un vistazo** Origen: África Oriental, desarrollado en el icipe (el Centro Internacional de Fisiología y Ecología de Insectos), Kenia · Madurez: a gran escala · Esfuerzo: sin gasto en químicos, pero con trabajo real para establecer y cuidar las plantas acompañantes · Licencia: abierta, no pertenece a nadie.
+**De un vistazo** Origen: África Oriental, desarrollado en el icipe (el Centro Internacional de Fisiología y Ecología de Insectos), Kenia · Etapa: implementada a gran escala · Esfuerzo: sin gasto en químicos, pero con trabajo real para establecer y cuidar las plantas acompañantes · Licencia: abierta, no pertenece a nadie.
 
 **Cómo funciona.** El Desmodium, una leguminosa baja que se siembra entre los surcos del cereal, desprende olores que las polillas barrenadoras evitan (el «empuje»), y sus raíces liberan compuestos naturales que hacen germinar las semillas de Striga y luego las hacen morir antes de que puedan fijarse, de modo que la reserva de semillas de la maleza en el suelo baja año tras año. Un borde de pasto Napier o Brachiaria alrededor de la parcela es la «atracción»: las polillas ponen sus huevos en él en lugar de en el maíz. Además, el Desmodium fija nitrógeno y es buen forraje, y el pasto también alimenta al ganado.
 
