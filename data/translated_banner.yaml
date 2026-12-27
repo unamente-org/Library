@@ -53,8 +53,8 @@ hi:
   checked_anon: "एक व्यक्ति जो यह भाषा अच्छी तरह बोलता है"
   safety_note: "सुरक्षा का यह निर्देश अंग्रेज़ी में है। यहाँ एक गलत शब्द से किसी को चोट लग सकती है और अभी तक किसी व्यक्ति ने इसके अनुवाद की जाँच नहीं की है। अगर आप अंग्रेज़ी अच्छी तरह नहीं पढ़ पाते हैं, तो कृपया किसी ऐसे व्यक्ति से इसे अपने साथ पढ़ने को कहें जो अंग्रेज़ी अच्छी तरह पढ़ सकता हो।"
   safety_checked: "सुरक्षा के इस निर्देश का अनुवाद किया गया और फिर {name} ने {date} को इसकी जाँच की। नीचे अंग्रेज़ी में मूल निर्देश दिया गया है ताकि आप दोनों की तुलना कर सकें।"
-# Spanish: only the safety note so far (Pip's Doc 1rcwFb7j…, Verus PASS as a translation 16:57 under handoffs/2026-12-26_0855_…batch-4…). PREVIEW ONLY until Daniela reads it.
+# Spanish: safety note (Pip's Doc 1rcwFb7j…, Verus PASS as a translation 16:57 under handoffs/2026-12-26_0855_…batch-4…) and build note (Pip's Doc 1iEmlrV8…, Verus PASS 20:55 under handoffs/2026-12-26_1256). Daniela approved both as written on 27 December 2026 (handoffs/2026-12-27_0858).
 # No heading here, so Spanish pages keep their present label (translation-notice.html shows the banner only when a language has a heading).
 es:
   safety_note: "Esta instrucción de seguridad está en inglés. Una palabra equivocada aquí podría hacerle daño a alguien, y ninguna persona ha comprobado todavía una traducción de esta instrucción. Si no lee bien en inglés, por favor, pídale a alguien que sí lo lea bien que lea la instrucción con usted."
-  build_note: "Esta parte de la página sigue en inglés porque ninguna persona ha comprobado todavía una traducción de esta parte. Si no lee bien en inglés, por favor, pídale a alguien que sí lo lea bien que lea la instrucción con usted."   # Pip's Doc 1iEmlrV8… (Spanish pair, space restored 19:18), Verus PASS as a translation 20:55 under handoffs/2026-12-26_1256. PREVIEW ONLY: waits for Daniela's read
+  build_note: "Esta parte de la página sigue en inglés porque ninguna persona ha comprobado todavía una traducción de esta parte. Si no lee bien en inglés, por favor, pídale a alguien que sí lo lea bien que lea la instrucción con usted."
