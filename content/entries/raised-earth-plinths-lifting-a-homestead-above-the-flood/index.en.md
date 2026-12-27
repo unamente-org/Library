@@ -63,7 +63,7 @@ In short, the guide's order of work is:
 - Soil, a great deal of it, and somewhere to dig it. On the chars, *Down To Earth* reports, it is taken from nearby land.
 - Tools for digging and carrying earth, and a hammer for ramming it hard.
 - Grass and tree seedlings for the slopes.
-- The dry season. The work is done between about November and April.
+- The dry season.
 
 **The work.** Raising a plinth is heavy hand work: digging and carrying a great deal of earth. The guide gives about "50 man-days to complete the raised mound for each 40 m2 area", in its mainland setting. We found no count for the chars. *Down To Earth* reports that labor is the main thing needed, and that families' own share had risen to 10% of the cost, mostly as labor.
 
