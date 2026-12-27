@@ -15,7 +15,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-12-25"
+live_updated_on: "2026-12-26"
 source_page: "https://www.unamente.org/library/improved-wood-cookstove-less-wood-less-smoke-built-locally"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1795283107542-GR1BGDKLJAUW8AT6C1ZB/IMPROVED_WOOD_COOKSTOVE_2026-11-19.jpg"
 place:
@@ -27,13 +27,17 @@ sources: []   # the entry's Sources line is in the body, copied unchanged
 translation:
   from_revision: bb82e85
   status: unchecked
+build_checked:
+  by: Verus
+  on: "2026-12-26"
+  from_hash: "db761cbe"   # Verus PASS 2026-12-26 20:55 under handoffs/2026-12-26_1256 (1 build block, Pip's Doc 1AHPLXpr…); English index.en.md on main
 ---
 Cerca de três bilhões de pessoas ainda cozinham em fogo aberto, respiram a fumaça e passam horas juntando lenha. Um fogão melhorado do tipo “rocket” concentra o calor de um fogo pequeno, muito quente e bem isolado na panela. Assim, consome menos lenha e, quando tem chaminé, leva a fumaça para fora da cozinha.
 
 **Resumo.** Origem: princípios de combustão “rocket” do Aprovecho Research Center (Estados Unidos), aplicados a modelos regionais como o Patsari no México e o Justa na América Central. Maturidade: usado em larga escala. Esforço: materiais locais, mão de obra qualificada para construir e trabalho diário para preparar a lenha. Licença: aberta.
 
-{{< build lang="en" >}}
-**How it works.** The core ideas (set out by Larry Winiarski at Aprovecho): insulate tightly around the fire with lightweight material; put a short internal chimney right above the flames so the gases burn more completely; feed the sticks in a few at a time; keep a strong draft; and size the gap around the pot so the hot gases scrub heat into it. Build it to a full illustrated guide, not to this summary.
+{{< build >}}
+**Como funciona.** Os princípios básicos, descritos por Larry Winiarski no Aprovecho, são os seguintes. Isole bem ao redor do fogo com material leve, sem deixar folgas no isolamento. Coloque uma chaminé interna curta logo acima das chamas para que os gases queimem de forma mais completa. Introduza os gravetos aos poucos, alguns de cada vez. Mantenha uma tiragem forte e dimensione o espaço ao redor da panela para que os gases quentes passem rente a ela e lhe transfiram calor. Para construir o fogão, siga um guia ilustrado completo, não este resumo.
 {{< /build >}}
 
 {{< safety >}}
