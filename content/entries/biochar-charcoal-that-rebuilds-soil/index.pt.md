@@ -22,7 +22,11 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-15"
+live_updated_on: "2026-12-27"
+build_checked:
+  by: Verus
+  on: "2026-12-26"
+  from_hash: "4f100354"   # Verus PASS 2026-12-26 20:55 under handoffs/2026-12-26_1256 (1 build block, Pip's Doc 15x7CzC1…); English index.en.md on main
 ---
 Transformar resíduos vegetais em carvão e incorporá-lo ao solo é uma ideia antiga, com resultados que variam de acordo com o solo.
 
@@ -48,10 +52,10 @@ Séculos antes de existir a palavra “biocarvão”, os povos indígenas da Ama
 
 Solos degradados, ácidos e pobres em nutrientes são comuns nos trópicos. Eles retêm pouca água, rendem colheitas pequenas e muitos agricultores não podem comprar insumos regularmente. Ao mesmo tempo, queimar restos de colheita a céu aberto desperdiça material e polui o ar. O biocarvão aproveita esses resíduos e os transforma em um condicionador de solo duradouro, com maior benefício onde o solo é mais pobre.
 
-{{< build lang="en" >}}
-**What you need.** Dry plant biomass — crop residues, wood offcuts, husks, prunings. A way to char it with limited air: a simple pit or trench, a metal-drum kiln, a flame-cap (“Kon-Tiki”) kiln, or a top-lit up-draft (TLUD) stove that also gives usable heat. Water to quench it, and a way to crush it and mix it with compost or manure before use — biochar is a sponge, not a fertiliser, and works best “charged” with nutrients first. The biomass is often free, but producing biochar is real work — gathering and drying biomass, tending the burn, quenching, crushing, and mixing.
+{{< build >}}
+**Do que você precisa.** Biomassa vegetal seca — resíduos de colheita, aparas de madeira, cascas e restos de poda. Uma forma de carbonizá-la com entrada limitada de ar — uma cova ou vala simples, um forno feito de tambor metálico, um forno com cortina de chamas (“Kon-Tiki”) ou um fogão de tiragem ascendente com ignição por cima (TLUD), que também fornece calor aproveitável. Água para apagar o carvão e uma forma de triturá-lo e misturá-lo com composto orgânico ou esterco antes de usar — o biocarvão é uma esponja, não um fertilizante, e funciona melhor quando é “carregado” com nutrientes antes do uso. Muitas vezes a biomassa é gratuita, mas produzir biocarvão dá bastante trabalho — reunir e secar a biomassa, cuidar da queima, apagar o carvão, triturá-lo e misturá-lo.
 
-**How to build and use it.** Follow an established method for safe, clean production (the International Biochar Initiative, the Ithaka Institute’s flame-cap / Kon-Tiki method, and FAO materials). In outline: dry the biomass; char it in a low-oxygen kiln, pit, flame-cap kiln or TLUD stove until it is blackened char, not grey ash; quench it with water to stop it burning to ash; crush it and mix it with compost or manure to “charge” it; then work it modestly into the soil — more is not better.
+**Como construir e usar.** Siga um método estabelecido para uma produção segura e limpa (veja a International Biochar Initiative, o método de cortina de chamas / Kon-Tiki do Ithaka Institute e os materiais da FAO). Em linhas gerais, seque a biomassa. Carbonize-a em um forno com pouco oxigênio, numa cova, num forno com cortina de chamas ou num fogão TLUD até obter carvão preto, não cinza acinzentada. Apague o carvão com água para que não continue queimando até virar cinza. Triture-o e misture-o com composto orgânico ou esterco para “carregá-lo”. Depois, incorpore-o ao solo em pequenas quantidades — usar mais não dá resultados melhores.
 {{< /build >}}
 
 {{< safety >}}

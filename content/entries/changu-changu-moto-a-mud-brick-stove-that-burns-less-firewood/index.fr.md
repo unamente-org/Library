@@ -22,11 +22,11 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-26"
+live_updated_on: "2026-12-27"
 build_checked:
   by: Verus
   on: "2026-12-26"
-  from_hash: "db4b8053"   # Verus PASS 2026-12-26 16:57 under handoffs/2026-12-26_1256 (build blocks 1 and 3, Pip's Doc 1KLctu_a…, modified 15:16 Pacific; block 2 held: its cross-reference heading differs from this page's); English index.en.md on main
+  from_hash: "db4b8053"   # Verus PASS 2026-12-26 16:57 (blocks 1 and 3) and 20:55 (block 2, pointer phrase) under handoffs/2026-12-26_1256 (Pip's Doc 1KLctu_a…, all 3 blocks); English index.en.md on main, unchanged since 16:57
 ---
 **Texte de remplacement.** Un foyer en terre enduit de boue est construit contre un mur. Un petit feu de bois brûle dans l’une des deux ouvertures en arc. Deux marmites métalliques reposent dans des anneaux sur le foyer. L’une dégage de la vapeur. Un fagot de bois se trouve au sol à côté du foyer.
 
@@ -59,10 +59,8 @@ Le feu brûle dans une petite chambre en briques de terre. La chaleur atteint de
 - Un emplacement dans la cuisine, sous un toit.
 {{< /build >}}
 
-{{< build lang="en" >}}
-
-**The work.** The bricks have to be made and dried before anything else. Ripple Africa's page says the stove "takes just one hour to make"; it does not say whether that includes making the bricks, and the guide gives no time. The mud then needs two to three days to dry before the stove is used. Nobody has measured how long making the bricks takes. After that, the stove needs regular upkeep (see What keeps it running).
-
+{{< build >}}
+**Le travail nécessaire.** Il faut d’abord fabriquer les briques et les faire sécher. Selon la page de Ripple Africa, « il suffit d’une heure pour fabriquer le foyer ». La page ne précise pas si cela comprend la fabrication des briques et le guide ne donne aucune durée. La terre humide doit ensuite sécher deux à trois jours avant qu’on utilise le foyer. Personne n’a mesuré le temps nécessaire à la fabrication des briques. Par la suite, le foyer demande un entretien régulier (voir « Ce qui permet de continuer à l’utiliser »).
 {{< /build >}}
 
 ### Comment le construire
