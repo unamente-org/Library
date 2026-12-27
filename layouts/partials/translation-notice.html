@@ -10,8 +10,8 @@
   {{ if eq $t.status "checked" }}
     {{ with $en }}{{ $h := substr (md5 .RawContent) 0 8 }}{{ if eq $t.from_hash $h }}{{ $checked = true }}{{ else }}{{ warnf "Translation %q (%s) was checked against an older English text: it shows as unchecked until someone looks again (English hash now %s)." $.File.Path $.Language.Lang $h }}{{ end }}{{ else }}{{ $checked = true }}{{ end }}
   {{ end }}
-  {{ $b := index hugo.Data.translated_banner .Language.Lang }}
-  {{ if $b }}
+  {{ $b := index hugo.Data.translated_banner .Language.Lang }}{{ $hasBanner := false }}{{ with $b }}{{ with .heading }}{{ $hasBanner = true }}{{ end }}{{ end }}
+  {{ if $hasBanner }}
     {{- /* The banner from Alba's 28b: the page's language first, the English beneath, always shown. */ -}}
     {{ $E := hugo.Data.translated_banner.en }}
     {{ $name := "" }}{{ $nameE := "" }}{{ $date := "" }}

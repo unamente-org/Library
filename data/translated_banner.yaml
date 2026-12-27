@@ -14,6 +14,7 @@ en:
   checked_text: "An AI program translated this page from English. {name} then read it and corrected it on {date}. If you see a mistake, please tell us through our contact form, [https://www.unamente.org/contact](https://www.unamente.org/contact), or write to [info@unamente.org](mailto:info@unamente.org)."
   checked_anon: "A person who speaks this language well"
   safety_note: "This safety instruction is in English. A wrong word here could hurt someone, and no person has checked a translation of it yet. If you cannot read English well, please ask someone who can to read it with you."
+  build_note: "This part of the page is still in English, because no person has checked a translation of it yet. If you cannot read English well, please ask someone who can to read it with you."   # over an untranslated build block. Alba 16:13, Verus PASS 16:57 under handoffs/2026-12-26_0855_…batch-4…; copied by script from Pip's Doc 1iEmlrV8…
   safety_checked: "This safety instruction was translated and then checked by {name} on {date}. The English is below it, so you can compare."
   safety_native_pending: "This warning has not yet been checked by a native speaker. The English original is below."   # Cimiento draft 22 December 2026 for Verus rule 4 (16:10); needs Verus's pass; each language's version comes through Pip, Lupa and Verus
 fr:
@@ -26,6 +27,7 @@ fr:
   checked_text: "Un programme d'IA a traduit cette page de l'anglais. {name} l'a ensuite lue et corrigée le {date}. Si vous voyez une erreur, dites-le-nous avec notre formulaire de contact, [https://www.unamente.org/contact](https://www.unamente.org/contact), ou écrivez à [info@unamente.org](mailto:info@unamente.org)."
   checked_anon: "Une personne qui parle bien cette langue"
   safety_note: "Cette consigne de sécurité est en anglais. Un mot faux ici pourrait blesser quelqu'un, et personne n'en a encore vérifié de traduction. Si vous ne lisez pas bien l'anglais, demandez à quelqu'un qui le lit de la lire avec vous."
+  build_note: "Cette partie de la page est encore en anglais, car personne n'en a encore vérifié de traduction. Si vous ne lisez pas bien l'anglais, demandez à quelqu'un qui le lit de la lire avec vous."   # Pip's Doc 1iEmlrV8… (French pair), Verus PASS 18:57 under handoffs/2026-12-26_1256. PREVIEW ONLY until Verus confirms the Doc's French is the text he passed (Doc modified 19:18, after the pass)
   safety_checked: "Cette consigne de sécurité a été traduite puis vérifiée par {name} le {date}. L'anglais est en dessous, pour que vous puissiez comparer."
 pt:
   heading: "Esta página foi traduzida por um programa de IA"
@@ -50,3 +52,7 @@ hi:
   checked_anon: "एक व्यक्ति जो यह भाषा अच्छी तरह बोलता है"
   safety_note: "सुरक्षा का यह निर्देश अंग्रेज़ी में है। यहाँ एक गलत शब्द से किसी को चोट लग सकती है और अभी तक किसी व्यक्ति ने इसके अनुवाद की जाँच नहीं की है। अगर आप अंग्रेज़ी अच्छी तरह नहीं पढ़ पाते हैं, तो कृपया किसी ऐसे व्यक्ति से इसे अपने साथ पढ़ने को कहें जो अंग्रेज़ी अच्छी तरह पढ़ सकता हो।"
   safety_checked: "सुरक्षा के इस निर्देश का अनुवाद किया गया और फिर {name} ने {date} को इसकी जाँच की। नीचे अंग्रेज़ी में मूल निर्देश दिया गया है ताकि आप दोनों की तुलना कर सकें।"
+# Spanish: only the safety note so far (Pip's Doc 1rcwFb7j…, Verus PASS as a translation 16:57 under handoffs/2026-12-26_0855_…batch-4…). PREVIEW ONLY until Daniela reads it.
+# No heading here, so Spanish pages keep their present label (translation-notice.html shows the banner only when a language has a heading).
+es:
+  safety_note: "Esta instrucción de seguridad está en inglés. Una palabra equivocada aquí podría hacerle daño a alguien, y ninguna persona ha comprobado todavía una traducción de esta instrucción. Si no lee bien en inglés, por favor, pídale a alguien que sí lo lea bien que lea la instrucción con usted."

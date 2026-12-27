@@ -42,8 +42,8 @@
 {{- $b := index hugo.Data.translated_banner $p.Language.Lang -}}
 {{- $en := index hugo.Data.translated_banner "en" -}}
 <div class="safety-box build-box-en">
-<p class="safety-note">{{ with $b }}{{ .safety_note }}{{ end }}</p>
-<p class="safety-note safety-note-en" lang="en">{{ $en.safety_note }}</p>
+<p class="safety-note">{{ $useB := false }}{{ with $b }}{{ with .build_note }}{{ $useB = true }}{{ end }}{{ cond $useB .build_note .safety_note }}{{ end }}</p>
+<p class="safety-note safety-note-en" lang="en">{{ cond $useB $en.build_note $en.safety_note }}</p>
 <div class="safety-text" lang="en">
 {{ $html }}
 </div>
