@@ -19,7 +19,7 @@ safety_figures: true
 entry_date: "2026-11-27"
 documented_by: "UnaMente"
 published_on: "2026-11-27"
-live_updated_on: "2026-12-24"
+live_updated_on: "2026-12-26"
 place:
   country: "Kenya"
   region: "Machakos and East Africa"
@@ -29,6 +29,10 @@ sources: []   # the entry's Sources list is in the body
 translation:
   from_revision: "e8110fe"
   status: unchecked
+build_checked:
+  by: Verus
+  on: "2026-12-26"
+  from_hash: "60aa64e1"   # Verus PASS 2026-12-26 16:57 under handoffs/2026-12-26_1256 (all 4 build blocks, Pip's Doc 16A1tZl2…, modified 15:17 Pacific); English index.en.md on main
 ---
 **Catégorie :** Sol et alimentation · **Origine :** Kenya · **Stade de développement :** Diffusion à grande échelle · **Niveau de confiance :** Modéré · **Licence :** Guides de construction gratuits (WOCAT, CC BY-NC-SA 4.0 ; FAO) · **Date de la fiche :** 27 novembre 2026 · **Fiche rédigée par :** UnaMente
 
@@ -46,28 +50,28 @@ Dans un champ en pente, l’eau de pluie dévale la pente en emportant la couche
 
 ### Comment ça marche
 
-{{< build lang="en" >}}
-Three free guides give the method: the WOCAT record for Kenya, FAO's guide to land management in practice, and a Kiswahili poster from the organization Justdiggit with six steps. In outline:
+{{< build >}}
+Trois guides gratuits décrivent la méthode, la fiche WOCAT sur le Kenya, le guide pratique de gestion des terres de la FAO et une affiche en kiswahili de l’organisation Justdiggit qui présente six étapes. En voici les grandes lignes.
 
-- **Watch where the water runs** on your field (the poster's first step, *angalia*).
-- **Mark the contour lines** with a measuring tool before you dig (*pima*).
-- **Space them by the slope.** FAO gives 9 to 20 m between ditches and the Kiswahili poster 10 to 20 m, depending on the slope. FAO's example: on a 15% slope with moderately deep soil, about 12 m apart.
-- **Dig the ditch and throw the soil uphill** to form the bank (*chimba*). The WOCAT record and the Kiswahili poster both give a ditch 60 cm deep and 60 cm wide. The record gives a bank 40 cm high and 50 cm to 1 m wide at the base, leveled and packed firm. The poster adds a block 1 m long left undug every 10 m.
-- **Leave a small ledge** of 15 to 30 cm between the ditch and the bank, so the soil does not slide back in (FAO).
-- **Plant grass on the bank** to hold it (*imarisha*). The WOCAT record names Napier grass, or makarikari grass in drier zones, so the bank also feeds animals. Fruit or other useful trees can go just above the bank, or bananas and pawpaws in the ditch in drier areas, where the runoff collects.
-- **Lay out in the dry season, plant the grass when the rains begin** (WOCAT).
+- **Observez où l’eau s’écoule** dans votre champ (première étape de l’affiche, *angalia*).
+- **Tracez les courbes de niveau** à l’aide d’un instrument de mesure avant de creuser (*pima*).
+- **Adaptez l’espacement à la pente.** Selon la pente, la FAO indique un espacement de 9 à 20 m entre les fossés et l’affiche en kiswahili de 10 à 20 m. Dans l’exemple de la FAO, sur une pente de 15 % avec un sol moyennement profond, les fossés sont espacés d’environ 12 m.
+- **Creusez le fossé et rejetez la terre vers l’amont** pour former le talus (*chimba*). La fiche WOCAT et l’affiche en kiswahili indiquent toutes deux un fossé de 60 cm de profondeur et de 60 cm de largeur. La fiche indique un talus de 40 cm de hauteur et de 50 cm à 1 m de largeur à la base, nivelé et bien tassé. L’affiche ajoute qu’il faut laisser une section de 1 m de long sans la creuser tous les 10 m.
+- **Laissez une petite banquette** de 15 à 30 cm entre le fossé et le talus pour que la terre ne glisse pas dans le fossé (FAO).
+- **Plantez de l’herbe sur le talus** pour le stabiliser (*imarisha*). La fiche WOCAT cite l’herbe de Napier ou, dans les zones plus sèches, l’herbe makarikari. Le talus fournit ainsi aussi du fourrage. On peut planter des arbres fruitiers ou d’autres arbres utiles juste en amont du talus ou, dans les zones plus sèches, des bananiers et des papayers dans le fossé, là où se rassemble l’eau de ruissellement.
+- **Faites le tracé pendant la saison sèche et plantez l’herbe au début des pluies** (WOCAT).
 
-Build it from the guides, not from this summary. They are linked below.
+Pour aménager les terrasses, suivez les guides. Ce résumé ne suffit pas. Les liens figurent ci-dessous.
 {{< /build >}}
 
 ### Ce qu’il faut
 
-{{< build lang="en" >}}
-- A hoe and a shovel, and a measuring tool to find the contour.
-- Grass cuttings or other plants with strong roots for the banks.
-- **People.** The poster's third step is "find people to help you dig" (*tafuta nguvu kazi*). The poster suggests a group that digs each member's field in turn. In Kenya the terraces were often built by self-help groups (FAO).
+{{< build >}}
+- Une houe, une pelle et un instrument de mesure pour repérer les courbes de niveau.
+- Des boutures de graminées ou d’autres plantes à racines robustes pour les talus.
+- **De la main-d’œuvre.** La troisième étape de l’affiche est de « trouver des personnes pour vous aider à creuser » (*tafuta nguvu kazi*). L’affiche propose de former un groupe qui creuse à tour de rôle dans le champ de chaque membre. Au Kenya, les terrasses ont souvent été aménagées par des groupes d’entraide (FAO).
 
-**The work.** This is heavy hand digging, done in the dry season. In the Kenya records (WOCAT and FAO), building the terraces took about **ninety (90) person-days per hectare** on a typical 15% slope, and more on steeper hillsides, where the ditches are closer together. Keeping them up took about **ten (10) person-days per hectare a year**. The farmers bore the whole cost. The guides suggest spreading the building over several years and working in groups.
+**Le travail nécessaire.** Creuser à la main est un travail pénible qui se fait pendant la saison sèche. Selon les données du Kenya (WOCAT et FAO), l’aménagement des terrasses a demandé environ **quatre-vingt-dix (90) journées-personnes par hectare** sur une pente typique de 15 %, et davantage sur les versants plus raides, où les fossés sont plus rapprochés. L’entretien a demandé environ **dix (10) journées-personnes par hectare et par an**. Les agriculteurs ont assumé la totalité du coût. Les guides suggèrent d’étaler les travaux sur plusieurs années et de travailler en groupe.
 {{< /build >}}
 
 ### Ce qu’on peut en attendre et ce qu’on ne peut pas en attendre
@@ -80,26 +84,26 @@ Build it from the guides, not from this summary. They are linked below.
 
 ### Quand la méthode ne fonctionne pas
 
-{{< build lang="en" >}}
-**Where something simpler would do.** The WOCAT record says to build fanya juu only where it is really needed, where mulching, contour plowing or grass strips are not enough to hold the runoff. The bank takes land out of crops, and it makes walking and carrying loads across the field more awkward.
+{{< build >}}
+**Là où une méthode plus simple suffirait.** La fiche WOCAT indique de n’aménager des terrasses fanya juu que là où elles sont vraiment nécessaires, quand le paillage, le labour suivant les courbes de niveau ou les bandes enherbées ne suffisent pas à retenir l’eau de ruissellement. Le talus réduit la surface cultivable et complique les déplacements à pied et le transport de charges à travers le champ.
 
-**On stony soils,** where the ditch cannot be dug (FAO).
+**Sur les sols pierreux**, là où il est impossible de creuser le fossé (FAO).
 
-**In very dry areas,** unless the terraces are built to harvest water. FAO says fanya juu is not suited to dry areas otherwise.
+**Dans les zones très sèches**, sauf si les terrasses sont conçues pour recueillir l’eau. Selon la FAO, dans les autres cas, la technique fanya juu ne convient pas aux zones sèches.
 
-**If the layout or the bank is poor.** Badly laid out or loosely packed banks break in heavy rain and can cause more erosion. Accurate contour marking and well packed banks are the fix.
+**Si le tracé ou le talus est mal réalisé.** Les talus mal tracés ou insuffisamment tassés se rompent sous les fortes pluies et peuvent aggraver l’érosion. Pour y remédier, il faut tracer précisément les courbes de niveau et bien tasser les talus.
 
-**If the bank is left bare.** Unplanted banks wash away.
+**Si le talus reste nu.** L’eau emporte les talus sans végétation.
 
-**Where water pools.** Water can collect above the bank and waterlog the crop (FAO).
+**Là où l’eau s’accumule.** L’eau peut s’accumuler en amont du talus et engorger le sol au pied des cultures (FAO).
 
-**Where the grass competes with the crop.** Grass on the bank can shade or crowd the crop beside it unless it is cut back regularly.
+**Quand l’herbe concurrence la culture.** Si on ne la coupe pas régulièrement, l’herbe du talus peut faire de l’ombre à la culture voisine ou l’envahir.
 {{< /build >}}
 
 ### Ce qui permet de continuer à l’utiliser
 
-{{< build lang="en" >}}
-The upkeep is every year: build the bank up from below, dig out the soil that washed into the ditch and throw it uphill (the Kiswahili poster says *kila mwaka*, each year; the WOCAT record says after heavy rain), repair breaks, and trim the grass to keep it dense. In the Kenya records that is about ten person-days per hectare a year, by the farmer, with hand tools; no outside skill or parts are needed. The WOCAT record's compiler estimates that about 150 000 households across 3 000 km² use the terraces, that about 70% took them up with no outside material support, and that they are spreading on their own, especially through women's groups. Those are estimates of spread from 1995 field work, not a count of terraces still kept up. Nobody we read has measured what share of terraces built under the national program are still maintained today. Still in use, years later: not measured.
+{{< build >}}
+L’entretien se fait chaque année. Rehaussez le talus par le bas, retirez la terre entraînée dans le fossé et rejetez-la vers l’amont (l’affiche en kiswahili dit *kila mwaka*, chaque année, et la fiche WOCAT indique de le faire après les fortes pluies). Réparez les brèches et coupez l’herbe pour qu’elle reste dense. Selon les données du Kenya, cela représente environ dix journées-personnes par hectare et par an. L’agriculteur effectue ce travail avec des outils à main, sans avoir besoin de compétences extérieures ni de pièces. La personne qui a rédigé la fiche WOCAT estime qu’environ 150 000 ménages utilisent les terrasses sur une superficie de 3 000 km², qu’environ 70 % les ont adoptées sans aide matérielle extérieure et que la pratique se diffuse spontanément, surtout par l’intermédiaire de groupes de femmes. Ces estimations de la diffusion proviennent de travaux de terrain menés en 1995. Elles ne constituent pas un décompte des terrasses encore entretenues. Aucun des auteurs que nous avons lus n’a mesuré la proportion des terrasses aménagées dans le cadre du programme national qui sont encore entretenues aujourd’hui. Le maintien de la pratique des années plus tard n’a pas été mesuré.
 {{< /build >}}
 
 ### Où la méthode a été utilisée

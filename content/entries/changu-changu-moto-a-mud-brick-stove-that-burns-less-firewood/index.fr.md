@@ -22,7 +22,11 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-20"
+live_updated_on: "2026-12-26"
+build_checked:
+  by: Verus
+  on: "2026-12-26"
+  from_hash: "db4b8053"   # Verus PASS 2026-12-26 16:57 under handoffs/2026-12-26_1256 (build blocks 1 and 3, Pip's Doc 1KLctu_a…, modified 15:16 Pacific; block 2 held: its cross-reference heading differs from this page's); English index.en.md on main
 ---
 **Texte de remplacement.** Un foyer en terre enduit de boue est construit contre un mur. Un petit feu de bois brûle dans l’une des deux ouvertures en arc. Deux marmites métalliques reposent dans des anneaux sur le foyer. L’une dégage de la vapeur. Un fagot de bois se trouve au sol à côté du foyer.
 
@@ -48,13 +52,11 @@ Le feu brûle dans une petite chambre en briques de terre. La chaleur atteint de
 
 ### Ce qu’il faut
 
-{{< build lang="en" >}}
-
-- 26 small bricks, burnt or unburnt. The guide says to make 30, and gives the ideal size as 22.5 × 11 × 6.5 cm.
-- Mortar: 7.5 liters of clay soil and 7.5 liters of sandy soil, mixed with about 5 liters of water.
-- A 20-liter bucket, a 5-liter cooking pot, a hoe and a trowel.
-- A place in the kitchen, under a roof.
-
+{{< build >}}
+- 26 petites briques, cuites ou crues. Le guide indique d’en fabriquer 30 et donne comme dimensions idéales 22,5 × 11 × 6,5 cm.
+- Mortier composé de 7,5 litres de terre argileuse et de 7,5 litres de terre sableuse, mélangés à environ 5 litres d’eau.
+- Un seau de 20 litres, une marmite de 5 litres, une houe et une truelle.
+- Un emplacement dans la cuisine, sous un toit.
 {{< /build >}}
 
 {{< build lang="en" >}}
@@ -97,10 +99,8 @@ Nothing here has been measured. These limits come from the design, not from evid
 
 ### Ce qui permet de continuer à l’utiliser
 
-{{< build lang="en" >}}
-
-**Regular upkeep is part of the deal.** The guide says to re-plaster mud onto the outside and remake the pot rests every two to four weeks. That is the household's own time, mud and water, between 13 and 26 times a year by our arithmetic. Nobody has measured how long each time takes.
-
+{{< build >}}
+**Il faut prévoir un entretien régulier.** Le guide indique de refaire l’enduit de terre à l’extérieur et de remodeler les supports de la marmite toutes les deux à quatre semaines. Le ménage y consacre son propre temps, sa terre et son eau, entre 13 et 26 fois par an selon nos calculs. Personne n’a mesuré le temps que prend chaque intervention.
 {{< /build >}}
 
 **Réparations.** Entre deux entretiens, Ripple Africa indique que les ménages « peuvent facilement réparer le foyer lorsqu’il est endommagé ». Les familles apprennent à l’entretenir, à le réparer et même à le remplacer. Il n’y a pas de pièces à acheter.
