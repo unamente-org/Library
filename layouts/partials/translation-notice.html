@@ -10,6 +10,14 @@
   {{ if eq $t.status "checked" }}
     {{ with $en }}{{ $h := substr (md5 .RawContent) 0 8 }}{{ if eq $t.from_hash $h }}{{ $checked = true }}{{ else }}{{ warnf "Translation %q (%s) was checked against an older English text: it shows as unchecked until someone looks again (English hash now %s)." $.File.Path $.Language.Lang $h }}{{ end }}{{ else }}{{ $checked = true }}{{ end }}
   {{ end }}
+  {{- /* 27 December 2026 (Verus, handoffs/2026-12-27_0914; label approved by Daniela 09:27): "native_read" = a native reader
+       (Daniela, for Spanish) has read the whole page. It prints only the approved label and two links; nothing else.
+       It never falls back to "unchecked" by itself: if the English changes after the read, the build warns (as for "checked").
+       Safety rules are unchanged: the publish guards treat it like an unchecked page (boxes and Sources line as usual). */ -}}
+  {{ if eq $t.status "native_read" }}
+    {{ with $en }}{{ $h := substr (md5 .RawContent) 0 8 }}{{ if ne $t.from_hash $h }}{{ warnf "Translation %q (%s) was read by a native reader against an older English text: the label stays, but tell Verus (English hash now %s)." $.File.Path $.Language.Lang $h }}{{ end }}{{ end }}
+  <p class="translation-notice"><strong>{{ T "tn_native_read" }}</strong> <a href="https://www.unamente.org/how-we-use-ai">{{ T "tn_how_ai" }}</a>{{ with $en }} · <a href="{{ .RelPermalink }}" hreflang="en">{{ T "tn_original" }}</a>{{ end }}</p>
+  {{ else }}
   {{ $b := index hugo.Data.translated_banner .Language.Lang }}{{ $hasBanner := false }}{{ with $b }}{{ with .heading }}{{ $hasBanner = true }}{{ end }}{{ end }}
   {{ if $hasBanner }}
     {{- /* The banner from Alba's 28b: the page's language first, the English beneath, always shown. */ -}}
@@ -38,5 +46,6 @@
     {{ with $t.from_revision }}{{ T "tn_made_from" }} {{ . }}.{{ end }}
     {{ with $en }}<a href="{{ .RelPermalink }}" hreflang="en">{{ T "tn_original" }}</a>.{{ end }}
   </p>
+  {{ end }}
   {{ end }}
 {{ end }}

@@ -82,6 +82,9 @@ tn_unchecked: "Traducción automática, sin revisar."
 tn_unchecked_text: "Ninguna persona ha comparado aún esta página con el original en inglés."
 tn_made_from: "Hecha a partir de la revisión del original en inglés"
 tn_original: "Leer el original en inglés"
+# Etiqueta para páginas que Daniela ha leído (aprobada por Daniela el 27 diciembre 2026, 09:27; handoffs/2026-12-27_0914). Sin nombre ni fecha.
+tn_native_read: "Traducción hecha por una IA y revisada por una persona de habla hispana."
+tn_how_ai: "Cómo usamos la IA"
 # Valores de las etiquetas, tal como se muestran (la clave es el valor en inglés).
 v_Strong: "Sólida"
 v_Moderate: "Moderada"
