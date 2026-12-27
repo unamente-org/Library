@@ -24,7 +24,8 @@ sources_choice_note: "Untick to save paper. Each entry then prints one line with
 manuals_screen_note: "**The build manuals are not in this book.** They belong to the people who wrote them. You can open and print each one from [Manuals to print](/print/manuals/); they are also listed at the back of the book."
 manuals_cover_line: "The build manuals that the entries link to are not printed here. They are listed at the back, with a QR code for each."
 manuals_heading: "Manuals and guides"
-manuals_back_line: "These manuals belong to the people and organizations who wrote them, so they are not copied here. Scan a code with a phone, or type the address, to open and print each one from its publisher."
-manuals_intro: "These are the build manuals and guides that library entries link to. They belong to the people and organizations who wrote them, so UnaMente links to them instead of copying them. Press **Open to print** to open each one from its publisher, then print it from there."
+manuals_back_line: "These manuals belong to the people and organizations who wrote them, so they are not copied here. Scan a code with a phone, or type the address, to open and print each one from its publisher, or from an archived copy where the original is gone. Read the library entry before you build: some manuals leave out dangers that the entry warns about."
+manuals_intro: "These are the build manuals and guides that library entries link to. They belong to the people and organizations who wrote them, so UnaMente links to them instead of copying them. Press **Open to print** to open each one from its publisher, or from an archived copy where the original is gone, then print it from there. Read the library entry before you build: some manuals leave out dangers that the entry warns about."
 manuals_open: "Open to print"
 manuals_archived: "archived copy"
+manuals_language: "in"   # draft (Cimiento): prints "in Spanish" after a manual that is not in English (Verus, 27 December 11:28)

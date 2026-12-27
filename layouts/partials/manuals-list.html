@@ -18,7 +18,7 @@
       <li class="manual">
         {{- with images.QR $open (dict "targetDir" "qr" "scale" 2 "level" "medium") }}<img class="manual-qr" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="QR code for this manual">{{ end }}
         <div class="manual-text">
-          <em>{{ .title }}</em>
+          <em>{{ .title }}</em>{{ with .language }} <span class="manual-lang">({{ $.P.manuals_language }} {{ . }})</span>{{ end }}
           <p class="manual-links"><a class="manual-open" href="{{ $open }}" target="_blank" rel="noopener">{{ $.P.manuals_open }}</a>{{ if and .url .archived }} · <a href="{{ .archived }}" target="_blank" rel="noopener">{{ $.P.manuals_archived }}</a>{{ end }}</p>
           <p class="manual-url print-url">{{ $open }}</p>
         </div>
