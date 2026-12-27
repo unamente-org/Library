@@ -23,7 +23,11 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-25"
+live_updated_on: "2026-12-26"
+build_checked:
+  by: Verus
+  on: "2026-12-26"
+  from_hash: "506d3504"   # Verus PASS 2026-12-26 14:56 under handoffs/2026-12-26_1256 (all 5 build blocks, Pip's Doc 1IJqk0m0…, modified 13:16 Pacific); English index.en.md on main
 ---
 **Catégorie :** Sol et alimentation · **Origine :** région de Tahoua, Niger, aujourd’hui pratiquée dans tout le Sahel · **Déploiement :** à grande échelle · **Niveau de confiance :** Modérée · **Licence :** guides de construction gratuits sur WOCAT (CC BY-NC-SA 4.0) · **Date de la fiche :** 5 décembre 2026 · **Documentation :** UnaMente
 
@@ -39,37 +43,37 @@ Sur un sol encroûté, très peu d’eau de pluie s’infiltre. Les cultures éc
 
 ### Comment cela fonctionne
 
-{{< build lang="en" >}}
-Two free build guides on WOCAT, the global database of land management practices, give the method. The sizes vary by program:
-- **Lay out the line of the slope first.** Mark the contour, then lay out the half-moons in staggered rows, so water that passes one basin is caught by the next.
-- **Draw each half circle with a rope.** One guide uses a 2 m "compass": a rope pinned at the center and swung around. That gives a basin 4 m across.
-- **Dig shallow.** The guides give a depth of 15 to 20 cm, or 15 to 25 cm.
-- **Pile the soil on the downhill curve** as a bank with a flattened top.
-- **Add manure or compost inside the basin.** One guide gives about one metric ton a hectare a year for crops. The trial below used much more.
-- **Dig in the dry season, before the rains.** On one Niger grazing site they were dug in June and sown with grass seed in July.
+{{< build >}}
+Deux guides pratiques gratuits disponibles sur WOCAT, la base de données mondiale des pratiques de gestion des terres, décrivent la méthode. Les dimensions varient selon les programmes.
+- **Commencez par tracer la ligne sur la pente.** Repérez la courbe de niveau, puis disposez les demi-lunes en quinconce pour que l’eau qui dépasse une cuvette soit recueillie par la suivante.
+- **Tracez chaque demi-cercle avec une corde.** Un des guides utilise un « compas » de 2 m. On fixe une extrémité de la corde au centre et on fait pivoter l’autre autour de ce point. On obtient une cuvette de 4 m de diamètre.
+- **Creusez peu profondément.** Les guides indiquent une profondeur de 15 à 20 cm ou de 15 à 25 cm.
+- **Entassez la terre sur le bord incurvé en aval** pour former un bourrelet au sommet aplati.
+- **Ajoutez du fumier ou du compost dans la cuvette.** Pour les cultures, un guide indique environ une tonne métrique par hectare et par an. L’essai décrit ci-dessous en a utilisé beaucoup plus.
+- **Creusez pendant la saison sèche, avant les pluies.** Sur un pâturage au Niger, les demi-lunes ont été creusées en juin et ensemencées en herbe en juillet.
 
-For grazing land or trees, the guide adds planting holes, tree seedlings and grass seed on the banks, and keeping animals off for the first two to three years.
+Pour les pâturages ou les arbres, le guide prévoit aussi des trous de plantation, de jeunes plants d’arbres et des semences d’herbe sur les bourrelets. Il préconise de tenir les animaux à l’écart les deux à trois premières années.
 
-Build it from the guides, not from this summary. Both are free and linked below.
+Pour réaliser les demi-lunes, suivez les guides. Ce résumé ne suffit pas. Les deux guides sont gratuits et les liens figurent ci-dessous.
 {{< /build >}}
 
 ### Ce dont vous avez besoin
 
-{{< build lang="en" >}}
-- A hoe or shovel and a pick, a rope and pegs.
-- Manure or compost. **This is not optional; see below.**
-- For grazing land: grass seed, and an agreement in the village to keep animals out while it grows.
-- Seedlings, if you are planting trees.
+{{< build >}}
+- Une houe ou une pelle et une pioche, une corde et des piquets.
+- Du fumier ou du compost. **Cet apport est indispensable. Voir ci-dessous.**
+- Pour les pâturages, des semences d’herbe et un accord au sein du village pour tenir les animaux à l’écart pendant que l’herbe pousse.
+- De jeunes plants si vous plantez des arbres.
 
-**The work.** Digging half-moons by hand in hard, crusted ground is heavy labor, done in the hot weeks before the rains. The Niger guide lists the labor it takes among the technique's weaknesses. The researchers who studied farmers in Zinder, Niger, describe a considerable upfront investment of labor, and the farmers there built them by hiring help or shifting work within the household. None of the sources we read gives a reliable count of the days it takes per hectare.
+**Le travail nécessaire.** Creuser des demi-lunes à la main dans un sol dur et encroûté est un travail pénible qui se fait pendant les semaines chaudes précédant les pluies. Le guide du Niger cite la quantité de travail nécessaire parmi les points faibles de la technique. Les chercheurs qui ont étudié les agriculteurs de Zinder, au Niger, décrivent un effort initial considérable. Pour aménager les demi-lunes, les agriculteurs ont embauché de la main-d’œuvre ou réorganisé le travail au sein du ménage. Aucune des sources consultées ne donne de chiffre fiable sur le nombre de jours nécessaires par hectare.
 {{< /build >}}
 
 ### Les résultats et leurs limites
 
-{{< build lang="en" >}}
-**The basin alone is not enough. Manure or compost makes the harvest.** In a trial on bare, crusted land in northern Burkina Faso in 1998 and 1999, researchers led by R. Zougmoré grew sorghum in half-moons with and without added organic matter. Plots hoed in the ordinary way, with no basin and nothing added, produced no grain at all. Half-moons with nothing added produced only about 40 kg of grain per hectare. Half-moons with compost produced about 1 000 kg in the first year and 875 in the second, and with manure about 1 600 and 1 100 kg. The researchers' conclusion: holding the water is not enough on soil that has also lost its organic matter.
+{{< build >}}
+**La cuvette seule ne suffit pas. La récolte dépend du fumier ou du compost.** En 1998 et 1999, dans le nord du Burkina Faso, une équipe dirigée par R. Zougmoré a cultivé du sorgho dans des demi-lunes avec et sans apport de matière organique sur un sol nu et encroûté. Les parcelles travaillées à la houe de la manière habituelle, sans cuvette ni apport, n’ont produit aucun grain. Les demi-lunes sans apport n’ont donné qu’environ 40 kg de grain par hectare. Avec du compost, elles ont donné environ 1 000 kg la première année et 875 la seconde. Avec du fumier, elles ont donné environ 1 600 et 1 100 kg. Les chercheurs en concluent que retenir l’eau ne suffit pas sur un sol qui a aussi perdu sa matière organique.
 
-Those harvests came with a great deal of manure: a wheelbarrow, about 35 kg, in every half-moon, which is about 14.6 metric tons a hectare by the researchers' own figure. That is far more than the one metric ton a hectare a year in the Niger build guide. Nobody we read has measured what a half-moon yields at the build guide's rate.
+Ces récoltes ont été obtenues avec beaucoup de fumier, une brouette d’environ 35 kg par demi-lune, soit environ 14,6 tonnes métriques par hectare selon les chercheurs eux-mêmes. C’est beaucoup plus que la tonne métrique par hectare et par an indiquée dans le guide pratique du Niger. Aucun des auteurs que nous avons lus n’a mesuré le rendement d’une demi-lune à la dose indiquée dans ce guide.
 {{< /build >}}
 
 **La formation a déterminé si les agriculteurs construisaient des demi-lunes.** Dans une vaste étude randomisée menée dans la région de Zinder, au Niger, les chercheurs Jenny Aker et Kelsey Jack ont travaillé avec le ministère de l’Environnement du Niger dans 180 villages. Selon les résumés du NBER et de J-PAL, une demi-journée de formation pratique a augmenté de plus de 90 points de pourcentage la part des agriculteurs qui ont aménagé des demi-lunes, par rapport aux villages sans formation. Les paiements en espèces versés en plus de la formation n’ont apporté aucun gain supplémentaire. Les résumés indiquent que l’adoption a augmenté la production agricole et que des voisins, dans les villages formés, ont également adopté la pratique. Nous n’avons pas pu lire l’article lui-même ; nous ne donnons donc aucun chiffre au-delà de ceux-ci.
@@ -78,24 +82,24 @@ Those harvests came with a great deal of manure: a wheelbarrow, about 35 kg, in 
 
 ### Quand la technique ne fonctionne pas
 
-{{< build lang="en" >}}
-**On steeper ground.** The Burkina researchers describe half-moons as a technique for gently sloping land, under 3%, and their trial was on a 1% slope. The Niger guide speaks of gently to moderately sloping land.
+{{< build >}}
+**Sur les terrains plus pentus.** Les chercheurs du Burkina Faso décrivent les demi-lunes comme une technique adaptée aux pentes faibles, inférieures à 3 %. Leur essai portait sur une pente de 1 %. Le guide du Niger parle de pentes faibles à modérées.
 
-**Without manure or compost,** on soil that has lost its organic matter. The Burkina trial shows the basin alone gives almost nothing.
+**Sans fumier ni compost**, sur un sol qui a perdu sa matière organique. L’essai du Burkina Faso montre que la cuvette seule ne donne presque rien.
 
-**In heavy rain, on earth banks.** Earth banks do not let water through. In a downpour the basin can fill and waterlog the crop, and millet does not tolerate that. Heavy runoff can break the bank or cut channels around it. Where rain is heavy, the Niger guide says stone banks are better. The Niger guide rates half-moons as coping well with drought but not well with rainstorms or river floods. The Burkina researchers found the risk of waterlogging greater with half-moons than with zaï pits. In Niger, when the national network of chambers of agriculture (RECA) monitored program sites in 2014, it found that where rain was heavy, water could stand in a basin for more than five days, and the millet sown there did not grow or died, either from the standing water or from too much washed-in silt. A study at Sokorbé, in Niger's Dosso region, over the 2021 and 2022 seasons found that the more water a half-moon caught, the less cowpea grain it gave, and its authors put the poor harvest of one design with five or six trenches down to waterlogging.
+**En cas de fortes pluies, avec des bourrelets en terre.** Les bourrelets en terre ne laissent pas passer l’eau. Lors d’une averse intense, la cuvette peut se remplir et la culture souffrir d’un excès d’eau que le mil ne supporte pas. Un fort ruissellement peut rompre le bourrelet ou creuser des rigoles autour. Là où les pluies sont fortes, le guide du Niger indique que les bourrelets en pierres sont préférables. Selon ce guide, les demi-lunes résistent bien à la sécheresse mais mal aux pluies violentes et aux crues des rivières. Les chercheurs du Burkina Faso ont constaté un risque d’engorgement plus élevé dans les demi-lunes que dans les poquets de zaï. Au Niger, en 2014, lors du suivi de sites aménagés dans le cadre de programmes, le Réseau national des chambres d’agriculture (RECA) a constaté que là où les pluies étaient fortes, l’eau pouvait stagner plus de cinq jours dans une cuvette. Le mil semé à cet endroit ne poussait pas ou mourait à cause de l’eau stagnante ou d’un apport excessif de limon par le ruissellement. À Sokorbé, dans la région de Dosso au Niger, une étude portant sur les saisons 2021 et 2022 a montré que plus une demi-lune recueillait d’eau, moins elle produisait de grains de niébé. Les auteurs ont attribué à l’engorgement la mauvaise récolte obtenue avec un modèle à cinq ou six tranchées.
 
-**If the ground is not hoed again.** At some sites, water soaked in well the first year after building, but much less in later years where the soil inside was not hoed.
+**Si le sol n’est pas retravaillé à la houe.** Sur certains sites, l’eau s’infiltrait bien la première année après l’aménagement, mais beaucoup moins les années suivantes là où le sol de la cuvette n’avait pas été retravaillé à la houe.
 
-**On grazing land, if animals get in too soon.** Grass and trees need two to three years without grazing. That depends on the whole village keeping to an agreement.
+**Sur les pâturages, si les animaux entrent trop tôt.** L’herbe et les arbres ont besoin de deux à trois ans sans pâturage. Il faut pour cela que tout le village respecte un accord.
 
-**Where stones are far away.** For stone half-moons, the Niger guide says spread is limited to places with stones nearby, because carrying them is the problem.
+**Là où les pierres sont loin.** Selon le guide du Niger, le transport des pierres limite la diffusion des demi-lunes en pierres aux endroits où l’on en trouve à proximité.
 {{< /build >}}
 
 ### Ce qui permet de maintenir les demi-lunes en état
 
-{{< build lang="en" >}}
-The upkeep is every year. On cropland, the earth banks are rebuilt each year and the soil inside is hoed. On grazing and forest land, the banks are kept up and raised where water has spilled over, and after dry years the grass may have to be sown again and trees replanted. The farmer does this work with the same hand tools; no outside skill or parts are needed. In the Niger program described by WOCAT, about 60% of families built half-moons with outside material support (food for work in the 1990s, then tools and transport) and about 40% without any; those are the compiler's estimates from field visits and interviews, not a survey. On one rangeland site, the people who documented it named the risk that it would be abandoned once the project ended. Aker and Jack followed farmers for three years after training; the summaries we read do not say how many were still keeping their half-moons up by then. Nobody we read has studied what happens years after a program leaves. Still in use, years later: not measured.
+{{< build >}}
+L’entretien se fait chaque année. Sur les terres cultivées, on reconstruit les bourrelets en terre tous les ans et on travaille le sol des cuvettes à la houe. Sur les pâturages et les terres forestières, on entretient les bourrelets et on les rehausse là où l’eau a débordé. Après des années sèches, il peut être nécessaire de ressemer de l’herbe et de replanter des arbres. L’agriculteur fait ce travail avec les mêmes outils à main, sans avoir besoin de compétences extérieures ni de pièces. Dans le programme du Niger décrit par WOCAT, environ 60 % des familles ont aménagé des demi-lunes avec une aide matérielle extérieure (des vivres en échange de travail dans les années 1990, puis des outils et du transport) et environ 40 % sans aucune aide matérielle extérieure. Ces estimations de la personne qui a rédigé la fiche reposent sur des visites de terrain et des entretiens, et non sur une enquête. Sur un site de pâturage, les personnes qui l’ont documenté ont signalé le risque d’abandon à la fin du projet. Aker et Jack ont suivi les agriculteurs pendant trois ans après la formation. Les résumés que nous avons lus ne précisent pas combien entretenaient encore leurs demi-lunes à ce stade. Aucun des auteurs que nous avons lus n’a étudié ce qui se passe plusieurs années après le retrait d’un programme. Le maintien de la pratique des années plus tard n’a pas été mesuré.
 {{< /build >}}
 
 ### Où elles ont été utilisées
