@@ -64,7 +64,7 @@ The current field manual from World Vision Australia sets the practice out in fi
 
 ### What to expect — and what not to expect
 
-**When it works well.** Across the studies it gathered, the 2023 review found FMNR raised crop yields by anything from about 31 to 350 kilograms per hectare. That wide range is the honest summary: the gain depends on the place, the species, and how old and how dense the trees are. Within it, millet grown in *Faidherbia albida* parkland produced about 690 kilograms per hectare against about 350 kilograms per hectare on control plots in one Nigerien study — close to double. More conservatively, FMNR stands older than six years have been measured adding roughly 120 to 200 kilograms per hectare, varying with species, tree age and density; one study puts the range for millet at 120 to 209.
+**When it works well.** Across the studies it gathered, the 2023 review found FMNR raised crop yields by anything from about 31 to 350 kilograms per hectare. That wide range is the honest summary: the gain depends on the place, the species, and how old and how dense the trees are. Within it, millet (a small-grained cereal) grown in *Faidherbia albida* parkland produced about 690 kilograms per hectare against about 350 kilograms per hectare on control plots in one Nigerien study — close to double. More conservatively, FMNR stands older than six years have been measured adding roughly 120 to 200 kilograms per hectare, varying with species, tree age and density; one study puts the range for millet at 120 to 209.
 
 The effect that matters most shows up in bad years rather than good ones. In the drought year of 2011, Kantché department produced a cereal surplus of almost 13 000 metric tons.
 
