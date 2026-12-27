@@ -23,7 +23,11 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-25"
+live_updated_on: "2026-12-26"
+build_checked:
+  by: Verus
+  on: "2026-12-26"
+  from_hash: "53bd70a4"   # Verus PASS 2026-12-26 14:56 under handoffs/2026-12-26_1256 (all 4 build blocks, Pip's Doc 1DkMo1z1…, modified 13:16 Pacific); English index.en.md on main
 ---
 **Catégorie :** Sol et alimentation · **Origine :** régions de Maradi, Zinder et Tahoua, Niger · **Déploiement :** à grande échelle · **Niveau de confiance :** Solide, avec une affirmation moins bien étayée signalée ci-dessous · **Licence :** sans propriétaire · **Date de la fiche :** 27 novembre 2026 · **Documentation :** UnaMente
 
@@ -41,22 +45,22 @@ Quand les terres agricoles du Sahel perdent leurs arbres, elles perdent aussi la
 
 ### Ce dont vous avez besoin
 
-{{< build lang="en" >}}
-Nothing you have to buy. No nursery, no seedlings, no inputs. A cutting tool, knowledge of which stumps are worth keeping, and — this is the real requirement — an agreement with your neighbors about livestock.
+{{< build >}}
+Vous n’avez rien à acheter. Il ne faut ni pépinière, ni plants, ni intrants. Il vous faut un outil de coupe, savoir quelles souches méritent d’être conservées et, surtout, vous mettre d’accord avec vos voisins au sujet du bétail.
 
-The cost is not money, it is sustained work and sustained discipline. Selecting and tagging stems, pruning them every few months, and protecting the regrowth from grazing animals and fire across years, not weeks. A practice that depends on nobody's goats eating your regrowth is a social undertaking before it is a technical one, and the protection has to hold season after season for the trees to reach a size where they can look after themselves.
+Le coût ne se mesure pas en argent, mais en travail et en discipline sur la durée. Il faut sélectionner et marquer les tiges, les tailler à quelques mois d’intervalle et protéger les repousses des animaux qui pâturent et du feu pendant des années, bien au-delà de quelques semaines. Pour qu’aucune chèvre, à qui qu’elle appartienne, ne mange vos repousses, il faut d’abord s’organiser entre voisins. La technique vient ensuite. Cette protection doit tenir saison après saison jusqu’à ce que les arbres soient assez grands pour se défendre seuls.
 {{< /build >}}
 
 ### Comment faire
 
-{{< build lang="en" >}}
-The current field manual from World Vision Australia sets the practice out in five steps. The detail belongs in the manual itself, which is free to download and linked below — we link rather than reproduce it, because it is its authors' work and they deserve the visit.
+{{< build >}}
+Le manuel de terrain actuel de World Vision Australia présente la pratique en cinq étapes. Vous trouverez les détails dans le manuel lui-même, téléchargeable gratuitement grâce au lien ci-dessous. Nous donnons le lien sans reproduire le manuel, car c’est le travail de ses auteurs et ils méritent que vous alliez le consulter.
 
-1. **Find.** With the community, choose which tree species you want and why — fodder, firewood, fruit, soil, windbreak. Then survey the land for living stumps and seedlings, and select and tag the best ones.
-2. **Prune.** On each stump, keep the three to five strongest, straightest stems and remove the rest, so the plant puts its energy upward rather than into a thicket.
-3. **Protect.** Shield the regrowth from livestock, fire and damage — mainly through community agreements, "social fencing," rather than physical fences nobody can afford.
-4. **Grow.** Keep pruning every two to six months so the main stems grow strong and straight.
-5. **Use** (the manual calls this step Utilise). Harvest sustainably once the trees can bear it — for example one stem per tree per year on a rotation — so the trees keep producing instead of being cleared again.
+1. **Repérer.** Avec la communauté, choisissez les espèces d’arbres souhaitées et précisez dans quel but vous les voulez (fourrage, bois de feu, fruits, sol, brise-vent). Parcourez ensuite le terrain à la recherche de souches vivantes et de jeunes semis. Sélectionnez et marquez les meilleurs.
+2. **Tailler.** Sur chaque souche, gardez les trois à cinq tiges les plus vigoureuses et les plus droites. Supprimez les autres pour que la plante consacre son énergie à pousser en hauteur au lieu de former un fourré.
+3. **Protéger.** Protégez les repousses du bétail, du feu et des dégâts, principalement grâce à des accords communautaires, une « clôture sociale » qui remplace les clôtures matérielles que personne n’a les moyens de payer.
+4. **Faire pousser.** Continuez à tailler tous les deux à six mois pour que les tiges principales deviennent vigoureuses et droites.
+5. **Utiliser** (le manuel appelle cette étape « Utilise »). Dès que les arbres peuvent le supporter, pratiquez des prélèvements durables, par exemple une tige par arbre et par an en rotation. Ainsi, les arbres continuent de produire et ne sont pas de nouveau coupés à ras.
 {{< /build >}}
 
 ### Les résultats et leurs limites
@@ -77,22 +81,22 @@ Dans cet essai, le mil a mieux poussé à mi-ombre et **a entièrement dépéri 
 
 **La pratique améliore certains rendements sans suffire à assurer la sécurité alimentaire.** La synthèse de 2023 indique que même avec la RNA, les rendements céréaliers au Niger restent trop faibles pour une population qui augmente de 3,9 % par an. Le progrès est réel compte tenu de la situation de départ, très difficile. Les données disponibles ne justifient pas une promesse de sécurité alimentaire.
 
-{{< build lang="en" >}}
-**Conditions it needs.** Something alive to regenerate from — living stumps, or a seed bank in the soil. Where land has been fully cleared for decades, there is nothing to release and planting is the only option. It also needs protection from free-grazing livestock, which in practice means a community grazing agreement. That is an arrangement between people, not a technique, and it is the part that most often fails.
+{{< build >}}
+**Les conditions nécessaires.** Il faut une base vivante à partir de laquelle la végétation puisse se régénérer, des souches vivantes ou une réserve de graines dans le sol. Sur les terres entièrement défrichées depuis des décennies, il ne reste rien dont on puisse libérer la croissance. La plantation est alors la seule option. Il faut aussi protéger les repousses du bétail qui pâture librement. En pratique, cela suppose un accord communautaire sur le pâturage. Il s’agit d’un accord entre les gens et non d’une technique, et c’est sur ce point que la pratique échoue le plus souvent.
 
-**It needs farmers to believe the trees are theirs.** Farmers in Niger have perceived a right to the trees on their own land since the late 1980s. In 2020 Niger adopted a decree regulating the practice, Décret n° 2020-602/PRN/ME/SU/DD of 30 July 2020, and according to the review it states that planted or regenerated trees belong to the producer. The review expects that to encourage further investment. There is a striking comparison here that should be handled carefully: northern Nigeria has similar rainfall, similar soils, similar population density and the same Hausa population — and far fewer trees. The review's explanation is that farmers there do not feel they own them. **The review also states that no study has tested this.** It is the authors' hypothesis, and a plausible one, not a finding.
+**Les agriculteurs doivent avoir le sentiment que les arbres leur appartiennent.** Depuis la fin des années 1980, les agriculteurs du Niger estiment avoir des droits sur les arbres de leurs terres. En 2020, le Niger a adopté un décret qui encadre cette pratique, le Décret n° 2020-602/PRN/ME/SU/DD du 30 juillet 2020. Selon la synthèse, ce décret précise que les arbres plantés ou régénérés appartiennent au producteur. Les auteurs de la synthèse s’attendent à ce que cette mesure encourage de nouveaux investissements. Une comparaison frappante appelle à la prudence. Dans le nord du Nigeria, les précipitations, les sols et la densité de population sont comparables, et on y retrouve la même population haoussa. Pourtant, les arbres y sont beaucoup moins nombreux. Selon les auteurs, cela s’expliquerait par le fait que les agriculteurs de cette région ne se sentent pas propriétaires des arbres. **La synthèse précise aussi qu’aucune étude n’a testé cette hypothèse.** L’explication des auteurs est plausible, mais elle reste une hypothèse.
 
-**It can go backwards.** Tree loss has been concentrated where village management committees were absent or where there was local conflict. The standing risks named in the review are weak local governance, poor coordination between the organizations involved, and a lack of maintenance and ownership by the people the projects were meant to serve.
+**Les progrès peuvent s’inverser.** Les pertes d’arbres se sont concentrées dans les endroits où les comités villageois de gestion étaient absents ou qui connaissaient des conflits locaux. La synthèse relève plusieurs risques persistants, dont la faiblesse de la gouvernance locale, le manque de coordination entre les organisations concernées et le fait que les personnes auxquelles les projets étaient destinés n’assurent pas l’entretien et ne s’approprient pas les projets.
 
-**More trees is not always better.** Some farmers report that high tree density cuts their yields through shade — which sits consistently with the 1992 study's own unanswered question about what canopy density is actually optimal.
+**Davantage d’arbres n’est pas toujours préférable.** Certains agriculteurs signalent qu’une forte densité d’arbres réduit leurs rendements à cause de l’ombre. Ce constat concorde avec la question laissée sans réponse par l’étude de 1992 sur la densité réellement optimale du couvert arboré.
 
-**Common failures, and how to avoid them.** Pruning too hard or too rarely — the stems need the regular cycle, not one heroic session. Leaving regrowth unprotected for a single bad season, which can undo years. Treating the grazing agreement as a formality rather than the load-bearing part of the practice. And letting density rise without thinning, on the assumption that more trees must be better.
+**Erreurs fréquentes et moyens de les éviter.** Tailler trop sévèrement ou trop rarement. Les tiges ont besoin de tailles régulières et une seule intervention de grande ampleur ne suffit pas. Laisser les repousses sans protection pendant une seule mauvaise saison peut réduire à néant des années de travail. Traiter l’accord sur le pâturage comme une formalité alors que la pratique en dépend. Enfin, laisser la densité augmenter sans éclaircir les arbres, en supposant qu’il est forcément préférable d’en avoir davantage.
 {{< /build >}}
 
 ### Ce qui permet de maintenir la pratique dans la durée
 
-{{< build lang="en" >}}
-The upkeep never really stops. The farmer, or the family, prunes the kept stems every two to six months, protects the regrowth from animals and fire every season, and later harvests on a rotation so the trees are not cleared again. The manual gives the cycle, not the hours; nobody we read has measured how much time it takes a household in a year. What undoes it is grazing animals, fire, or a return to clearing, and one bad season without protection can undo years. Putting it right needs nothing bought: a cutting tool and the knowledge of which stems to keep. The harder part is the grazing agreement with neighbors, and that only the community can mend. It spread mostly farmer to farmer for forty years after the first project, and the 2023 review credits farmers with most of the adoption, so it does not depend on one organization staying. But the same review found tree loss where village management committees were missing or there was conflict, and it names a lack of maintenance and ownership by the people projects were meant to serve as a standing risk. The regreened area given above shows how far the practice has spread; it is not a count of how many farmers kept it up, or how many stopped. Still in use, years later: not measured.
+{{< build >}}
+L’entretien ne s’arrête pratiquement jamais. L’agriculteur ou sa famille taille les tiges conservées tous les deux à six mois, protège les repousses des animaux et du feu à chaque saison et, plus tard, effectue les prélèvements par rotation pour éviter un nouveau défrichement. Le manuel indique la fréquence des travaux sans préciser le nombre d’heures. Aucun des auteurs que nous avons lus n’a mesuré le temps qu’un ménage y consacre en un an. Les animaux qui pâturent, le feu ou la reprise du défrichement réduisent ces efforts à néant. Une seule mauvaise saison sans protection peut réduire à néant des années de travail. Pour y remédier, il n’y a rien à acheter. Il faut un outil de coupe et savoir quelles tiges garder. Le plus difficile est de rétablir l’accord sur le pâturage avec les voisins. Seule la communauté peut le faire. Pendant les quarante années qui ont suivi le premier projet, la pratique s’est diffusée surtout d’un agriculteur à l’autre. La synthèse de 2023 attribue l’essentiel de son adoption aux agriculteurs. Sa poursuite ne dépend donc pas de la présence continue d’une seule organisation. Toutefois, cette même synthèse a relevé des pertes d’arbres là où il n’y avait pas de comité villageois de gestion ou en cas de conflit. Elle signale un risque persistant lorsque les personnes auxquelles les projets étaient destinés n’assurent pas l’entretien et ne s’approprient pas les projets. La superficie reverdie indiquée plus haut donne une idée de la diffusion de la pratique. Elle ne dit pas combien d’agriculteurs ont continué ni combien ont arrêté. Le maintien de la pratique des années plus tard n’a pas été mesuré.
 {{< /build >}}
 
 ### Où la pratique a été reprise
