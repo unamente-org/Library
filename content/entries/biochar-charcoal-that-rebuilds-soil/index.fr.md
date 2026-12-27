@@ -22,7 +22,11 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-18"
+live_updated_on: "2026-12-26"
+build_checked:
+  by: Verus
+  on: "2026-12-26"
+  from_hash: "4f100354"   # Verus PASS 2026-12-26 18:57 under handoffs/2026-12-26_1256 (1 build block, Pip's Doc 1ahRsG8r…, modified 17:18 Pacific); English index.en.md on main
 ---
 Transformer des résidus végétaux en charbon et l'incorporer au sol est une idée très ancienne, aux résultats réellement variables.
 
@@ -32,10 +36,10 @@ Transformer des résidus végétaux en charbon et l'incorporer au sol est une id
 
 **Le problème traité.** Les sols dégradés, acides et pauvres en nutriments, courants sous les tropiques, retiennent peu d'eau et donnent de faibles récoltes. Beaucoup d'agriculteurs ne peuvent pas acheter régulièrement des intrants. Dans le même temps, le brûlage à l'air libre gaspille les résidus de culture et pollue l'air. Le biochar répond aux deux problèmes en transformant des résidus de biomasse en un amendement durable. Le potentiel est le plus marqué dans les sols les plus pauvres.
 
-{{< build lang="en" >}}
-**What you need.** Dry plant biomass — crop residues, wood offcuts, husks, prunings. A way to char it with limited air: a simple pit or trench, a metal-drum kiln, a flame-cap (“Kon-Tiki”) kiln, or a top-lit up-draft (TLUD) stove that also gives usable heat. Water to quench it, and a way to crush it and mix it with compost or manure before use — biochar is a sponge, not a fertiliser, and works best “charged” with nutrients first. The biomass is often free, but producing biochar is real work — gathering and drying biomass, tending the burn, quenching, crushing, and mixing.
+{{< build >}}
+**Ce qu’il faut.** De la biomasse végétale sèche (résidus de culture, chutes de bois, enveloppes végétales, déchets de taille). Un moyen de la carboniser en limitant l’arrivée d’air, par exemple une simple fosse ou tranchée, un four fabriqué à partir d’un fût métallique, un four à rideau de flammes (« Kon-Tiki ») ou un foyer à tirage ascendant et à allumage par le haut (TLUD) qui fournit aussi de la chaleur utilisable. De l’eau pour éteindre le charbon et de quoi le broyer et le mélanger à du compost ou à du fumier avant de l’utiliser. Le biochar agit comme une éponge. Ce n’est pas un engrais et il donne les meilleurs résultats si on le « charge » d’abord en éléments nutritifs. La biomasse est souvent gratuite, mais produire du biochar demande un vrai travail. Il faut ramasser et sécher la biomasse, surveiller la combustion, éteindre le charbon, le broyer et le mélanger.
 
-**How to build and use it.** Follow an established method for safe, clean production (the International Biochar Initiative, the Ithaka Institute’s flame-cap / Kon-Tiki method, and FAO materials). In outline: dry the biomass; char it in a low-oxygen kiln, pit, flame-cap kiln or TLUD stove until it is blackened char, not grey ash; quench it with water to stop it burning to ash; crush it and mix it with compost or manure to “charge” it; then work it modestly into the soil — more is not better.
+**Comment le fabriquer et l’utiliser.** Pour une production propre et sûre, suivez une méthode établie (International Biochar Initiative, méthode du rideau de flammes ou Kon-Tiki de l’Ithaka Institute, documents de la FAO). Voici les grandes étapes. Séchez la biomasse. Carbonisez-la avec peu d’oxygène dans un four, une fosse, un four à rideau de flammes ou un foyer TLUD jusqu’à obtenir du charbon noir et non des cendres grises. Éteignez le charbon avec de l’eau pour éviter qu’il ne se consume jusqu’à se réduire en cendres. Broyez-le et mélangez-le à du compost ou à du fumier pour le « charger ». Incorporez-le ensuite au sol en quantité modérée. En mettre davantage ne donne pas de meilleurs résultats.
 {{< /build >}}
 
 {{< safety >}}

@@ -30,7 +30,7 @@ translation:
 build_checked:
   by: Verus
   on: "2026-12-26"
-  from_hash: "82985302"   # Verus 2026-12-26 12:56 under handoffs/2026-12-26_1256 (box "Replacing parts and sand.", Pip's Doc 1AZgQ3_…, modified 11:12 Pacific); English index.en.md on main 9682a7d
+  from_hash: "82985302"   # Verus PASS 2026-12-26 18:57 under handoffs/2026-12-26_1256 (5 build blocks, Pip's Doc 1goURlmf…, modified 17:18 Pacific; box 3 from Doc 1AZgQ3_…, PASS 12:56); English index.en.md on main
   block_number_exceptions: {"3": ["2025"]}   # Verus PASS 2026-12-26 14:56 under handoffs/2026-12-26_1256: Pip names the CAWST 2025 sheets twice in block 3 ("Replacing parts and sand."), the English once. Held to block 3 only.
 ---
 **Catégorie :** Eau et santé · **Origine :** University of Calgary, Canada, premiers essais au Nicaragua · **Maturité :** largement déployé · **Confiance :** Modérée · **Licence :** instructions de construction gratuites auprès de CAWST · **Date de la fiche :** 16 novembre 2026 · **Documentation :** UnaMente
@@ -51,14 +51,14 @@ De nombreuses familles puisent leur eau dans une rivière, un étang, un puits p
 
 Le filtre est un récipient haut, généralement en béton, qui contient des couches de sable fin et de gravier. Vous versez l’eau par le haut. Elle traverse lentement le sable et s’écoule par un tuyau dans un récipient propre.
 
-{{< build lang="en" >}}
-A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water is flowing. In that layer, and in the top of the sand, a living film of tiny organisms grows. It is called the biolayer. Germs from the dirty water get trapped in the sand, eaten by the organisms in the biolayer, or simply die. CAWST describes four ways the filter removes them: trapping, sticking to the sand, being eaten, and dying off.
+{{< build >}}
+Quand l’eau ne s’écoule pas, une couche d’eau de 4 à 6 cm de profondeur recouvre toujours le sable. Dans cette couche et dans la partie supérieure du sable se développe une pellicule vivante de minuscules organismes. On l’appelle la couche biologique. Les germes présents dans l’eau sale sont piégés dans le sable, mangés par les organismes de la couche biologique ou meurent tout simplement. CAWST décrit quatre mécanismes d’élimination des germes. Ils sont piégés, se fixent au sable, sont mangés ou meurent.
 {{< /build >}}
 
 ### Ce qu’il vous faut
 
-{{< build lang="en" >}}
-**To build one:** a concrete box cast in a mould, or another container that is waterproof, rustproof and safe for drinking water. Sand and gravel that have been sorted to the right sizes and washed. A diffuser plate so the water you pour does not stir up the top of the sand. A pipe and a clean container with a lid for the filtered water. The steps are in CAWST's construction manual, which is free and linked below.
+{{< build >}}
+**Pour en construire un**, il faut une caisse en béton coulé dans un moule ou un autre récipient étanche, qui ne rouille pas et qui convient à l’eau potable. Il faut aussi du sable et du gravier triés aux dimensions voulues et lavés, une plaque de diffusion pour que l’eau versée ne remue pas la surface du sable, un tuyau et un récipient propre avec un couvercle pour recueillir l’eau filtrée. Les étapes figurent dans le manuel de construction gratuit de CAWST, dont le lien se trouve plus bas.
 {{< /build >}}
 
 **Le coût.** La fiche CAWST de 2025 indique 12 à 100 dollars des États-Unis, selon le matériau du corps du filtre et le coût de la main-d’œuvre. Sa fiche de 2009 indiquait 12 à 40 dollars pour un filtre en béton. Ces montants excluent la formation, le transport et l’accompagnement des familles. Il y a ensuite peu d’achats à faire. CAWST prévoit une durée de vie d’au moins dix ans.
@@ -67,8 +67,8 @@ A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water i
 **Remplacement des pièces et du sable.** Selon les fiches de CAWST de 2025, il n’est jamais nécessaire de remplacer le sable. Les fiches de CAWST de 2025 précisent aussi qu’il peut être nécessaire de remplacer le couvercle et le diffuseur à intervalles de quelques années. En Haïti, la DINEPA donne un conseil différent dans sa fiche de 2013. Elle recommande de renouveler une partie du sable une fois par an en retirant une épaisseur de 2 à 5 cm à la surface et d’ajouter du sable propre lorsque l’épaisseur du lit de sable est descendue à 60 cm. Nous présentons les deux recommandations parce qu’elles ne concordent pas.
 {{< /build >}}
 
-{{< build lang="en" >}}
-**The work.** Building one is real work: mixing and casting concrete, and sorting and washing a lot of sand and gravel. Using it is daily work too. CAWST's 2025 sheet says a household filter treats up to 48 liters a day, poured in as one to four batches spread through the day, and the water comes out at 0.29 to 0.6 liters a minute. After each batch you wait at least an hour before pouring in more. Someone has to fetch and carry all of that water.
+{{< build >}}
+**Le travail nécessaire.** Construire un filtre demande un vrai travail. Il faut préparer et couler le béton, trier et laver de grandes quantités de sable et de gravier. L’utilisation du filtre demande aussi du travail chaque jour. Selon la fiche de CAWST de 2025, un filtre domestique traite jusqu’à 48 litres par jour, versés en une à quatre fois au cours de la journée. L’eau sort à un débit de 0,29 à 0,6 litre par minute. Chaque fois que vous versez de l’eau, attendez au moins une heure avant d’en verser de nouveau. Il faut que quelqu’un aille chercher et transporte toute cette eau.
 {{< /build >}}
 
 ### Comment l’utiliser
@@ -91,14 +91,14 @@ A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water i
 
 ### À quoi vous attendre et quelles sont les limites
 
-{{< build lang="en" >}}
-**It cut diarrhoea in a careful trial.** In 2005 and 2006, researchers tested the filter in Bonao, in the Dominican Republic. They picked at random which households got a filter: 75 homes with one and 79 without completed the study. Over six months, the families with a filter had about half the odds of diarrhoea (0.53) compared with families without one.
+{{< build >}}
+**Le filtre a réduit les cas de diarrhée dans un essai mené avec soin.** En 2005 et 2006, des chercheurs ont testé le filtre à Bonao, en République dominicaine. Ils ont tiré au sort les ménages qui recevraient un filtre. Au total, 75 ménages équipés et 79 ménages sans filtre ont terminé l’étude. Sur six mois, la cote de survenue d’une diarrhée chez les familles équipées représentait environ la moitié de celle des familles sans filtre (rapport des cotes de 0,53).
 
-**But not in the rainy months.** In the dry season the filter homes did much better (0.40). In the rainy season the difference was small (0.86) and could have been chance. The researchers think the main reason is that diarrhoea also fell in the homes without a filter during the rainy months. Either way, this trial cannot promise the same benefit all year round.
+**Mais pas pendant les mois de pluie.** En saison sèche, les ménages équipés ont obtenu de bien meilleurs résultats (0,40). En saison des pluies, la différence était faible (0,86) et pouvait être due au hasard. Les chercheurs pensent que cela tient surtout au fait que les cas de diarrhée ont aussi diminué dans les ménages sans filtre pendant les mois de pluie. Quoi qu’il en soit, cet essai ne permet pas de promettre le même bénéfice toute l’année.
 
-**The water got cleaner, but not as clean as in the lab.** In the trial, water from filter homes had 11 E. coli bacteria per 100 millilitres, against 19 in homes without a filter. The researchers say the filter removed about 83% of E. coli in their study, less than the 90 to 99% usually found in earlier lab and field studies.
+**L’eau est devenue plus propre, sans atteindre la qualité obtenue en laboratoire.** Lors de l’essai, l’eau des ménages équipés contenait 11 bactéries E. coli pour 100 millilitres, contre 19 dans les ménages sans filtre. Selon les chercheurs, le filtre a éliminé environ 83 % des bactéries E. coli dans leur étude, soit moins que les 90 à 99 % habituellement observés dans les études antérieures en laboratoire et sur le terrain.
 
-**What CAWST's own summary says it removes.** CAWST's 2009 fact sheet says the filter is very effective against bacteria, protozoa and worms (CAWST's figure for worms is an assumption, not a measurement), and against cloudiness. It says the filter is only somewhat effective against viruses. Quoting earlier studies, it gives up to 96.5% of bacteria removed in the lab, more than 99.9% of protozoa in the lab, 70 to more than 99% of viruses in the lab, and 87.9 to 98.5% of bacteria in homes. For cloudiness it gives 95% in the lab and 85% in homes. We have not yet checked those earlier studies ourselves.
+**Ce que le filtre élimine selon la synthèse de CAWST.** D’après la fiche de CAWST de 2009, le filtre est très efficace contre les bactéries, les protozoaires et les vers (le chiffre de CAWST pour les vers repose sur une hypothèse et non sur une mesure), ainsi que pour réduire la turbidité. La fiche indique que son efficacité contre les virus est limitée. Citant des études antérieures, elle indique qu’en laboratoire le filtre élimine jusqu’à 96,5 % des bactéries, plus de 99,9 % des protozoaires et de 70 à plus de 99 % des virus. Dans les foyers, il élimine de 87,9 à 98,5 % des bactéries. Pour la réduction de la turbidité, la fiche indique 95 % en laboratoire et 85 % dans les foyers. Nous n’avons pas encore vérifié nous-mêmes ces études antérieures.
 {{< /build >}}
 
 ### Quand il ne fonctionne pas
@@ -115,10 +115,10 @@ A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water i
 
 **Il ne peut pas être déplacé.** Une fois installé, le filtre reste en place. Le corps en béton vide pèse de 70 à 135 kg. Il convient donc mal aux familles qui déménagent souvent.
 
-{{< build lang="en" >}}
-**The trial did not show a benefit in the rainy season.** See above. Plan for that, especially if floods or heavy rain bring dirtier water.
+{{< build >}}
+**L’essai n’a pas montré de bénéfice pendant la saison des pluies.** Voir plus haut. Tenez-en compte dans vos préparatifs, surtout si les inondations ou les fortes pluies apportent de l’eau plus sale.
 
-**The trial relied on what families reported, and nobody checked how the filters were used.** The researchers say families with a filter may have reported less illness simply because they had one, and they could not measure how well families used the filters. They also say the results may not apply everywhere.
+**L’essai reposait sur les déclarations des familles et personne n’a vérifié comment les filtres étaient utilisés.** Les chercheurs indiquent que les familles équipées ont peut-être déclaré moins de maladies simplement parce qu’elles avaient un filtre. Ils n’ont pas pu mesurer à quel point les familles utilisaient correctement les filtres. Ils précisent aussi que les résultats ne sont peut-être pas applicables partout.
 {{< /build >}}
 
 {{< safety >}}

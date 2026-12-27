@@ -30,7 +30,7 @@ translation:
 build_checked:
   by: Verus
   on: "2026-12-26"
-  from_hash: "82985302"   # Verus 2026-12-26 12:56 under handoffs/2026-12-26_1256 (box "Replacing parts and sand.", Pip's Doc 1AZgQ3_…, modified 11:12 Pacific); English index.en.md on main 9682a7d
+  from_hash: "82985302"   # Verus PASS 2026-12-26 18:57 under handoffs/2026-12-26_1256 (5 build blocks, Pip's Doc 1kKGnRWw…, modified 17:20 Pacific; box 3 from Doc 1AZgQ3_…, PASS 12:56); English index.en.md on main
   block_number_exceptions: {"3": ["2025"]}   # Verus PASS 2026-12-26 14:56 under handoffs/2026-12-26_1256: Pip names the CAWST 2025 sheets twice in block 3 ("Replacing parts and sand."), the English once. Held to block 3 only.
 ---
 **Categoria:** Água e saúde · **Origem:** University of Calgary, Canadá, primeiros testes na Nicarágua · **Maturidade:** usado em larga escala · **Confiança:** Moderada · **Licença:** instruções de construção gratuitas da CAWST · **Data da ficha:** 16 de novembro de 2026 · **Documentação:** UnaMente
@@ -51,14 +51,14 @@ Muitas famílias usam água de rios, lagoas, poços rasos ou reservatórios cuja
 
 O filtro é um recipiente alto, geralmente de concreto, com camadas de areia fina e brita. Você coloca a água pela parte de cima. Ela desce devagar pela areia e sai por um tubo para um recipiente limpo.
 
-{{< build lang="en" >}}
-A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water is flowing. In that layer, and in the top of the sand, a living film of tiny organisms grows. It is called the biolayer. Germs from the dirty water get trapped in the sand, eaten by the organisms in the biolayer, or simply die. CAWST describes four ways the filter removes them: trapping, sticking to the sand, being eaten, and dying off.
+{{< build >}}
+Quando a água não está fluindo, uma camada de água de 4 a 6 cm de profundidade permanece sempre sobre a areia. Nessa camada e na parte superior da areia cresce uma película viva de organismos minúsculos, chamada biocamada. Os germes da água suja ficam presos na areia, são consumidos pelos organismos da biocamada ou simplesmente morrem. A CAWST descreve quatro maneiras pelas quais o filtro elimina os germes. Eles ficam retidos, aderem à areia, são consumidos ou morrem.
 {{< /build >}}
 
 ### O que você precisa
 
-{{< build lang="en" >}}
-**To build one:** a concrete box cast in a mould, or another container that is waterproof, rustproof and safe for drinking water. Sand and gravel that have been sorted to the right sizes and washed. A diffuser plate so the water you pour does not stir up the top of the sand. A pipe and a clean container with a lid for the filtered water. The steps are in CAWST's construction manual, which is free and linked below.
+{{< build >}}
+**Para construir um filtro**, você precisa de uma caixa de concreto feita em um molde ou de outro recipiente impermeável, que não enferruje e seja seguro para água potável. Areia e cascalho separados nos tamanhos adequados e lavados. Uma placa difusora para que a água que você despeja não revolva a superfície da areia. Um tubo e um recipiente limpo com tampa para a água filtrada. As etapas estão no manual de construção da CAWST, disponível gratuitamente no link abaixo.
 {{< /build >}}
 
 **O custo.** A ficha da CAWST de 2025 indica de 12 a 100 dólares dos Estados Unidos, dependendo do material do corpo do filtro e do custo da mão de obra. A ficha de 2009 indicava de 12 a 40 dólares para um filtro de concreto. Os valores excluem treinamento, transporte e orientação às famílias. Depois disso, há pouco a comprar. A CAWST estima que o filtro dure dez anos ou mais.
@@ -67,8 +67,8 @@ A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water i
 **Substituição das peças e da areia.** Segundo as fichas de 2025 da CAWST, nunca é preciso trocar a areia. As fichas de 2025 da CAWST também dizem que pode ser necessário trocar a tampa e o difusor a cada poucos anos. No Haiti, a DINEPA dá uma orientação diferente na ficha de 2013. Recomenda renovar parte da areia uma vez por ano, retirando os 2 a 5 cm de cima, e acrescentar areia limpa quando a espessura da camada de areia cair para 60 cm. Apresentamos as duas orientações porque elas não estão de acordo.
 {{< /build >}}
 
-{{< build lang="en" >}}
-**The work.** Building one is real work: mixing and casting concrete, and sorting and washing a lot of sand and gravel. Using it is daily work too. CAWST's 2025 sheet says a household filter treats up to 48 liters a day, poured in as one to four batches spread through the day, and the water comes out at 0.29 to 0.6 liters a minute. After each batch you wait at least an hour before pouring in more. Someone has to fetch and carry all of that water.
+{{< build >}}
+**O trabalho.** Construir um filtro dá trabalho. É preciso misturar e despejar o concreto no molde, além de separar e lavar muita areia e muito cascalho. Usar o filtro também exige trabalho diário. Segundo a ficha de 2025 da CAWST, um filtro doméstico trata até 48 litros por dia. Essa água é despejada de uma a quatro vezes ao longo do dia e sai a uma vazão de 0,29 a 0,6 litro por minuto. Cada vez que despejar água, espere pelo menos uma hora antes de despejar mais. Alguém precisa buscar e carregar toda essa água.
 {{< /build >}}
 
 ### Como usar
@@ -91,14 +91,14 @@ A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water i
 
 ### O que esperar e quais são os limites
 
-{{< build lang="en" >}}
-**It cut diarrhoea in a careful trial.** In 2005 and 2006, researchers tested the filter in Bonao, in the Dominican Republic. They picked at random which households got a filter: 75 homes with one and 79 without completed the study. Over six months, the families with a filter had about half the odds of diarrhoea (0.53) compared with families without one.
+{{< build >}}
+**O filtro reduziu a ocorrência de diarreia em um ensaio conduzido com cuidado.** Em 2005 e 2006, pesquisadores testaram o filtro em Bonao, na República Dominicana. Escolheram por sorteio os domicílios que receberiam o filtro. Concluíram o estudo 75 domicílios com filtro e 79 sem filtro. Ao longo de seis meses, a chance de diarreia nas famílias com filtro foi cerca de metade da observada nas famílias sem filtro (razão de chances de 0,53).
 
-**But not in the rainy months.** In the dry season the filter homes did much better (0.40). In the rainy season the difference was small (0.86) and could have been chance. The researchers think the main reason is that diarrhoea also fell in the homes without a filter during the rainy months. Either way, this trial cannot promise the same benefit all year round.
+**Mas não nos meses de chuva.** Na estação seca, os domicílios com filtro tiveram resultados muito melhores (0,40). Na estação chuvosa, a diferença foi pequena (0,86) e pode ter ocorrido por acaso. Os pesquisadores acreditam que a principal razão é que a ocorrência de diarreia também caiu nos domicílios sem filtro nos meses de chuva. De qualquer forma, esse ensaio não permite prometer o mesmo benefício durante o ano inteiro.
 
-**The water got cleaner, but not as clean as in the lab.** In the trial, water from filter homes had 11 E. coli bacteria per 100 millilitres, against 19 in homes without a filter. The researchers say the filter removed about 83% of E. coli in their study, less than the 90 to 99% usually found in earlier lab and field studies.
+**A água ficou mais limpa, mas não tão limpa quanto no laboratório.** No ensaio, a água dos domicílios com filtro continha 11 bactérias E. coli por 100 mililitros, contra 19 nos domicílios sem filtro. Os pesquisadores dizem que o filtro removeu cerca de 83% das bactérias E. coli no estudo, menos que os 90 a 99% normalmente observados em estudos anteriores de laboratório e de campo.
 
-**What CAWST's own summary says it removes.** CAWST's 2009 fact sheet says the filter is very effective against bacteria, protozoa and worms (CAWST's figure for worms is an assumption, not a measurement), and against cloudiness. It says the filter is only somewhat effective against viruses. Quoting earlier studies, it gives up to 96.5% of bacteria removed in the lab, more than 99.9% of protozoa in the lab, 70 to more than 99% of viruses in the lab, and 87.9 to 98.5% of bacteria in homes. For cloudiness it gives 95% in the lab and 85% in homes. We have not yet checked those earlier studies ourselves.
+**O que o filtro remove segundo o próprio resumo da CAWST.** A ficha de 2009 da CAWST diz que o filtro é muito eficaz contra bactérias, protozoários e vermes (o número da CAWST para vermes é uma suposição, não uma medição) e na redução da turbidez. Segundo a ficha, a eficácia contra vírus é apenas parcial. Citando estudos anteriores, a ficha informa que, em laboratório, o filtro removeu até 96,5% das bactérias, mais de 99,9% dos protozoários e de 70 a mais de 99% dos vírus. Nos domicílios, removeu de 87,9 a 98,5% das bactérias. Para a redução da turbidez, a ficha indica 95% em laboratório e 85% nos domicílios. Ainda não verificamos pessoalmente esses estudos anteriores.
 {{< /build >}}
 
 ### Quando não funciona
@@ -115,10 +115,10 @@ A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water i
 
 **Não dá para mudar de lugar.** Depois de instalado, o filtro fica no mesmo local. O corpo de concreto vazio pesa de 70 a 135 kg. Por isso, o modelo é pouco adequado para famílias que se mudam com frequência.
 
-{{< build lang="en" >}}
-**The trial did not show a benefit in the rainy season.** See above. Plan for that, especially if floods or heavy rain bring dirtier water.
+{{< build >}}
+**O ensaio não mostrou benefício na estação chuvosa.** Veja acima. Leve isso em conta ao se planejar, principalmente se as enchentes ou as chuvas fortes trouxerem água mais suja.
 
-**The trial relied on what families reported, and nobody checked how the filters were used.** The researchers say families with a filter may have reported less illness simply because they had one, and they could not measure how well families used the filters. They also say the results may not apply everywhere.
+**O ensaio se baseou nos relatos das famílias e ninguém verificou como os filtros eram usados.** Segundo os pesquisadores, as famílias com filtro podem ter relatado menos doenças simplesmente por terem um filtro. Os pesquisadores não conseguiram medir até que ponto as famílias usavam os filtros corretamente. Também dizem que os resultados talvez não se apliquem a todos os lugares.
 {{< /build >}}
 
 {{< safety >}}

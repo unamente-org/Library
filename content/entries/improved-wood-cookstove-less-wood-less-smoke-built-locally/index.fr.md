@@ -15,7 +15,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-12-25"
+live_updated_on: "2026-12-26"
 source_page: "https://www.unamente.org/library/improved-wood-cookstove-less-wood-less-smoke-built-locally"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1795283107542-GR1BGDKLJAUW8AT6C1ZB/IMPROVED_WOOD_COOKSTOVE_2026-11-19.jpg"
 place:
@@ -27,13 +27,17 @@ sources: []   # the entry's Sources line is in the body, copied unchanged
 translation:
   from_revision: bb82e85
   status: unchecked
+build_checked:
+  by: Verus
+  on: "2026-12-26"
+  from_hash: "db761cbe"   # Verus PASS 2026-12-26 18:57 under handoffs/2026-12-26_1256 (1 build block, Pip's Doc 1A2yOI0n…, modified 17:18 Pacific); English index.en.md on main
 ---
 Environ trois milliards de personnes cuisinent encore sur un feu ouvert, respirent sa fumée et passent des heures à ramasser du bois. Un foyer amélioré de type « rocket » concentre la chaleur d’un petit feu très chaud et bien isolé vers la marmite. Il consomme ainsi moins de bois et, s’il est équipé d’une cheminée, évacue la fumée hors de la cuisine.
 
 **En bref.** Origine : principes de combustion « rocket » de l’Aprovecho Research Center (États-Unis), adaptés notamment dans le Patsari au Mexique et le Justa en Amérique centrale. Maturité : largement déployé. Effort : matériaux locaux, savoir-faire de construction et travail quotidien de préparation du bois. Licence : ouverte.
 
-{{< build lang="en" >}}
-**How it works.** The core ideas (set out by Larry Winiarski at Aprovecho): insulate tightly around the fire with lightweight material; put a short internal chimney right above the flames so the gases burn more completely; feed the sticks in a few at a time; keep a strong draft; and size the gap around the pot so the hot gases scrub heat into it. Build it to a full illustrated guide, not to this summary.
+{{< build >}}
+**Le fonctionnement.** Voici les principes de base exposés par Larry Winiarski à Aprovecho. Isolez le pourtour immédiat du feu en serrant bien le matériau isolant léger autour du feu. Placez une courte cheminée intérieure juste au-dessus des flammes pour que les gaz brûlent plus complètement. Introduisez les bâtons de bois quelques-uns à la fois. Maintenez un fort tirage. Dimensionnez l’espace autour de la marmite de manière que les gaz chauds en longent les parois et lui transmettent leur chaleur. Pour construire le foyer, suivez un guide illustré complet. Ce résumé ne suffit pas.
 {{< /build >}}
 
 {{< safety >}}
