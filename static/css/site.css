@@ -244,3 +244,9 @@ p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 
 /* Translated warning not yet checked by a native speaker: the English original sits below it (22 December 2026). */
 .safety-original{margin-top:.6rem;padding-top:.5rem;border-top:1px dashed currentColor;opacity:.9}
+/* Print with or without sources (Daniela, 27 December 2026). */
+.sources-omitted{display:none}
+.no-sources .entry-sources,.no-sources sup .footnote-ref{display:none!important}
+.no-sources .sources-omitted{display:block!important;font-style:italic}
+.print-choice small{color:#555}
+@media print{.print-choice{display:none}}

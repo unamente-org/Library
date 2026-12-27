@@ -41,3 +41,8 @@ pt:
   safety_note: "Esta instrução de segurança está em inglês. Uma palavra errada aqui poderia machucar alguém, e nenhuma pessoa verificou ainda uma tradução dela. Se você não lê bem inglês, peça a alguém que leia com você."
   build_note: "Esta parte da página ainda está em inglês porque nenhuma pessoa verificou ainda uma tradução dela. Se você não lê bem inglês, peça a alguém que leia com você."   # Pip's Doc 1iEmlrV8… (Portuguese pair), Verus PASS 20:55 under handoffs/2026-12-26_1256 on the condition that its second sentence equals the last sentence of pt.safety_note (script: equal). Umbral preview read 2026-12-27 00:24
   safety_checked: "Esta instrução de segurança foi traduzida e depois verificada por {name} em {date}. O inglês está abaixo, para você comparar."
+# Spanish: safety note (Pip's Doc 1rcwFb7j…, Verus PASS as a translation 16:57 under handoffs/2026-12-26_0855_…batch-4…) and build note (Pip's Doc 1iEmlrV8…, Verus PASS 20:55 under handoffs/2026-12-26_1256). Daniela approved both as written on 27 December 2026 (handoffs/2026-12-27_0858).
+# No heading here, so Spanish pages keep their present label (translation-notice.html shows the banner only when a language has a heading).
+es:
+  safety_note: "Esta instrucción de seguridad está en inglés. Una palabra equivocada aquí podría hacerle daño a alguien, y ninguna persona ha comprobado todavía una traducción de esta instrucción. Si no lee bien en inglés, por favor, pídale a alguien que sí lo lea bien que lea la instrucción con usted."
+  build_note: "Esta parte de la página sigue en inglés porque ninguna persona ha comprobado todavía una traducción de esta parte. Si no lee bien en inglés, por favor, pídale a alguien que sí lo lea bien que lea la instrucción con usted."
