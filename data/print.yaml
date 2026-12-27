@@ -16,3 +16,7 @@ pk_line: "This knowledge belongs to the communities who keep it. Read it online,
 stories_heading: "Stories & People: these are stories, not build instructions."
 contents_heading: "Contents"
 other_heading: "Other solutions"
+# Printing without sources (Daniela, 27 December 2026, 10:16). Cimiento's draft wording, for Verus's pass.
+sources_omitted: "Sources left out of this printed copy. The full list is on this entry's page: {url}"
+sources_choice: "Print the sources of each entry"
+sources_choice_note: "Untick to save paper. Each entry then prints one line with its web address, where its sources are listed."

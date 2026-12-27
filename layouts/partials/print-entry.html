@@ -15,12 +15,33 @@
     {{ with $p.Params.basis }}<tr><th>{{ T "h_basis" }}</th><td>{{ . }}</td></tr>{{ end }}
   </table>
   {{ end }}
-  {{ partial "content.html" $p.Content }}
+  {{- /* Print with or without sources (Daniela, 27 December 2026, 10:16). The entry's Sources part is wrapped so the
+       reader's choice can hide it; a one-line pointer to the entry's own address then prints in its place. Entries
+       write Sources four ways: a "### Sources" section, a "Sources:" paragraph (plain, italic or bold), or the
+       numbered-citations pilot's list. The guard below stops the build if an entry's sources aren't found. */ -}}
+  {{- $c := string (partial "content.html" $p.Content) -}}
+  {{- $omit := replace $P.sources_omitted "{url}" (printf `<span class="print-url">%s</span>` $p.Permalink) -}}
+  {{- $omitted := printf `<p class="sources-omitted">%s</p>` $omit -}}
+  {{- $found := false -}}
+  {{- if strings.Contains $c `<h3 id="sources">` -}}
+    {{- $i := index (split $c `<h3 id="sources">`) 0 -}}
+    {{- $rest := strings.TrimPrefix $i $c -}}
+    {{- $tail := "" -}}
+    {{- with findRE `(?s)<p><em>UnaMente[^<]*</em></p>\s*$` $rest 1 -}}{{- $tail = index . 0 -}}{{- $rest = strings.TrimSuffix $tail $rest -}}{{- end -}}
+    {{- $c = printf `%s<div class="entry-sources">%s</div>%s%s` $i $rest $omitted $tail -}}{{- $found = true -}}
+  {{- else if findRE `(?s)<p>(<em>|<strong>)?Sources:.*?</p>` $c 1 -}}
+    {{- $s := index (findRE `(?s)<p>(<em>|<strong>)?Sources:.*?</p>` $c 1) 0 -}}
+    {{- $fn := "" -}}{{- with findRE `(?s)<div class="footnotes"[^>]*>.*?</div>` $c 1 -}}{{- $fn = index . 0 -}}{{- end -}}
+    {{- if $fn -}}{{- $c = replace $c $fn "" -}}{{- end -}}
+    {{- $c = replace $c $s (printf `<div class="entry-sources">%s%s</div>%s` $s $fn $omitted) -}}{{- $found = true -}}
+  {{- end -}}
+  {{- if and (not $found) (not $p.Params.sources) -}}{{- errorf "Print book: no Sources found in %q, so the 'without sources' choice can't place its line. Tell Cimiento how this entry writes its Sources." $p.File.Path -}}{{- end -}}
+  {{ $c | safeHTML }}
   {{ with $p.Params.credits }}
   <section class="credits"><h2>{{ T "contributors" }}</h2>
     <ul>{{ range . }}<li>{{ .name }}{{ with .contributed }} — {{ . }}{{ end }}{{ with .date }} ({{ . }}){{ end }}{{ with .verified_by }} · {{ T "verified_by" }} {{ . }}{{ end }}</li>{{ end }}</ul>
   </section>
   {{ end }}
-  {{ partial "sources.html" $p }}
+  {{ with $p.Params.sources }}<div class="entry-sources">{{ partial "sources.html" $p }}</div>{{ if not $found }}{{ $omitted | safeHTML }}{{ end }}{{ end }}
   <p class="print-foot">{{ $foot | safeHTML }}</p>
 </article>
