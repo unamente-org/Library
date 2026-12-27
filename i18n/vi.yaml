@@ -1,0 +1,3 @@
+# Vietnamese interface strings. Empty until Pip translates them (Lupa checks, Verus passes; Cimiento adds them here).
+# Every missing string falls back to English (i18n/en.yaml), so the site works meanwhile.
+vi_file_note: "Interface strings to come from Pip. Unused by templates."
