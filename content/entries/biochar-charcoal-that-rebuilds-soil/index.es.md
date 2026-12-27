@@ -31,7 +31,7 @@ Convierta los residuos vegetales en carbón e incorpórelo al suelo. Es una idea
 
 Origen — Se inspira en la tierra negra amazónica, conocida como terra preta. Los pueblos indígenas de la cuenca amazónica crearon estos suelos a lo largo de siglos, y siguen siendo fértiles.
 
-Madurez — Uso a escala. Es una práctica difundida y ampliamente estudiada.
+Etapa — Uso a escala. Es una práctica difundida y ampliamente estudiada.
 
 Dónde funciona mejor — En suelos tropicales pobres, ácidos, arenosos o degradados.
 

@@ -25,7 +25,7 @@ credits: []
 sources: []
 live_updated_on: "2026-12-12"
 ---
-**Categoría:** Agua y suelo · **Origen:** comunidades de altura de los Andes peruanos · **Madurez:** difundida a gran escala · **Nivel de confianza:** Moderada, con una afirmación de menor respaldo indicada más abajo · **Licencia:** manual de construcción de desco, de descarga gratuita · **Fecha de la ficha:** 28 de noviembre de 2026 · **Documentado por:** UnaMente
+**Categoría:** Agua y suelo · **Origen:** comunidades de altura de los Andes peruanos · **Etapa:** difundida a gran escala · **Nivel de confianza:** Moderada, con una afirmación de menor respaldo indicada más abajo · **Licencia:** manual de construcción de desco, de descarga gratuita · **Fecha de la ficha:** 28 de noviembre de 2026 · **Documentado por:** UnaMente
 
 ### La historia
 

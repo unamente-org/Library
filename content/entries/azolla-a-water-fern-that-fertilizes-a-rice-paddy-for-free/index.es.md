@@ -36,7 +36,7 @@ safety_checked:
 ---
 Al flotar sobre el agua de un arrozal, este diminuto helecho hace algo poco común. Con ayuda de una bacteria asociada, la azolla capta directamente del aire el nitrógeno, el mismo nutriente por el que los agricultores pagan cuando compran fertilizante. Desde hace siglos, los arroceros de Asia la usan como abono verde vivo y alimento para sus animales, sin comprar semillas ni fertilizante. Los fertilizantes sintéticos la desplazaron. El cambio del clima y el precio de los fertilizantes están haciendo que se vuelva a usar.
 
-**En breve.** Origen: práctica tradicional de Asia oriental y del sudeste asiático. · Madurez: uso a gran escala. · Trabajo: el costo es bajo, pero manejar el helecho y el agua requiere trabajo. · Licencia: abierta.
+**En breve.** Origen: práctica tradicional de Asia oriental y del sudeste asiático. · Etapa: implementada a gran escala. · Trabajo: el costo es bajo, pero manejar el helecho y el agua requiere trabajo. · Licencia: abierta.
 
 {{< build >}}
 **Cómo funciona.** La azolla crece en el agua estancada del arrozal, duplica su masa en pocos días y forma un manto verde. Al incorporarla al barro o dejar que se descomponga, libera su nitrógeno para que lo aproveche el arroz. Si se recoge de la superficie, sirve de alimento para patos, cerdos, peces y aves de corral. Produce su propio nitrógeno, de modo que no hace falta comprar fertilizante mientras las condiciones sean adecuadas. Aun así, exige trabajo. Alguien tiene que iniciar el cultivo del helecho, mantener una lámina de agua en el arrozal y después incorporar el helecho al barro o recogerlo de la superficie.

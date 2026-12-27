@@ -31,7 +31,7 @@ live_updated_on: "2026-12-17"
 
 •      Origen: noroeste de Bangladés, finales de los años setenta: el ingeniero Gunnar Barnes con el Rangpur Dinajpur Rural Service (RDRS); llevada a gran escala por iDE, de Paul Polak.
 
-•      Madurez: a gran escala: unos 1,4 millones vendidas en Bangladés entre 1985 y 2012, según un relato publicado; replicada en Asia y África.
+•      Etapa: implementada a gran escala: unos 1,4 millones vendidas en Bangladés entre 1985 y 2012, según un relato publicado; replicada en Asia y África.
 
 •      Energía: solo la humana. Funciona como una máquina de escalones: el ritmo de las piernas mueve los pistones.
 

@@ -29,7 +29,7 @@ En uno de los litorales más secos de la Tierra, las comunidades extraen agua de
 
 **Origen:** El físico Carlos Espinosa Arancibia inventó el atrapanieblas en 1954 en Antofagasta, Chile, en plena sequía. Patentó el invento y donó la patente a la Universidad Católica del Norte, que la puso a disposición del mundo por medio de la UNESCO para que toda comunidad que la necesitara pudiera usarla libremente. A partir del diseño que Espinosa compartió libremente, un equipo de la Pontificia Universidad Católica de Chile integrado por Pilar Cereceda, Horacio Larraín y Nazareno Carvajal realizó desde 1980 las investigaciones de El Tofo–Chungungo, en la Región de Coquimbo. En 1987 se construyó el sistema a gran escala, con el investigador de la niebla Robert Schemenauer y apoyo canadiense.
 
-**Madurez:** Uso a gran escala. Hay sistemas en funcionamiento en al menos once países y en las islas Canarias, España. La técnica se sigue reproduciendo desde 1992.
+**Etapa:** Implementada a gran escala. Hay sistemas en funcionamiento en al menos once países y en las islas Canarias, España. La técnica se sigue reproduciendo desde 1992.
 
 **Costo:** Un colector pequeño de prueba cuesta entre US$75 y US$200, un colector grande de 40 m² entre US$1 000 y US$1 500, y un sistema para una localidad alrededor de US$15 000.
 
