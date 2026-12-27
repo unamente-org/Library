@@ -22,7 +22,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-26"
+live_updated_on: "2026-12-27"
 build_checked:
   by: Verus
   on: "2026-12-26"

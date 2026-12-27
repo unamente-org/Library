@@ -39,7 +39,7 @@ pt:
   checked_text: "Um programa de IA traduziu esta página do inglês. {name} depois a leu e corrigiu em {date}. Se você vir um erro, avise-nos pelo nosso formulário de contato, [https://www.unamente.org/contact](https://www.unamente.org/contact), ou escreva para [info@unamente.org](mailto:info@unamente.org)."
   checked_anon: "Uma pessoa que fala bem este idioma"
   safety_note: "Esta instrução de segurança está em inglês. Uma palavra errada aqui poderia machucar alguém, e nenhuma pessoa verificou ainda uma tradução dela. Se você não lê bem inglês, peça a alguém que leia com você."
-  build_note: "Esta parte da página ainda está em inglês porque nenhuma pessoa verificou ainda uma tradução dela. Se você não lê bem inglês, peça a alguém que leia com você."   # Pip's Doc 1iEmlrV8… (Portuguese pair), Verus PASS 20:55 under handoffs/2026-12-26_1256 on the condition that its second sentence equals the last sentence of pt.safety_note (script: equal). PREVIEW ONLY until Umbral's preview read and the move
+  build_note: "Esta parte da página ainda está em inglês porque nenhuma pessoa verificou ainda uma tradução dela. Se você não lê bem inglês, peça a alguém que leia com você."   # Pip's Doc 1iEmlrV8… (Portuguese pair), Verus PASS 20:55 under handoffs/2026-12-26_1256 on the condition that its second sentence equals the last sentence of pt.safety_note (script: equal). Umbral preview read 2026-12-27 00:24
   safety_checked: "Esta instrução de segurança foi traduzida e depois verificada por {name} em {date}. O inglês está abaixo, para você comparar."
 # Hindi: translated by Pip, checked by Lupa (treadle-pump-hi-checked, 20 December 2026), passed for the preview by Verus (1752). Native reader pending.
 hi:
