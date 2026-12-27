@@ -31,7 +31,7 @@ build_checked:
   by: Verus
   on: "2026-12-26"
   from_hash: "82985302"   # Verus 2026-12-26 12:56 under handoffs/2026-12-26_1256 (box "Replacing parts and sand.", Pip's Doc 1AZgQ3_…, modified 11:12 Pacific); English index.en.md on main 9682a7d
-  number_exceptions: ["2025"]   # PREVIEW ONLY, awaiting Verus: Pip repeats "2025" (the CAWST 2025 sheets) in the second sentence; English has it once. Not for main until Verus passes this line.
+  block_number_exceptions: {"3": ["2025"]}   # Verus PASS 2026-12-26 14:56 under handoffs/2026-12-26_1256: Pip names the CAWST 2025 sheets twice in block 3 ("Replacing parts and sand."), the English once. Held to block 3 only.
 ---
 **Categoria:** Água e saúde · **Origem:** University of Calgary, Canadá, primeiros testes na Nicarágua · **Maturidade:** usado em larga escala · **Confiança:** Moderada · **Licença:** instruções de construção gratuitas da CAWST · **Data da ficha:** 16 de novembro de 2026 · **Documentação:** UnaMente
 
