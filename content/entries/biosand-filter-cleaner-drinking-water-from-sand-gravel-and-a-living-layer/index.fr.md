@@ -15,7 +15,7 @@ setting: "Both"
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-11-17"
-live_updated_on: "2026-12-25"
+live_updated_on: "2026-12-26"
 source_page: "https://www.unamente.org/library/biosand-filter-cleaner-drinking-water-from-sand-gravel-and-a-living-layer"
 image_live: "https://images.squarespace-cdn.com/content/v1/6a4b0fb8c22bbc0ca4119515/1794935122288-FMJUEIGJ007BYAR4V72B/BIOSAND_2026-11-17b.jpg"
 place:
@@ -27,6 +27,11 @@ sources: []   # the entry's Sources line is in the body, copied unchanged
 translation:
   from_revision: "f342d8e"
   status: unchecked
+build_checked:
+  by: Verus
+  on: "2026-12-26"
+  from_hash: "82985302"   # Verus 2026-12-26 12:56 under handoffs/2026-12-26_1256 (box "Replacing parts and sand.", Pip's Doc 1AZgQ3_…, modified 11:12 Pacific); English index.en.md on main 9682a7d
+  block_number_exceptions: {"3": ["2025"]}   # Verus PASS 2026-12-26 14:56 under handoffs/2026-12-26_1256: Pip names the CAWST 2025 sheets twice in block 3 ("Replacing parts and sand."), the English once. Held to block 3 only.
 ---
 **Catégorie :** Eau et santé · **Origine :** University of Calgary, Canada, premiers essais au Nicaragua · **Maturité :** largement déployé · **Confiance :** Modérée · **Licence :** instructions de construction gratuites auprès de CAWST · **Date de la fiche :** 16 novembre 2026 · **Documentation :** UnaMente
 
@@ -58,8 +63,8 @@ A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water i
 
 **Le coût.** La fiche CAWST de 2025 indique 12 à 100 dollars des États-Unis, selon le matériau du corps du filtre et le coût de la main-d’œuvre. Sa fiche de 2009 indiquait 12 à 40 dollars pour un filtre en béton. Ces montants excluent la formation, le transport et l’accompagnement des familles. Il y a ensuite peu d’achats à faire. CAWST prévoit une durée de vie d’au moins dix ans.
 
-{{< build lang="en" >}}
-**Replacing parts and sand.** CAWST's 2025 sheets say the sand never needs replacing, and that the lid and diffuser may need replacing every few years. DINEPA, in Haiti, gives different advice in its 2013 sheet: renew part of the sand once a year by taking off the top 2 to 5 cm, and add clean sand when the sand bed is down to 60 cm. We give both, because the two do not agree.
+{{< build >}}
+**Remplacement des pièces et du sable.** Selon les fiches de CAWST de 2025, il n’est jamais nécessaire de remplacer le sable. Les fiches de CAWST de 2025 précisent aussi qu’il peut être nécessaire de remplacer le couvercle et le diffuseur à intervalles de quelques années. En Haïti, la DINEPA donne un conseil différent dans sa fiche de 2013. Elle recommande de renouveler une partie du sable une fois par an en retirant une épaisseur de 2 à 5 cm à la surface et d’ajouter du sable propre lorsque l’épaisseur du lit de sable est descendue à 60 cm. Nous présentons les deux recommandations parce qu’elles ne concordent pas.
 {{< /build >}}
 
 {{< build lang="en" >}}

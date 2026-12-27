@@ -78,8 +78,8 @@
       {{ else }}
         {{ $bc := $me.Params.build_checked | default dict }}
         {{ $valid := and $bc.by $bc.on (eq $bc.from_hash (substr (md5 .RawContent) 0 8)) }}
-        {{ $skip := $bc.number_exceptions | default slice }}
-        {{ range $i, $e := $E }}{{ $t := index $T $i }}
+        {{ $pageSkip := $bc.number_exceptions | default slice }}{{/* Verus 26 December 2026 14:56 (handoffs/2026-12-26_1256): an exception may be held to one block, build_checked.block_number_exceptions: {"3": ["2025"]} (blocks count from 1, as in the messages). */}}{{ $blockSkip := $bc.block_number_exceptions | default dict }}
+        {{ range $i, $e := $E }}{{ $t := index $T $i }}{{ $skip := $pageSkip }}{{ with index $blockSkip (string (add $i 1)) }}{{ $skip = $skip | append . }}{{ end }}
           {{ if index $e 1 }}{{ errorf "Build text: the English page of %q marks block %d lang=\"en\"; English blocks take no lang." $me.File.Path (add $i 1) }}{{ end }}
           {{ if index $t 1 }}
             {{ if ne (strings.TrimSpace (index $t 2)) (strings.TrimSpace (index $e 2)) }}
