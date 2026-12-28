@@ -13,6 +13,11 @@ maturity: "Scaled"
 setting: ""
 entry_type: "Technical"
 safety_figures: true
+safety_checked:
+  by: Verus
+  on: "2026-12-27"
+  from_hash: "f2d96578"   # gas-warning box only (box 1): Pip's French, checked by Contraste and Lupa, passed by Verus, handoffs/2026-12-27_1301
+  number_exceptions: []
 translation:
   from_revision: "4a4aeff"
   status: unchecked
@@ -36,16 +41,16 @@ Une communauté peut transformer ses propres déchets en combustible propre pour
 **What you need.** Feedstock — animal dung, human waste, and/or food and organic scraps. A sealed digester — a low-cost polyethylene tubular bag for a household, or a masonry fixed-dome tank for a community-scale plant. Water to mix the waste into a slurry, and gas piping to a burner. FAO's training manual, written for Nepal, recommends about 6 kg of cattle dung per cubic meter of digester per day, and a digester about 50 to 60 times the volume of slurry added each day; in other climates these numbers change. Once built, the gas itself costs nothing — but someone feeds it, carries water, and handles slurry every day; that is real labor, not “free energy.”
 {{< /build >}}
 
-{{< safety >}}
-**Before you build: the gas can burn, explode and kill.** Biogas is mostly methane, which catches fire when it mixes with air. It also carries hydrogen sulfide, a poisonous gas. The building manuals we link below say little about this.
+{{< safety translated="yes" >}}
+**Avant de construire le digesteur, sachez que le gaz peut brûler, exploser et tuer.** Le biogaz est surtout composé de méthane, qui prend feu quand il se mélange à l’air. Il contient aussi du sulfure d’hydrogène, un gaz toxique. Les manuels de construction dont vous trouverez les liens ci-dessous en parlent peu.
 
-- **Never go inside a digester, not even an empty one.** Dangerous gas stays at the bottom and in the leftover sludge. If a crust has to be broken, do it from outside with a pole. The SNV manual allows people in after 24 hours of airing, but the government of Ontario, Canada, warns that a digester that has just been emptied is still dangerous. Leave any work inside to people with the training and equipment for it.
-- **If someone collapses inside, do not go in after them.** Get fresh air to them from outside and call for emergency help at once.
-- **Look for leaks with soapy water, never with a flame.** Bubbles show where gas is escaping. Check every joint when it is installed, and again every three months.
-- **A smell of rotten eggs indoors can mean a leak.** Do not light anything. Get everyone out, close the gas valve, let the house air out, and repair the leak before you use the gas again. No smell does not mean no gas: at dangerous levels, hydrogen sulfide takes away your sense of smell.
-- **Keep flames and cigarettes away from the digester.** The US Environmental Protection Agency suggests 25 to 50 feet (about 8 to 15 meters).
-- **Cook where fresh air can come in.** One line in the SNV manual (page 52) says to use the stove in a closed room, to save heat. We advise against that.
-- **The first time you light the gas, stand to one side.** The flame can shoot up to a meter.
+- **N’entrez jamais dans un digesteur, même vide.** Du gaz dangereux reste au fond et dans les boues qui restent après la vidange. Si vous devez briser une croûte, faites-le de l’extérieur avec une perche. Le manuel de la SNV autorise l’entrée après 24 heures d’aération, mais le gouvernement de l’Ontario, au Canada, avertit qu’un digesteur qui vient d’être vidé reste dangereux. Confiez tout travail à l’intérieur à des personnes formées et équipées pour le faire.
+- **Si quelqu’un s’effondre à l’intérieur, n’entrez pas pour lui porter secours.** Depuis l’extérieur, faites parvenir de l’air frais à cette personne et appelez immédiatement les secours.
+- **Cherchez les fuites avec de l’eau savonneuse, jamais avec une flamme.** Les bulles indiquent où le gaz s’échappe. Vérifiez chaque raccord au moment de la pose, puis tous les trois mois.
+- **Une odeur d’œuf pourri dans la maison peut signaler une fuite.** N’allumez rien. Faites sortir tout le monde, fermez le robinet de gaz, laissez la maison s’aérer et réparez la fuite avant de réutiliser le gaz. Même si vous ne sentez rien, il peut y avoir du gaz. À des concentrations dangereuses, le sulfure d’hydrogène vous fait perdre l’odorat.
+- **Gardez les flammes et les cigarettes à distance du digesteur.** L’US Environmental Protection Agency suggère une distance de 25 à 50 pieds (environ 8 à 15 mètres).
+- **Faites la cuisine là où l’air frais peut entrer.** Une phrase du manuel de la SNV (page 52) recommande d’utiliser le réchaud dans une pièce fermée pour conserver la chaleur. Nous vous le déconseillons.
+- **La première fois que vous allumez le gaz, placez-vous sur le côté.** La flamme peut jaillir jusqu’à un mètre de haut.
 {{< /safety >}}
 
 {{< safety >}}

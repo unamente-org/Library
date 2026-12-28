@@ -250,3 +250,14 @@ p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 .no-sources .sources-omitted{display:block!important;font-style:italic}
 .print-choice small{color:#555}
 @media print{.print-choice{display:none}}
+/* Manuals to print (27 December 2026). */
+.manuals-list ul{list-style:none;padding:0}
+.manual{display:flex;gap:.8rem;align-items:flex-start;margin:.6rem 0;break-inside:avoid}
+.manual-qr{flex:none;width:84px;height:84px;image-rendering:pixelated}
+.manual-links{margin:.2rem 0}
+.manual-open{font-weight:600}
+.manual-url{font-size:.8em;color:#555;overflow-wrap:anywhere;word-break:break-all;margin:0}
+.print-manuals-note{border-left:3px solid currentColor;padding-left:.6rem}
+@media print{.manual-links{display:none}.print-manuals-note{display:none}}
+/* CORRECTION 27 December 2026: the print rule that hides site navigation (nav) also hid the book's contents list since 19 December. */
+@media print{.print-book nav.print-contents{display:block!important}}

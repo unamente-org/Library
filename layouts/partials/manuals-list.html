@@ -1,0 +1,31 @@
+{{- /* The manuals list, on screen (/print/manuals/) and at the back of the printed book. Each manual's title and address come from
+     data/manuals.yaml and must appear word for word in its entry's English text, or the build stops (Cimiento, 27 December 2026). */ -}}
+{{- $entries := slice -}}{{- $seen := dict -}}
+{{- range hugo.Data.manuals.manuals -}}{{- if not (index $seen .entry) -}}{{- $seen = merge $seen (dict .entry true) -}}{{- $entries = $entries | append .entry -}}{{- end -}}{{- end -}}
+{{- $pages := where (where site.RegularPages "Section" "entries") "Params.status" "published" -}}
+<div class="manuals-list">
+{{- range $eid := $entries -}}
+  {{- $p := index (where $pages "Params.id" $eid) 0 -}}
+  {{- if not $p -}}{{- errorf "data/manuals.yaml lists entry %q, which is not a published entry." $eid -}}{{- end -}}
+  <section class="manual-entry">
+    <h3><a href="{{ $p.Permalink }}">{{ $p.Title }}</a></h3>
+    <ul>
+    {{- range where hugo.Data.manuals.manuals "entry" $eid -}}
+      {{- if not (strings.Contains $p.RawContent .title) -}}{{- errorf "data/manuals.yaml: the title %q is not in the English text of %q. Copy it exactly from the entry." .title $eid -}}{{- end -}}
+      {{- with .url -}}{{- if not (strings.Contains $p.RawContent .) -}}{{- errorf "data/manuals.yaml: the address %q is not in the English text of %q." . $eid -}}{{- end -}}{{- end -}}
+      {{- with .note -}}{{- if not (strings.Contains $p.RawContent .) -}}{{- errorf "data/manuals.yaml: the note %q is not in the English text of %q. Copy it exactly from the entry." . $eid -}}{{- end -}}{{- end -}}
+      {{- with .archived -}}{{- if not (strings.Contains $p.RawContent .) -}}{{- errorf "data/manuals.yaml: the archived address %q is not in the English text of %q." . $eid -}}{{- end -}}{{- end -}}
+      {{- $open := .url | default .archived -}}
+      <li class="manual">
+        {{- with images.QR $open (dict "targetDir" "qr" "scale" 2 "level" "medium") }}<img class="manual-qr" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="QR code for this manual">{{ end }}
+        <div class="manual-text">
+          <em>{{ .title }}</em>{{ with .note }} <span class="manual-note">({{ . }})</span>{{ end }}{{ with .language }} <span class="manual-lang">({{ $.P.manuals_language }} {{ . }})</span>{{ end }}
+          <p class="manual-links"><a class="manual-open" href="{{ $open }}" target="_blank" rel="noopener">{{ $.P.manuals_open }}</a>{{ if and .url .archived }} · <a href="{{ .archived }}" target="_blank" rel="noopener">{{ $.P.manuals_archived }}</a>{{ end }}</p>
+          <p class="manual-url print-url">{{ $open }}</p>
+        </div>
+      </li>
+    {{- end }}
+    </ul>
+  </section>
+{{- end }}
+</div>

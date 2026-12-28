@@ -1,0 +1,7 @@
+{{ define "main" }}{{ $P := hugo.Data.print }}
+<article class="print-manuals">
+  <h1>{{ .Title }}</h1>
+  {{ with $P.manuals_intro }}<div class="manuals-intro">{{ . | markdownify }}</div>{{ end }}
+  {{ partial "manuals-list.html" (dict "P" $P) }}
+</article>
+{{ end }}

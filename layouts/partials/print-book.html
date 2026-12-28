@@ -25,6 +25,7 @@
 <article class="print-book">
   <div class="print-screen-note">
     <p>This page is made for printing{{ with $cat }} the {{ . }} section of the library{{ else }} the whole library{{ end }}. In the print box, choose two-sided and black and white.</p>
+    <p class="print-manuals-note">{{ $P.manuals_screen_note | markdownify }}</p>
     <p class="print-choice"><label><input type="checkbox" id="print-sources" checked> {{ $P.sources_choice }}</label><br><small>{{ $P.sources_choice_note }}</small></p>
     <p><button type="button" class="print-now" onclick="window.print()">Print</button></p>
   </div>
@@ -35,6 +36,7 @@
     <p class="print-site">https://library.unamente.org</p>
     <p class="print-warning">{{ replace $P.cover_warning "{date}" (printf `<span class="print-date">%s</span>` $built) | safeHTML }}</p>
     {{ with $P.intro }}<div class="print-intro">{{ . | markdownify }}</div>{{ end }}
+    {{ with $P.manuals_cover_line }}<p class="print-manuals-line">{{ . }}</p>{{ end }}
   </section>
   <nav class="print-contents" aria-label="{{ $P.contents_heading }}">
     <h2>{{ $P.contents_heading }}</h2>
@@ -45,6 +47,13 @@
   <section class="print-group" id="g-{{ .id }}">
     <h2 class="print-group-head">{{ .name }}</h2>
     {{ range .entries }}{{ partial "print-entry.html" (dict "p" . "built" $built "P" $P) }}{{ end }}
+  </section>
+  {{ end }}
+  {{ if not $cat }}
+  <section class="print-group print-manuals-back" id="g-manuals">
+    <h2 class="print-group-head">{{ $P.manuals_heading }}</h2>
+    <p>{{ $P.manuals_back_line }}</p>
+    {{ partial "manuals-list.html" (dict "P" $P) }}
   </section>
   {{ end }}
   {{ if and (not $cat) $pk }}
