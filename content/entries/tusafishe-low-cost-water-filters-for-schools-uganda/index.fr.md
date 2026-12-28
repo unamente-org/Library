@@ -27,6 +27,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []   # the entry's Sources line is in the body, in English, unchanged
+live_updated_on: "2026-12-27"
 ---
 Une entreprise sociale ougandaise fabrique et installe des filtres à eau à bas coût pour les écoles et les communautés.
 
