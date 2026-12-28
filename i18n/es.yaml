@@ -64,6 +64,8 @@ h_knowledge: "El saber"
 h_voice: "Voz de los guardianes"
 h_basis: "Base"
 h_entry_date: "Fecha de la entrada"
+# Date layout for template-printed dates (Verus, 28 December 2026, handoffs/2026-12-27_2016): «23 de noviembre de 2026». Other languages keep "2 January 2006".
+date_long: "2 de January de 2006"
 h_documented_by: "Documentado por"
 h_origin: "Origen"
 h_licence: "Licencia"
