@@ -32,6 +32,7 @@ safety_checked:
   on: "2026-12-27"
   from_hash: "55ccfb33"   # same; warning read by Lupa and Contraste (Verus 14:58)
   number_exceptions: []
+live_updated_on: "2026-12-27"
 ---
 Nổi trên mặt nước ruộng lúa, cây bèo hoa dâu nhỏ bé làm được một việc đặc biệt. Nhờ vi khuẩn sống cộng sinh, bèo lấy đạm trực tiếp từ không khí. Đó cũng chính là chất dinh dưỡng mà nông dân phải bỏ tiền mua trong từng bao phân. Từ hàng trăm năm nay, nông dân trồng lúa ở châu Á đã dùng bèo làm phân xanh sống ngay trên ruộng và làm thức ăn cho vật nuôi mà không phải mua giống hay phân bón. Từ khi có phân hóa học, người ta ít dùng bèo hơn. Nay khí hậu thay đổi và giá phân bón khiến bà con quay lại nuôi bèo.
 

@@ -15,6 +15,7 @@ entry_type: "Technical"
 entry_date: "2026-12-11"
 documented_by: "UnaMente"
 published_on: "2026-12-11"
+live_updated_on: "2026-12-27"
 place:
   country: "not stated"
   region: "Asia, where most guides come from; field studies worldwide"
