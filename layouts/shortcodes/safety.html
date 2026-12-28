@@ -42,16 +42,15 @@
   {{- $nr := $sc.native_reader | default dict -}}
   {{- $pending := and (not (in (slice "es" "fr") $p.Language.Lang)) (not (and $nr.name $nr.on)) -}}
 <div class="safety-box safety-translated">
-{{- if $pending -}}
-{{- $b := index hugo.Data.translated_banner $p.Language.Lang -}}
-{{- $en := index hugo.Data.translated_banner "en" -}}
-{{- $note := "" -}}{{- with $b -}}{{- $note = .safety_native_pending -}}{{- end -}}
-<p class="safety-note">{{ $note | default $en.safety_native_pending }}</p>
-{{- end }}
 <div class="safety-text">
 {{ $html }}
 </div>
 {{- if $pending -}}
+{{- /* Order (Verus, 27 December 2026 18:56, handoffs/2026-12-27_0848): the translation, then the pending note, then the English, as in with-english. */ -}}
+{{- $b := index hugo.Data.translated_banner $p.Language.Lang -}}
+{{- $en := index hugo.Data.translated_banner "en" -}}
+{{- $note := "" -}}{{- with $b -}}{{- $note = .safety_native_pending -}}{{- end }}
+<p class="safety-note">{{ $note | default $en.safety_native_pending }}</p>
 {{- $openers := findRE `\{\{<\s*(?:safety|build)\b[^>]*>\}\}` $p.RawContent -}}
 {{- $n := 0 -}}{{- range $i, $o := $openers -}}{{- if and (lt $i $.Ordinal) (strings.Contains $o "safety") -}}{{- $n = add $n 1 -}}{{- end -}}{{- end -}}
 {{- range $p.Translations -}}{{- if eq .Language.Lang site.Params.defaultLang -}}

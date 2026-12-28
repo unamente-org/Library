@@ -60,6 +60,14 @@ disableKinds = ["taxonomy", "term"]
     label = "हिन्दी"
     locale = "hi"
     weight = 5
+  # Vietnamese (Daniela, 27 December 2026, 08:46, via Verus handoff 2026-12-27_0848): Azolla and Growing Rice with Less Water, whole pages,
+  # status: unchecked until the native Vietnamese reader has read each page. Live labelled not checked (Verus 14:58, 16:59, 18:56; Umbral named it 22:27).
+  # Interface strings fall back to English until Pip's arrive (i18n/vi.yaml).
+  [languages.vi]
+    title = "UnaMente Library"
+    label = "Tiếng Việt"
+    locale = "vi"
+    weight = 6
   # Further languages are added here, one block each.
   # Right-to-left languages add: direction = "rtl"
 
