@@ -29,7 +29,7 @@ build_checked:
   on: "2026-12-28"
   from_hash: "41af4592"   # Verus under handoffs/2026-12-28_0858, against the English on main (last change 3099343)
   number_exceptions: []
-  block_number_exceptions: {"1": ["3"]}   # PENDING Verus (asked under handoffs/2026-12-28_0858): the English names "sheet 3" twice; Verus's own Spanish says «hoja 3» and then «esa hoja», so one 3 fewer, same meaning. Not for main until he confirms.
+  block_number_exceptions: {"1": ["3"]}   # Passed by Verus, 2026-12-28 (handoffs/2026-12-28_0858, 10:56): the English names "sheet 3" twice; the Spanish says «hoja 3» and then «esa hoja», so one 3 fewer, same meaning.
 safety_checked:
   by: Verus
   on: "2026-12-28"
