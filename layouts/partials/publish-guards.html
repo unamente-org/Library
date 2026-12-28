@@ -162,8 +162,11 @@
   {{ with .Params.licence }}
     {{ errorf "Lane 2 entry %q has a licence line. Custodians' knowledge is not ours to license; remove it." $.File.Path }}
   {{ end }}
-  {{ if not (and (strings.Contains .RawContent "take it down") (strings.Contains .RawContent "act on what you tell us")) }}
-    {{ errorf "Lane 2 entry %q: the standing invitation to the custodians (protocol section 6) must contain both commitments, \"take it down\" and \"act on what you tell us\"." .File.Path }}
+  {{- /* The two commitments, per language (Cimiento, 27 December 2026: the Spanish pair is from the Crianza del Agua page Daniela read, 18:28; waits for Verus's word). A language with no pair here fails, as before. */ -}}
+  {{ $commit := dict "en" (slice "take it down" "act on what you tell us") "es" (slice "retiremos la ficha" "Actuaremos según lo que usted nos pida") }}
+  {{ $pair := index $commit .Language.Lang | default (index $commit "en") }}
+  {{ if not (and (strings.Contains .RawContent (index $pair 0)) (strings.Contains .RawContent (index $pair 1))) }}
+    {{ errorf "Lane 2 entry %q: the standing invitation to the custodians (protocol section 6) must contain both commitments, %q and %q." .File.Path (index $pair 0) (index $pair 1) }}
   {{ end }}
   {{ with .Params.trust }}
     {{ errorf "Lane 2 entry %q has a trust value. Preserved Knowledge has no trust tier; use custodian_voice instead, and remove the trust line." $.File.Path }}
