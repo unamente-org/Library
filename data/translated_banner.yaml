@@ -59,3 +59,17 @@ hi:
 es:
   safety_note: "Esta instrucción de seguridad está en inglés. Una palabra equivocada aquí podría hacerle daño a alguien, y ninguna persona ha comprobado todavía una traducción de esta instrucción. Si no lee bien en inglés, por favor, pídale a alguien que sí lo lea bien que lea la instrucción con usted."
   build_note: "Esta parte de la página sigue en inglés porque ninguna persona ha comprobado todavía una traducción de esta parte. Si no lee bien en inglés, por favor, pídale a alguien que sí lo lea bien que lea la instrucción con usted."
+# Vietnamese: notices from Lupa's checked Doc 1lQis5… (2026-12-27_1015), copied by script; Verus 13:01 and 14:58 (handoffs/2026-12-27_0848); Contraste read safety_note, build_note and safety_native_pending. Native Vietnamese review pending. Preview only.
+vi:
+  heading: "Trang này do chương trình trí tuệ nhân tạo (AI) dịch"
+  p1: "Một chương trình AI đã dịch trang này từ tiếng Anh. Chưa có người kiểm tra bản dịch nên có thể còn chỗ dùng từ chưa đúng. Bản chúng tôi đã kiểm tra là bản tiếng Anh."
+  p2: "Nếu đây là ngôn ngữ của bạn, mong bạn giúp chúng tôi sửa bản dịch. Bạn có thể gửi nội dung cần sửa hoặc góp ý qua biểu mẫu liên hệ của chúng tôi tại [https://www.unamente.org/contact](https://www.unamente.org/contact), hoặc viết thư đến [info@unamente.org](mailto:info@unamente.org)."
+  read_english: "Đọc trang này bằng tiếng Anh"
+  how_ai: "Chúng tôi sử dụng AI như thế nào"
+  checked_heading: "Trang này do chương trình AI dịch và đã được một người kiểm tra"
+  checked_text: "Một chương trình AI đã dịch trang này từ tiếng Anh. Sau đó, {name} đã đọc và sửa bản dịch vào ngày {date}. Nếu thấy có lỗi, xin báo cho chúng tôi qua biểu mẫu liên hệ tại [https://www.unamente.org/contact](https://www.unamente.org/contact), hoặc viết thư đến [info@unamente.org](mailto:info@unamente.org)."
+  checked_anon: "Một người nói thạo ngôn ngữ này"
+  safety_note: "Hướng dẫn an toàn này được viết bằng tiếng Anh. Chỉ một từ sai ở đây cũng có thể khiến ai đó bị thương. Chưa có người kiểm tra bản dịch của hướng dẫn này. Nếu bạn không đọc thạo tiếng Anh, xin nhờ người đọc thạo tiếng Anh cùng đọc phần này với bạn."
+  build_note: "Phần này của trang vẫn để bằng tiếng Anh vì chưa có người kiểm tra bản dịch. Nếu bạn không đọc thạo tiếng Anh, xin nhờ người đọc thạo tiếng Anh cùng đọc phần này với bạn."
+  safety_checked: "Hướng dẫn an toàn này đã được dịch, sau đó được {name} kiểm tra vào ngày {date}. Bản tiếng Anh nằm ngay bên dưới để bạn đối chiếu."
+  safety_native_pending: "Cảnh báo này chưa được người bản ngữ kiểm tra. Bản gốc tiếng Anh nằm ngay bên dưới."

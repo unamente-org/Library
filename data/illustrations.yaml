@@ -99,6 +99,7 @@ azolla-a-water-fern-that-fertilizes-a-rice-paddy-for-free:
   ai_generated: true
   status: current   # flower-free version live on unamente.org since 22 November 2026 (read in the live feed)
   alt: "Cutaway of a flooded rice paddy covered in a floating mat of small azolla ferns, with a close-up circle showing the fern and its roots in the water, and ducks swimming among the rice."
+  alt_vi: "Hình cắt ngang ruộng lúa ngập nước, trên mặt nước là thảm bèo hoa dâu nhỏ li ti. Hình tròn phóng to cho thấy cây bèo và rễ bèo trong nước. Đàn vịt bơi giữa những cây lúa."   # Pip, checked by Lupa (Drive 1lQis5…, 2026-12-27_1015); Verus 13:01, preview
 
 push-pull-companion-planting-that-beats-two-pests-at-once:
   file: "push-pull-companion-planting-that-beats-two-pests-at-once.jpg"
@@ -280,6 +281,8 @@ growing-rice-with-less-water-alternate-wetting-and-drying:
   alt: "Rows of young rice plants in a field with no standing water, the dark soil damp and finely cracked. In front, a plastic pipe sticks up from the soil. A cutaway below the ground shows the buried part of the pipe full of small holes, with water inside sitting well below the soil surface, among the rice roots."
   caption_hi: "खेत में लगी नली दिखाती है कि पानी मिट्टी की सतह से कितना नीचे चला गया है। जब पानी सतह से लगभग 15 cm नीचे पहुँच जाए, तो खेत में फिर से पानी भरें।"   # Pip, checked by Lupa 20 December 2026; Verus 1752
   alt_hi: "खेत में धान के छोटे पौधों की कतारें हैं। खेत में पानी खड़ा नहीं है। गहरे रंग की मिट्टी नम है और उसमें बारीक दरारें हैं। सामने मिट्टी से प्लास्टिक का एक पाइप निकला है। ज़मीन के नीचे का हिस्सा काटकर दिखाया गया है। पाइप के दबे हुए हिस्से में बहुत से छोटे छेद हैं और उसके अंदर पानी मिट्टी की सतह से काफ़ी नीचे, धान की जड़ों के बीच है।"   # Pip, checked by Lupa 20 December 2026, passed by Verus for the preview
+  caption_vi: "Ống theo dõi mực nước trong ruộng cho biết nước đã rút xuống bao xa dưới mặt đất. Khi mực nước xuống khoảng 15 cm dưới mặt đất, hãy cho nước ngập ruộng trở lại."   # Pip, checked by Lupa (Drive 1lQis5…, 2026-12-27_1015); Verus 13:01, preview
+  alt_vi: "Những hàng lúa non trên thửa ruộng không có nước đọng. Đất sẫm màu, còn ẩm và có những vết nứt nhỏ. Phía trước có một ống nhựa nhô lên khỏi mặt đất. Hình cắt dọc dưới mặt đất cho thấy phần ống chôn giữa rễ lúa có nhiều lỗ nhỏ, mực nước trong ống thấp hơn mặt đất khá nhiều."   # same
 
 za-pits-bringing-dead-soil-back-to-life:
   file: "za-pits-bringing-dead-soil-back-to-life.jpg"
