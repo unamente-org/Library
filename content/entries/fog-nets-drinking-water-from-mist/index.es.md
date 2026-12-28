@@ -14,7 +14,7 @@ setting: "Rural"
 entry_type: "Technical"
 safety_figures: true
 translation:
-  from_revision: "461577e"
+  from_revision: "880fe96"   # English on main with the inventor's story and yield range (Edits 1 to 4, handoffs/2026-12-27_1459)
   status: unchecked
 place:
   country: "not stated"
