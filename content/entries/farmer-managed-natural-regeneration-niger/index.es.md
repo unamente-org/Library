@@ -28,6 +28,7 @@ build_checked:
   by: Verus
   on: "2026-12-27"
   from_hash: "c448afb4"   # Verus PASS 2026-12-27 11:26 under handoffs/2026-12-27_1126 (all 4 build blocks); English index.en.md with the millet words (scaffold cdf48af)
+live_updated_on: "2026-12-27"
 ---
 **Categoría:** Suelo y alimentación · **Origen:** Regiones de Maradi, Zinder y Tahoua, Níger · **Etapa:** Implementada a gran escala · **Nivel de confianza:** Sólida, con una afirmación menos sólida que se señala más adelante · **Licencia:** No pertenece a nadie · **Fecha de la ficha:** 27 de noviembre de 2026 · **Documentado por:** UnaMente
 
