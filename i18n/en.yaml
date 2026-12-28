@@ -92,6 +92,13 @@ wwk_summarized_by: "Summarized by"
 wwk_stale: "Our search for this page is more than a year old."
 wwk_changes: "Changes to this page"
 wwk_none_yet: "No pages yet. The first one is being researched and checked."
+# Guides (Cimiento, 28 December 2026; Verus 00:57 under handoffs/2026-12-27_2014: preview only). PLACEHOLDER WORDS:
+# the section's name and the box's words are Daniela's to decide when she reads the first guide's text.
+guide_name: "Guides"
+guide_box: "How to do it"
+guide_used_in: "Used in"
+guide_in_english: "(in English)"
+guide_none_yet: "No guides yet."
 # Year-end donate box (Alba, 7 December 2026; Verus list check pending)
 donate_box_line: "Found this useful? Help keep the library lights on."
 donate_box_button: "Make a Donation"

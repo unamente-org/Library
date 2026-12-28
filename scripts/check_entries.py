@@ -85,5 +85,39 @@ if _r.returncode and _branch == "live":          # the branch Cimiento pushes to
 elif _r.returncode:                                # preview: dated when it reaches main
     print("Note: some pages differ from main; Cimiento stamps live_updated_on when they reach main.")
 
+# Guides (Cimiento, 28 December 2026; Verus 00:57 under handoffs/2026-12-27_2014): a method several entries use, not an entry.
+# Each guide has an id and an allowed status, no lane, trust, maturity or category line, and a Sources section once published.
+# Every id in an entry's guides: line must be a guide; a published entry may point only to a published guide.
+groot = root.parent / "guides"
+guides = {}
+for f in sorted(groot.glob("*/index.*.md")):
+    text = f.read_text(encoding="utf-8")
+    m = re.match(r"^---\n(.*?)\n---\n(.*)$", text, re.S)
+    rel = f.relative_to(root.parent.parent)
+    if not m:
+        print(f"{rel}: no front matter"); problems += 1; continue
+    front, body = m.group(1), m.group(2)
+    gid, status = field(front, "id"), field(front, "status")
+    issues = []
+    if not gid: issues.append("no id")
+    if status not in STATUSES: issues.append(f"status {status!r} is not one of {sorted(STATUSES)}")
+    for key in ("lane", "trust", "maturity", "category"):
+        if re.search(rf"^{key}:", front, re.M): issues.append(f"a guide has no {key} (remove the {key} line)")
+    if status == "published" and not re.search(r"(?m)^#{2,4} (Sources|Fuentes|Sources|Fontes)\b|^\*\*(Sources|Fuentes|Fontes):?\*\*", body) \
+            and not re.search(r"(?m)^sources:\s*\n\s+- ", front):
+        issues.append("a published guide needs a Sources section")
+    for i in issues: print(f"{rel}: {i}")
+    problems += len(issues)
+    if f.name == "index.en.md" and gid: guides[gid] = status
+for f in sorted(root.glob("*/index.en.md")):
+    front = f.read_text(encoding="utf-8").partition("\n---")[0]
+    m = re.search(r"^guides:\s*\[(.*?)\]", front, re.M)
+    if not m: continue
+    for gid in re.findall(r'"([^"]+)"', m.group(1)):
+        if gid not in guides:
+            print(f"{f.parent.name}: guides: names {gid!r}, but no English guide has that id."); problems += 1
+        elif field(front, "status") == "published" and guides[gid] != "published":
+            print(f"{f.parent.name}: points to guide {gid!r}, which is not published yet."); problems += 1
+
 print(f"{problems} problem(s) found." if problems else "All entries pass the checks.")
 sys.exit(1 if problems else 0)

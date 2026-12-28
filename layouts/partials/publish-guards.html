@@ -109,7 +109,7 @@
 {{ end }}
 {{- /* Unpublished entries never go live by accident: outside the test build, any entry whose status is not
      "published" must also say build: {render: never, list: never}, or the build stops. */ -}}
-{{ if and (not site.Params.testBuild) (ne .Params.status "published") (or (and (eq .Kind "page") (in (slice "entries" "calling-all-minds" "what-we-know") .Section)) (and (eq .Kind "section") (eq .Section "calling-all-minds"))) }}
+{{ if and (not site.Params.testBuild) (ne .Params.status "published") (or (and (eq .Kind "page") (in (slice "entries" "calling-all-minds" "what-we-know" "guides") .Section)) (and (eq .Kind "section") (eq .Section "calling-all-minds"))) }}
   {{ errorf "Unpublished entry %q (status %q) would get a public page. Add  build: {render: never, list: never}  to its header, or set its status to published once it has passed the gates." .File.Path .Params.status }}
 {{ end }}
 {{- /* Calling All Minds rules (proposal 20b, Daniela 20 November 2026). Each one stops the build with a message. */ -}}

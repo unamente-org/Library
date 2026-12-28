@@ -1,0 +1,28 @@
+{{ define "main" }}
+{{- /* Guide page type (Cimiento's proposal under handoffs/2026-12-27_2014; Verus, 28 December 2026, 00:57: accepted for the preview only).
+     A method that several entries use, not an entry: no lane, no trust badge, no maturity, no licence line.
+     Steps go in build boxes and warnings in safety boxes (the shortcodes), under the same publish guards as entries.
+     "Used in" is built from the entries' guides: header lines, so it cannot go out of date. */ -}}
+<article class="entry guide">
+  {{ if .Params.test }}<p class="testnote">This is a test page with placeholder text. It is not a real guide.</p>{{ end }}
+  {{ partial "translation-notice.html" . }}
+  <h1>{{ .Title }}</h1>
+  <p class="guide-label"><strong>{{ T "guide_name" }}</strong></p>
+
+  {{ partial "content.html" .Content }}
+
+  {{- $id := .Params.id }}{{ $lang := .Language.Lang }}{{ $used := slice }}
+  {{- /* Entries that point here: the English entry carries the guides: line; show the reader's language when that page exists. */ -}}
+  {{- range where (where (index hugo.Sites 0).RegularPages "Section" "entries") "Params.status" "published" }}
+    {{- if in (.Params.guides | default slice) $id }}{{ $e := . }}{{ range .Translations }}{{ if eq .Language.Lang $lang }}{{ $e = . }}{{ end }}{{ end }}{{ $used = $used | append $e }}{{ end }}
+  {{- end }}
+  {{- with $used }}
+  <section class="related guide-used" aria-label="{{ T "guide_used_in" }}">
+    <h2>{{ T "guide_used_in" }}</h2>
+    <ul>{{ range . }}<li><a href="{{ .RelPermalink }}"{{ if ne .Language.Lang $lang }} hreflang="{{ .Language.Lang }}"{{ end }}>{{ .Title }}</a>{{ if ne .Language.Lang $lang }} {{ T "guide_in_english" }}{{ end }}</li>{{ end }}</ul>
+  </section>
+  {{- end }}
+
+  {{ partial "sources.html" . }}
+</article>
+{{ end }}

@@ -46,6 +46,18 @@
   {{- $box := partial "donate-box.html" . | string }}{{ $c := .Content }}{{ $placed := false }}
   {{- $srcRE := `(<h[2-4] id="(?:sources|fuentes)"|<p>(?:<em>|<strong>)?(?:Sources|Fuentes)\b)` }}
   {{- if and (trim $box " \n") (findRE $srcRE $c 1) }}{{ $c = replaceRE $srcRE (printf "%s\n${1}" $box) $c 1 }}{{ $placed = true }}{{ end }}
+  {{- /* Guides box (Cimiento, 28 December 2026; handoffs/2026-12-27_2014): right after the "How it works" section. The place is found on the
+       English page (the heading after the one with id how-it-works) and used by position on a translation, whose headings are translated.
+       If the English page has no how-it-works heading, the box goes before the page text. Empty for every entry without a guides: line. */ -}}
+  {{- $gb := partial "guides-box.html" . | string }}
+  {{- if trim $gb " \n" }}
+    {{- $enC := .Content }}{{ range .Translations }}{{ if eq .Language.Lang site.Params.defaultLang }}{{ $enC = .Content }}{{ end }}{{ end }}
+    {{- $hRE := `<h[2-4] id="[^"]*"` }}{{ $enH := findRE $hRE $enC }}{{ $k := -1 }}
+    {{- range $i, $h := $enH }}{{ if eq $h `<h3 id="how-it-works"` }}{{ $k = $i }}{{ end }}{{ if eq $h `<h2 id="how-it-works"` }}{{ $k = $i }}{{ end }}{{ end }}
+    {{- $myH := findRE $hRE $c }}
+    {{- if and (ge $k 0) (lt (add $k 1) (len $myH)) }}{{ $at := index $myH (add $k 1) }}{{ $c = replace $c $at (printf "%s\n%s" $gb $at) 1 }}
+    {{- else }}{{ $c = printf "%s\n%s" $gb $c }}{{ end }}
+  {{- end }}
   {{ partial "content.html" $c }}
   {{- /* Related entries (Verus 0945, 23 November 2026): companion traditions, linked but never presented as one practice. Ids in related:. */ -}}
   {{- $rel := slice }}{{ range (.Params.related | default slice) }}{{ with where (where site.RegularPages "Section" "entries") "Params.id" . }}{{ with index . 0 }}{{ if or site.Params.testBuild (eq .Params.status "published") }}{{ $rel = $rel | append . }}{{ end }}{{ end }}{{ end }}{{ end }}

@@ -1,0 +1,21 @@
+{{- /* "How to do it" box on an entry (Cimiento's proposal under handoffs/2026-12-27_2014, point 3; Verus 00:57, 28 December 2026: yes to the guides: header line).
+     Only the English entry needs the guides: line; translations read it from there. Shows nothing when no guides: line exists,
+     so no page changes until an entry gets one. Links to the guide in the page's own language, or the English guide marked "(in English)".
+     The box's words are placeholders until Daniela reads the guide's text. */ -}}
+{{- $p := . }}{{ $ids := .Params.guides }}
+{{- if not $ids }}{{ range .Translations }}{{ if eq .Language.Lang site.Params.defaultLang }}{{ $ids = .Params.guides }}{{ end }}{{ end }}{{ end }}
+{{- $links := slice }}
+{{- range ($ids | default slice) }}{{ $id := . }}
+  {{- $en := where (where (index hugo.Sites 0).RegularPages "Section" "guides") "Params.id" $id }}
+  {{- if not $en }}{{ errorf "%s names guide %q in its guides: line, but no guide has that id." $p.File.Path $id }}{{ end }}
+  {{- with $en }}{{ $g := index . 0 }}
+    {{- if and (not site.Params.testBuild) (ne $g.Params.status "published") (eq $p.Params.status "published") }}{{ errorf "%s points to guide %q, which is not published yet. An entry gets the guides: line only after the guide has passed (Verus, 28 December 2026)." $p.File.Path $id }}{{ end }}
+    {{- $t := $g }}{{ range $g.Translations }}{{ if eq .Language.Lang $p.Language.Lang }}{{ $t = . }}{{ end }}{{ end }}
+    {{- $links = $links | append (dict "page" $t "other" (ne $t.Language.Lang $p.Language.Lang)) }}
+  {{- end }}
+{{- end }}
+{{- with $links }}
+<aside class="guide-box" aria-label="{{ T "guide_box" }}">
+  {{ range . }}<p><strong>{{ T "guide_box" }}:</strong> <a href="{{ .page.RelPermalink }}"{{ if .other }} hreflang="{{ .page.Language.Lang }}"{{ end }}>{{ .page.Title }}</a>{{ if .other }} {{ T "guide_in_english" }}{{ end }}</p>{{ end }}
+</aside>
+{{- end }}
