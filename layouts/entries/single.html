@@ -21,7 +21,7 @@
       {{ with .Params.knowledge }}<tr><th>{{ T "h_knowledge" }}</th><td>{{ . | markdownify }}</td></tr>{{ end }}
       {{ with .Params.custodian_voice }}<tr><th>{{ T "h_voice" }}</th><td>{{ (T (printf "v_%s" .)) | default . }}</td></tr>{{ end }}
       {{ with .Params.basis }}<tr><th>{{ T "h_basis" }}</th><td>{{ (T (printf "v_%s" (strings.FirstUpper .))) | default . }}{{ with $.Params.basis_note }}. <strong>{{ . | markdownify }}</strong>{{ end }}</td></tr>{{ end }}
-      {{ with .Params.entry_date }}<tr><th>{{ T "h_entry_date" }}</th><td>{{ time.Format ((T "date_long") | default "2 January 2006") . }}</td></tr>{{ end }}
+      {{ with .Params.entry_date }}<tr><th>{{ T "h_entry_date" }}</th><td>{{ time.Format (cond (eq site.Language.Lang "es") "2 de January de 2006" "2 January 2006") . }}</td></tr>{{ end }}
       {{ with .Params.documented_by }}<tr><th>{{ T "h_documented_by" }}</th><td>{{ . }}</td></tr>{{ end }}
     </table>
     {{- /* Optional longer section (Daniela, 22 November 2026): when the custodians need more than the box holds, the entry text has a "## Custodians" heading and the box links to it. */ -}}
