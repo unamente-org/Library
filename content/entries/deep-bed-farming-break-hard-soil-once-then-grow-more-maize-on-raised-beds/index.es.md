@@ -32,7 +32,7 @@ build_checked:
   from_hash: "8f81e41e"   # Verus build pass 27 December 2026 under handoffs/2026-12-27_2002 (four build boxes, Daniela's wording); English on main f584128
   number_exceptions: ["4"]   # vetiver roots "hasta 4 m": deliberately more than today's English (Verus, handoffs/2026-12-27_2002); drop once the English carries it (handoffs/2026-12-27_1951)
 ---
-**Categoría:** Suelo y alimentación · **Origen:** Malawi, donde Tiyeni desarrolló y enseña el método · **Grado de desarrollo:** Ha dado resultado en su entorno de origen · **Nivel de confianza:** Moderado · **Licencia:** El manual de campo se puede descargar gratis de Tiyeni (© Tiyeni 2023) · **Fecha de la ficha:** 5 de diciembre de 2026 · **Documentado por:** UnaMente
+**Categoría:** Suelo y alimentación · **Origen:** Malawi, donde Tiyeni desarrolló y enseña el método · **Etapa:** Comprobada en un solo país · **Nivel de confianza:** Moderada · **Licencia:** El manual de campo se puede descargar gratis de Tiyeni (© Tiyeni 2023) · **Fecha de la ficha:** 5 de diciembre de 2026 · **Documentado por:** UnaMente
 
 ### La historia
 
