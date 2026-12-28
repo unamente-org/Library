@@ -1,0 +1,3 @@
+# Hindi interface strings. Empty until Pip translates them (Lupa checks, C passes; Cimiento adds them here).
+# Every missing string falls back to English (i18n/en.yaml), so the site works meanwhile.
+hi_file_note: "Interface strings to come from Pip (Lupa checks, C passes). Unused by templates."

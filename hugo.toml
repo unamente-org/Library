@@ -52,6 +52,14 @@ disableKinds = ["taxonomy", "term"]
     label = "Português"
     locale = "pt"
     weight = 4
+  # Hindi (Daniela, 18 December 2026, 19:08, via Verus handoff 2026-12-18_1909): three entries for her friend's trip to India.
+  # Pip translates, Lupa checks, C passes; pages stay status: unchecked until a native Hindi reader has read them.
+  # Title stays English until Pip's interface text arrives (i18n/hi.yaml falls back to English for every missing string).
+  [languages.hi]
+    title = "UnaMente Library"
+    label = "हिन्दी"
+    locale = "hi"
+    weight = 5
   # Further languages are added here, one block each.
   # Right-to-left languages add: direction = "rtl"
 

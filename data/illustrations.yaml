@@ -165,6 +165,7 @@ treadle-pump-irrigation-by-foot:
   ai_generated: true
   status: current
   alt: "Diagram of a person standing on the foot pedals of a two-cylinder treadle pump that draws water up an intake pipe and pushes it along a delivery pipe into an irrigation channel beside a crop; labels name each part."
+  alt_hi: "चित्र में एक व्यक्ति दो सिलिंडर वाले पंप के पैडलों पर खड़ा है। पंप एक पाइप से पानी ऊपर खींचता है और दूसरे पाइप से उसे फ़सल के पास की सिंचाई की नाली में भेजता है। हर पुर्ज़े का नाम लिखा है।"   # Pip, checked by Lupa 20 December 2026, passed by Verus for the preview
 
 beehive-fences-keeping-elephants-out-with-bees:
   file: "beehive-fences-keeping-elephants-out-with-bees.jpg"
@@ -173,6 +174,7 @@ beehive-fences-keeping-elephants-out-with-bees:
   ai_generated: true
   status: current
   alt: "Two views of a fence of hanging beehives and dummy hives linked by a wire along the edge of a farm: an elephant approaches, then turns away when the wire disturbs the bees; a jar of honey shows the harvest."
+  alt_hi: "खेत की मेड़ पर तार से जुड़े, लटकते हुए असली और नकली मधुमक्खी बक्सों की बाड़ के दो दृश्य। एक हाथी पास आता है और फिर तार हिलने से मधुमक्खियों में हलचल होती है तो वह मुड़कर चला जाता है। एक मर्तबान में इकट्ठा किया गया शहद दिखाया गया है।"   # Pip, checked by Lupa 20 December 2026, passed by Verus for the preview
 
 changu-changu-moto-a-mud-brick-stove-that-burns-less-firewood:
   file: "changu-changu-moto-a-mud-brick-stove-that-burns-less-firewood.jpg"
@@ -276,6 +278,8 @@ growing-rice-with-less-water-alternate-wetting-and-drying:
   status: current
   caption: "The field tube shows how far the water has dropped below the soil. Flood again when it is about 15 cm below the surface."   # Verus's wording
   alt: "Rows of young rice plants in a field with no standing water, the dark soil damp and finely cracked. In front, a plastic pipe sticks up from the soil. A cutaway below the ground shows the buried part of the pipe full of small holes, with water inside sitting well below the soil surface, among the rice roots."
+  caption_hi: "खेत में लगी नली दिखाती है कि पानी मिट्टी की सतह से कितना नीचे चला गया है। जब पानी सतह से लगभग 15 cm नीचे पहुँच जाए, तो खेत में फिर से पानी भरें।"   # Pip, checked by Lupa 20 December 2026; Verus 1752
+  alt_hi: "खेत में धान के छोटे पौधों की कतारें हैं। खेत में पानी खड़ा नहीं है। गहरे रंग की मिट्टी नम है और उसमें बारीक दरारें हैं। सामने मिट्टी से प्लास्टिक का एक पाइप निकला है। ज़मीन के नीचे का हिस्सा काटकर दिखाया गया है। पाइप के दबे हुए हिस्से में बहुत से छोटे छेद हैं और उसके अंदर पानी मिट्टी की सतह से काफ़ी नीचे, धान की जड़ों के बीच है।"   # Pip, checked by Lupa 20 December 2026, passed by Verus for the preview
 
 za-pits-bringing-dead-soil-back-to-life:
   file: "za-pits-bringing-dead-soil-back-to-life.jpg"

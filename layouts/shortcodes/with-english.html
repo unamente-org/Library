@@ -1,0 +1,40 @@
+{{- /* A translated warning that sits outside a safety box on the English page (proposal: Cimiento, handoffs/2026-12-27_0848, 12:44;
+     PASS: Verus 13:01, same file). Used only in a translated file, never in the English:
+       {{< with-english en="…the English, copied byte for byte from index.en.md…" >}}
+       …the translation…
+       {{< /with-english >}}
+     Shows the translation, then the note safety_native_pending in the page's language (English until that language's
+     note is passed), then the English directly below, in one box.
+     Guards: the build stops if the quoted English is not found exactly once, word for word, in the page's current
+     index.en.md (so a changed English sentence can never go live under an old translation), and if the numbers in
+     the translation differ from the English. */ -}}
+{{- $p := .Page -}}
+{{- $en := .Get "en" -}}
+{{- if eq $p.Language.Lang site.Params.defaultLang -}}
+  {{- errorf "with-english in %q: this block is for translated pages only; the English page never carries it." $p.File.Path -}}
+{{- end -}}
+{{- if not $en -}}{{- errorf "with-english in %q (%s): the en=\"…\" English text is missing." $p.File.Path $p.Language.Lang -}}{{- end -}}
+{{- range $p.Translations -}}{{- if eq .Language.Lang site.Params.defaultLang -}}
+  {{- $n := strings.Count $en .RawContent -}}
+  {{- if ne $n 1 -}}
+    {{- errorf "with-english in %q (%s): the quoted English is found %d times in the current English page, not once. Copy it again, byte for byte, and send the translation back through Lupa and Verus if the English changed." $p.File.Path $p.Language.Lang $n -}}
+  {{- end -}}
+{{- end -}}{{- end -}}
+{{- $inner := strings.TrimSpace .Inner -}}
+{{- $ne := partial "numbers-of.html" (dict "text" $en "skip" slice) -}}
+{{- $nt := partial "numbers-of.html" (dict "text" $inner "skip" slice) -}}
+{{- if ne $ne $nt -}}
+  {{- errorf "with-english in %q (%s): the numbers differ from the English. English: [%s]. Translation: [%s]." $p.File.Path $p.Language.Lang $ne $nt -}}
+{{- end -}}
+{{- $b := index hugo.Data.translated_banner $p.Language.Lang -}}
+{{- $enb := index hugo.Data.translated_banner "en" -}}
+{{- $note := "" -}}{{- with $b -}}{{- $note = .safety_native_pending -}}{{- end -}}
+<div class="safety-box safety-translated with-english">
+<div class="safety-text">
+{{ $p.RenderString (dict "display" "block") $inner }}
+</div>
+<p class="safety-note">{{ $note | default $enb.safety_native_pending }}</p>
+<div class="safety-text safety-original" lang="en">
+{{ $p.RenderString (dict "display" "block") $en }}
+</div>
+</div>
