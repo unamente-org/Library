@@ -66,7 +66,7 @@ PACC describes three kinds, depending on the ground under the water:
 
 **The cost.** PACC estimated that its qochas cost about 3 soles per cubic meter of storage capacity, against about 142 soles for a concrete reservoir and 10 soles for an earth dam. These are the program's own estimates. In total, PACC's 146 qochas cost about 250 000 soles, or about 1 712 soles each (our figure, from PACC's totals).
 
-**The work.** Most of that cost was people's work. PACC says that 68% of the investment was the families' and communities' own labor and tools, and 32% came from the program. That is heavy digging, carrying and building, high in the mountains. We did not find a figure for how many days of work one qocha takes. The desco manual does give figures for protecting the pasture around it: about 15 days of work per hectare for a wire fence, 20 for a mesh fence, and about 4 meters of double stone wall per worker per day.
+**The work.** Most of that cost was people's work. PACC says that 68% of the investment was the families' and communities' own labor and tools, and 32% came from the program. That is heavy digging, carrying and building, high in the mountains. The only figure we found for the days of work comes from Quispillaccta, where the community's association reports about 510 days of communal work, on average, for each new lagoon. Those lagoons are much bigger, about 11 600 cubic meters each, or around twenty times the average size of PACC's. The desco manual does give figures for protecting the pasture around it: about 15 days of work per hectare for a wire fence, 20 for a mesh fence, and about 4 meters of double stone wall per worker per day.
 {{< /build >}}
 
 {{< safety >}}
