@@ -89,9 +89,11 @@ The desco manual is the guide. In outline:
 
 ### À quoi peut-on s’attendre et quelles sont les limites ?
 
-**La qocha retient l’eau.** Une cuvette étanche fermée par une digue solide retient l’eau des pluies pendant une partie de la saison sèche.
+**C’est le sol qui détermine si la qocha reste pleine.** Une cuvette étanche fermée par une digue solide retient l’eau de pluie pendant une partie de la saison sèche. Une qocha conçue pour laisser l’eau pénétrer dans le sol peut se vider peu après les pluies ou même ne jamais se remplir. Si vous voulez que l’eau pénètre dans le sol, ce n’est pas un échec. Décidez donc du type de qocha dont vous avez besoin avant de choisir l’emplacement.
 
 **Des sources en contrebas peuvent réapparaître, mais PACC indique que le volume reste inconnu.** PACC rapporte que « diversos manantiales y fuentes de agua suelen aparecer o recuperar su caudal » en contrebas des ouvrages qu’il a aidé à construire. Autrement dit, plusieurs sources apparaissent ou retrouvent souvent leur débit. L’observation vient des familles et des équipes de terrain. La même note précise : « aún se desconoce el volumen que pueden llegar a infiltrar estos sistemas ». Le volume d’eau que ces systèmes peuvent faire infiltrer dans le sol reste inconnu. La note qualifie les études à l’appui de préliminaires. **C’est l’affirmation la moins bien étayée de cette fiche.** L’augmentation du débit des sources reste une possibilité à confirmer.
+
+**Une étude a porté sur l’eau des sources.** Pour un mémoire de master publié en 2026, Erick Javier Antiporta Peñaloza a étudié trois qochas creusées par la communauté de San Andrés de Tupicocha et la municipalité de son district, dans la haute vallée du Lurín, au Pérou. Pendant sept semaines de la saison des pluies de 2024, la majeure partie de l’eau qui y est entrée a pénétré dans le sol. Ce résultat est le mieux étayé pour l’une des trois qochas, la seule dont le niveau d’eau a été suivi et consigné. Pendant la saison sèche de 2025, le chercheur a analysé l’eau de deux sources situées en contrebas des qochas. Il a constaté que ces sources étaient surtout alimentées par d’autres eaux souterraines. La part de l’eau provenant de la qocha était très faible, n’était décelable que par moments ou ne pouvait pas être détectée. Selon lui, il se peut que l’eau descende plus profondément dans le sol et ressorte plus loin. Cette hypothèse n’a pas encore été vérifiée.
 
 **Une qocha ne suffit pas.** Selon PACC, en construire un grand nombre « sí significaría una contribución significativa para la cuenca », c’est-à-dire que cela contribuerait sensiblement à l’échelle du bassin versant. PACC précise aussi : « por sí solas, no solucionarán los problemas del agua ». Les qochas ne peuvent résoudre à elles seules les problèmes d’eau. Le programme a associé leur construction à la protection des pâturages et à d’autres travaux.
 
@@ -133,7 +135,7 @@ En 2019, le Pérou a adopté la loi 30989, publiée le 23 juillet 2019. Elle dé
 
 ### Questions ouvertes
 
-Quelle quantité d’eau une qocha restitue-t-elle aux sources en contrebas ? Des familles voient des sources réapparaître, mais le programme qui a construit 146 qochas indique que le volume demeure inconnu. Si vous avez mesuré le débit de sources situées en contrebas de qochas avant et après leur aménagement, nous aimerions avoir de vos nouvelles.
+Quelle quantité d’eau une qocha restitue-t-elle aux sources en contrebas ? Des familles voient des sources réapparaître, mais le programme qui a construit 146 qochas indique que le volume demeure inconnu, et la seule étude que nous ayons trouvée où l’eau de deux sources a été analysée n’a pas permis de montrer que cette eau provenait des qochas. Si vous avez mesuré le débit de sources situées en contrebas de qochas avant et après leur aménagement, nous aimerions avoir de vos nouvelles.
 
 Une deuxième question reste ouverte. La technique fonctionne-t-elle dans d’autres régions de hautes montagnes arides où la saison sèche est longue ? Les données que nous avons trouvées viennent presque toutes du Pérou. On ignore si cela tient aux conditions propres aux hautes terres péruviennes ou au fait que l’expérience a surtout été documentée au Pérou.
 
