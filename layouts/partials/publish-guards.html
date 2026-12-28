@@ -112,6 +112,19 @@
 {{ if and (not site.Params.testBuild) (ne .Params.status "published") (or (and (eq .Kind "page") (in (slice "entries" "calling-all-minds" "what-we-know" "guides") .Section)) (and (eq .Kind "section") (eq .Section "calling-all-minds"))) }}
   {{ errorf "Unpublished entry %q (status %q) would get a public page. Add  build: {render: never, list: never}  to its header, or set its status to published once it has passed the gates." .File.Path .Params.status }}
 {{ end }}
+{{- /* Guides, part 2 (Cimiento, 28 December 2026; Verus 00:57 under handoffs/2026-12-27_2014: steps in build boxes,
+     warnings in safety boxes, the same guard as entries). The safety and build rules above already apply to every
+     translated page, guides included. Two things keep a guide inside them: it may not say safety_figures: false
+     (which would let a translation skip the safety-box and Sources-line rule), and a published English guide must
+     have its steps in build boxes (so no translated step can show without Verus's pass). */ -}}
+{{ if and (eq .Kind "page") (eq .Section "guides") }}
+  {{ if eq .Params.safety_figures false }}
+    {{ errorf "Guide %q says safety_figures: false. A guide's translations always go through the safety and build guard; remove the line." .File.Path }}
+  {{ end }}
+  {{ if and (eq .Params.status "published") (eq .Language.Lang site.Params.defaultLang) (not (findRE `\{\{<\s*build\s*>\}\}` .RawContent 1)) }}
+    {{ errorf "Guide %q is published but has no {{< build >}} box. Its steps go in build boxes, so a translation of them shows only after Verus's pass." .File.Path }}
+  {{ end }}
+{{ end }}
 {{- /* Calling All Minds rules (proposal 20b, Daniela 20 November 2026). Each one stops the build with a message. */ -}}
 {{ if and (eq .Kind "page") (eq .Section "calling-all-minds") }}
   {{ $q := . }}

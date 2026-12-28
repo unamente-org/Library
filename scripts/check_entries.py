@@ -103,6 +103,12 @@ for f in sorted(groot.glob("*/index.*.md")):
     if status not in STATUSES: issues.append(f"status {status!r} is not one of {sorted(STATUSES)}")
     for key in ("lane", "trust", "maturity", "category"):
         if re.search(rf"^{key}:", front, re.M): issues.append(f"a guide has no {key} (remove the {key} line)")
+    # Part 2 (Verus 00:57: steps in build boxes, warnings in safety boxes, same guard as entries). A guide always goes
+    # through the translation guard, so it may not say safety_figures: false; a published English guide needs build boxes.
+    if re.search(r"^safety_figures:\s*false\b", front, re.M):
+        issues.append("a guide may not say safety_figures: false (its translations always go through the safety and build guard)")
+    if status == "published" and f.name == "index.en.md" and not re.search(r"\{\{<\s*build\s*>\}\}", body):
+        issues.append("a published guide puts its steps in {{< build >}} boxes; none found")
     if status == "published" and not re.search(r"(?m)^#{2,4} (Sources|Fuentes|Sources|Fontes)\b|^\*\*(Sources|Fuentes|Fontes):?\*\*", body) \
             and not re.search(r"(?m)^sources:\s*\n\s+- ", front):
         issues.append("a published guide needs a Sources section")
