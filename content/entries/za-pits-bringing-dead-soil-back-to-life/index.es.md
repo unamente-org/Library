@@ -71,7 +71,7 @@ El costo honesto: cavar es un trabajo físico duro, solo posible en la temporada
 
 **Cómo se hace**
 
-Cave hoyos de 20 a 30 cm de ancho y de 10 a 20 cm de hondo, separados unos 60 a 80 cm, en filas alternadas a lo ancho de la pendiente. Amontone la tierra sacada en un pequeño bordo del lado de abajo de cada hoyo para que atrape la escorrentía. Ponga más o menos un puñado de estiércol o compost en cada hoyo. Siembre sorgo, mijo o semillas de árboles cuando lleguen las lluvias. Las líneas de piedras a lo ancho de la pendiente no son imprescindibles, pero marcan una diferencia importante.
+Cave hoyos de 20 a 30 cm de ancho y de 10 a 20 cm de hondo, separados unos 60 a 80 cm, en filas alternadas a lo ancho de la pendiente. Amontone la tierra sacada en un pequeño borde del lado de abajo de cada hoyo para que atrape la escorrentía. Ponga más o menos un puñado de estiércol o compost en cada hoyo. Siembre sorgo, mijo o semillas de árboles cuando lleguen las lluvias. Las líneas de piedras a lo ancho de la pendiente no son imprescindibles, pero marcan una diferencia importante.
 
 **Cómo lo comprobamos**
 
