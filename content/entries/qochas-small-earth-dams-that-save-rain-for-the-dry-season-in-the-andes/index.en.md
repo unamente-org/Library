@@ -19,7 +19,7 @@ safety_figures: true
 entry_date: "2026-11-28"
 documented_by: "UnaMente"
 published_on: "2026-11-28"
-live_updated_on: "2026-12-25"
+live_updated_on: "2026-12-28"
 place:
   country: "Peru"
   region: "Peruvian Andes"
