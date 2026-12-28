@@ -67,6 +67,7 @@ solar-food-dryer-preserving-a-harvest-with-sun-and-airflow:
   ai_generated: true
   status: current   # flower-free version live on unamente.org since 22 November 2026 (read in the live feed)
   alt: "A sun-heated collector box beside a dryer cabinet with stacked trays of sliced fruit and vegetables; arrows show warm air rising through the trays and out of a vent at the top."
+  alt_es: "Un colector calentado por el sol junto a un gabinete de secado con bandejas apiladas de frutas y verduras cortadas. Las flechas muestran cómo el aire caliente sube por las bandejas y sale por una abertura en la parte superior."
 
 improved-wood-cookstove-less-wood-less-smoke-built-locally:
   file: "improved-wood-cookstove-less-wood-less-smoke-built-locally.jpg"
