@@ -116,7 +116,7 @@ v_Technical (Life-safety): "Técnica (seguridad de las personas)"
 v_Custodian-owned: "Pertenece a sus guardianes"
 v_Custodians' own published material: "Material publicado por los propios guardianes"
 v_Confirmed by the custodians: "Confirmado por los guardianes"
-v_Others' published accounts: "Relatos publicados por otros"
+v_Others' published accounts: "Publicaciones de terceros"   # Verus 28 December 2026 18:47 (handoffs/2026-12-28_1713): the words on both pages Daniela approved; also used by the list filters
 ai_caption: "Ilustración (generada con IA)"
 # Recuadro de donación de fin de año (Alba, 7 diciembre 2026; revisión de Verus pendiente; Daniela revisa el castellano)
 donate_box_line: "¿Le resultó útil? Ayude a mantener encendidas las luces de la biblioteca."

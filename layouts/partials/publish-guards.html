@@ -153,8 +153,12 @@
     {{ errorf "Lane 2 entry %q: basis must be \"custodians' own published material\", \"confirmed by the custodians\" or \"others' published accounts\". Held entries are never published." .File.Path }}
   {{ end }}
   {{- /* Others' published accounts (Verus, 23 November 2026, handoff 0945): only when the entry itself says so in words. */ -}}
-  {{ if and (eq .Params.basis "others' published accounts") (not (or (strings.Contains .RawContent "not from the custodians themselves") (strings.Contains .RawContent "mostly from what others have published"))) }}
-    {{ errorf "Lane 2 entry %q: basis \"others' published accounts\" needs the entry's text to say so, with \"not from the custodians themselves\" or \"mostly from what others have published\"." .File.Path }}
+  {{- /* Per language (Cimiento, 28 December 2026, for Kainai es and Amunas es; waits for Verus's word): the Spanish words are the sentence both pages Daniela approved share, «principalmente a partir de lo que otras personas han publicado». A language with no words here uses the English ones, as before. */ -}}
+  {{- $saysSo := dict "en" (slice "not from the custodians themselves" "mostly from what others have published") "es" (slice "principalmente a partir de lo que otras personas han publicado") }}
+  {{- $said := index $saysSo .Language.Lang | default (index $saysSo "en") }}
+  {{- $found := false }}{{ range $said }}{{ if strings.Contains $.RawContent . }}{{ $found = true }}{{ end }}{{ end -}}
+  {{ if and (eq .Params.basis "others' published accounts") (not $found) }}
+    {{ errorf "Lane 2 entry %q: basis \"others' published accounts\" needs the entry's text to say so, with one of %q." .File.Path $said }}
   {{ end }}
   {{ if or (not .Params.custodian) (not (in (slice "Strong" "Moderate" "Limited" "Not yet heard") .Params.custodian_voice)) }}
     {{ errorf "Lane 2 entry %q: the custodian header needs custodian and custodian_voice (Strong, Moderate, Limited or Not yet heard)." .File.Path }}
