@@ -63,13 +63,13 @@ Where it works: degraded, crusted dryland soil on slopes under 5%, in the 300–
 
 Yields: gains vary widely by site, soil and season. In on-farm trials on degraded land in Niger in 1999 and 2000, researchers from ICRISAT and partner institutes measured 3 to 4 times more grain of millet (a small-grained cereal) from zaï pits than from flat planting, with no manure in either, and in one case 19 times more. Adding manure raised yields further. Multiples that large happen where flat planting yields almost nothing, so treat them as a best case, not a planning baseline. Most farmers should expect real improvement, not a multiple like these.
 
-Where it does not work: slopes above 5%, where pits can worsen erosion instead of preventing it. Wetter climates above about 800 mm, where waterlogging becomes the risk instead of drought. And regions without soil-dwelling termites, where results are meaningfully weaker.
+Where it does not work: slopes above 5%, where pits can worsen erosion instead of preventing it. Wetter climates above about 800 mm, where waterlogging becomes the risk instead of drought. Where there are no soil-dwelling termites, we do not know how well it works: we found no trial that measured it. The pit still gathers water and manure, but the tunnels that termites open would be missing.
 
 The honest cost: digging is hard physical work, possible only in the dry season, and one person manages roughly 100 pits a day. At around 10 000 pits per hectare, that is roughly 100 person-days for a single hectare — usually spread across a family and several weeks. No money changes hands. That does not make the work free.
 
 **How it is done**
 
-Dig pits 20–30 cm wide and 10–20 cm deep, spaced roughly 60–80 cm apart, in staggered rows across the slope. Pile the excavated earth into a small ridge on the downhill side of each pit so it catches runoff. Put about a handful of manure or compost in each pit. Sow sorghum, millet or tree seeds when the rains arrive. Stone lines laid across the slope are not essential, but they make a substantial difference.
+Dig pits 20–30 cm wide and 10–20 cm deep, spaced roughly 60–80 cm apart, in staggered rows across the slope. Pile the excavated earth into a small ridge on the downhill side of each pit so it catches runoff. Put about a handful of manure or compost in each pit. When the rains arrive, sow a grain that already grows in your area with little rain, or seeds of trees that already grow there. Stone lines laid across the slope are not essential, but they make a substantial difference.
 
 **How we checked this**
 
