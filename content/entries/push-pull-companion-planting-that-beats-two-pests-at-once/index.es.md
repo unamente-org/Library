@@ -16,7 +16,7 @@ entry_type: "Technical"
 safety_figures: false
 translation:
   from_revision: "01afaaf"
-  status: unchecked
+  status: native_read   # Daniela read the page, 28 December 2026 20:49 (handoffs/2026-12-28_2053)
 place:
   country: "not stated"
   region: "not stated"
