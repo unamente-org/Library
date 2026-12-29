@@ -26,17 +26,17 @@ safety_figures: true
 sources: []   # the entry's Sources list is in the body, in English, unchanged
 translation:
   from_revision: "f584128"
-  status: native_read   # Daniela read the page, 27 December 2026 18:28 (handoffs/2026-12-27_2016)
-  from_hash: "4a000b7a"
+  status: native_read   # Daniela read the page, 27 December 2026 18:28 (handoffs/2026-12-27_2016); the box's new last sentence, her yes 28 December 18:26 (handoffs/2026-12-28_1830)
+  from_hash: "482489c9"
 safety_checked:
   by: Verus
   on: "2026-12-27"
-  from_hash: "4a000b7a"   # Verus PASS 2026-12-27 under handoffs/2026-12-27_2016 (drinking-water note), English on main f584128
+  from_hash: "482489c9"   # Verus PASS 2026-12-27 under handoffs/2026-12-27_2016 (drinking-water note), English on main f584128; hash moved with the English build-box sentence of 2026-12-28 (handoffs/2026-12-28_1830), the note itself unchanged
   number_exceptions: []
 build_checked:
   by: Verus
   on: "2026-12-27"
-  from_hash: "4a000b7a"   # Verus translated the box himself; Daniela read it 18:28; Verus 2016 "build it". Reading taken by Cimiento: that is his build pass (he may say otherwise)
+  from_hash: "482489c9"   # 2026-12-28: new last sentence in both languages, Verus's build pass stands (handoffs/2026-12-28_1830). Before: Verus translated the box himself; Daniela read it 18:28; Verus 2016 "build it". Reading taken by Cimiento: that is his build pass (he may say otherwise)
 ---
 ### La historia
 
@@ -73,7 +73,7 @@ El relato de ABA da cuenta de nuevos manantiales aguas abajo de las lagunas, de 
 ### Cómo entender esta experiencia y hasta dónde llegan sus datos
 
 {{< build >}}
-**Esto es propiedad cultural viva, no un plano para copiar.** En Quispillaccta, la crianza del agua es inseparable de la gente que la practica: sus rituales, sus autoridades, su trabajo compartido y su manera de ver el agua como un ser vivo. Esta página la describe, no la enseña, y nada de lo que aparece aquí está pensado para repetirse en otro lugar.
+**Esto es propiedad cultural viva, no un plano para copiar.** En Quispillaccta, la crianza del agua es inseparable de la gente que la practica: sus rituales, sus autoridades, su trabajo compartido y su manera de ver el agua como un ser vivo. Esta página la describe, no la enseña. Si quiere aprender de ella, pregunte primero a la comunidad y diga siempre de quién lo aprendió.
 
 **ABA dice que su experiencia es muy replicable, en sus propios términos.** Esa es la opinión de la asociación, que en su capítulo la relaciona con el bajo costo, los materiales locales y una cultura andina ampliamente compartida. No es una invitación de UnaMente a copiar la práctica. Quien quiera aprender de ella debe dirigirse a ABA y a la comunidad.
 {{< /build >}}
