@@ -32,6 +32,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
+live_updated_on: "2026-12-28"
 ---
 En uno de los litorales más secos de la Tierra, las comunidades extraen agua de la niebla. El agua siempre estuvo allí. Lo que faltaba era la malla. Como cualquier agua sin tratar, esta debe analizarse antes de que alguien la beba.
 

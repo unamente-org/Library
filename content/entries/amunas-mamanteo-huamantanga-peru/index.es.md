@@ -17,6 +17,7 @@ basis_note: "Esta ficha se basa principalmente en publicaciones de investigadore
 entry_date: "2026-11-23"
 documented_by: "UnaMente"
 published_on: "2026-11-23"
+live_updated_on: "2026-12-28"
 place:
   country: "Peru"
   region: "Huamantanga, Canta, Lima region"
