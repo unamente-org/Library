@@ -16,7 +16,7 @@ entry_type: "Social Enterprise"
 safety_figures: false
 translation:
   from_revision: "0813a61"
-  status: unchecked
+  status: native_read   # Daniela read the page, 28 December 2026 20:49, with Verus's one change (handoffs/2026-12-28_2053)
 place:
   country: "not stated"
   region: "not stated"
@@ -29,7 +29,7 @@ Ticino es un pueblo pequeño de la zona manisera de Argentina, y el procesamient
 
 **De un vistazo** Origen: Ticino, provincia de Córdoba, Argentina · Etapa: una central comercial en marcha desde agosto de 2018 · Escala: unos 5 MW instalados (4,63 MW según la propia empresa); suficiente para unos 8000 hogares, volcada a la red nacional · Licencia: la central es un bien privado; la idea de fondo es abierta.
 
-**La historia, y por qué está aquí.** Es una historia del tipo 3 porque se trata de una central industrial de una empresa procesadora de maní, no de una obra de pueblo. Lo que la hace valiosa es la idea central (convertir un residuo de cosecha abundante en el lugar en electricidad fiable) y la resiliencia que trajo consigo. La central tiene una potencia de unos 5 MW; necesita unas 40 000 toneladas de cáscara de maní para producir 3 MW, y alrededor de 1 MW abastece la propia planta manisera de la empresa. Fue de los primeros proyectos de Córdoba adjudicados en RenovAr 2, la licitación nacional de energías renovables de Argentina: ofertó 110 dólares por megavatio hora y tiene un contrato de 20 años para abastecer la red nacional; produce suficiente para unos 8000 hogares, mucho más de lo que usa un pueblo de unos 3000 habitantes. Cuando falló la red nacional, en junio de 2019 y de nuevo el 1 de marzo de 2023, un protocolo pasó a Ticino a un circuito cerrado alimentado por la central, y el pueblo mantuvo la luz.
+**La historia, y por qué está aquí.** Está entre nuestras historias, y no entre las soluciones, porque se trata de una central industrial de una empresa procesadora de maní, no de una obra de pueblo. Lo que la hace valiosa es la idea central (convertir un residuo de cosecha abundante en el lugar en electricidad fiable) y la resiliencia que trajo consigo. La central tiene una potencia de unos 5 MW; necesita unas 40 000 toneladas de cáscara de maní para producir 3 MW, y alrededor de 1 MW abastece la propia planta manisera de la empresa. Fue de los primeros proyectos de Córdoba adjudicados en RenovAr 2, la licitación nacional de energías renovables de Argentina: ofertó 110 dólares por megavatio hora y tiene un contrato de 20 años para abastecer la red nacional; produce suficiente para unos 8000 hogares, mucho más de lo que usa un pueblo de unos 3000 habitantes. Cuando falló la red nacional, en junio de 2019 y de nuevo el 1 de marzo de 2023, un protocolo pasó a Ticino a un circuito cerrado alimentado por la central, y el pueblo mantuvo la luz.
 
 **Qué sacar de esto, con honestidad.** La idea trasladable es emparejar una central con un flujo de residuos local: aquí cáscara de maní, pero en otros lugares cascarilla de arroz, recortes de aserradero o bagazo. En principio, esa idea puede hacerse más pequeña; esta central en concreto no, porque es industrial y exige mucho capital. Quemar biomasa solo emite menos carbono cuando el residuo de todos modos se pudriría o se quemaría, y no está libre de emisiones. Las cifras de potencia y alcance vienen de la prensa y de la empresa, no de una auditoría independiente. Cuando falta cáscara de maní, la central a veces quema astillas de madera: el flujo de residuos que la hace funcionar es también su límite.
 

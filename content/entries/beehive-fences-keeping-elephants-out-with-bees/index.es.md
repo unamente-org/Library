@@ -16,7 +16,7 @@ entry_type: "Technical"
 safety_figures: false
 translation:
   from_revision: "64e43cf"
-  status: unchecked
+  status: native_read   # Daniela read the page, 28 December 2026 20:46, with Verus's eleven changes (handoffs/2026-12-28_2048)
 place:
   country: "not stated"
   region: "not stated"
@@ -33,7 +33,7 @@ live_updated_on: "2026-12-27"
 
 •      Etapa: implementada a gran escala: probada en fincas de Kenia a lo largo de nueve años de estudio.
 
-•      Costo: más o menos entre 1,50 y 5 dólares por metro de cerca. Una finca de un acre necesita unos 240 m: unas 12 colmenas reales y 12 colmenas falsas, alternadas.
+•      Costo: más o menos entre 1,50 y 5 dólares por metro de cerca. Una finca de un acre (unos 4 000 metros cuadrados) necesita unos 240 m: unas 12 colmenas reales y 12 colmenas falsas, alternadas.
 
 •      Energía: ninguna; es totalmente pasiva.
 
@@ -47,11 +47,11 @@ El avance vino de escuchar. En el norte de Kenia, la Dra. Lucy King supo por los
 
 De ahí salió una idea maravillosamente sencilla: una cerca hecha de colmenas vivas.
 
-*Es un triple elemento disuasorio a la vez (la barrera física, el zumbido y el olor de las abejas) y, como las colmenas son reales y están habitadas, la cerca también produce miel.*
+*Ahuyenta a los elefantes de tres maneras a la vez (la barrera física, el zumbido y el olor de las abejas) y, como las colmenas son reales y están habitadas, la cerca también produce miel.*
 
 **El problema que resuelve**
 
-Las fincas que lindan con zonas de elefantes pierden cosechas, ingresos y a veces vidas por los asaltos a los cultivos, y los elefantes mueren en represalia. Hace falta un elemento disuasorio asequible, que se pueda mantener y que no dañe a los elefantes.
+Las fincas que lindan con zonas de elefantes pierden cosechas, ingresos y a veces vidas por los asaltos a los cultivos, y los elefantes mueren en represalia. Hace falta algo que ahuyente a los elefantes, que cueste poco, que se pueda mantener y que no les haga daño.
 
 Las cercas de colmenas resuelven un problema concreto en un lugar concreto: tierras de cultivo que de verdad están al borde de zonas de elefantes.
 
@@ -63,19 +63,19 @@ El truco de las colmenas falsas (alternar reales y de imitación) reduce más o 
 
 **Qué esperar, y qué no**
 
-En un estudio de 9 años en Kenia, con hasta 26 fincas, las cercas de colmenas disuadieron en promedio a cerca del 76 % de los elefantes cada año, y entre el 78 % y el 86 % aproximadamente en las temporadas de mayor cosecha. Ese estudio lo hizo Save the Elephants, cuyos investigadores desarrollaron la cerca.
+En un estudio de 9 años en Kenia, con hasta 26 fincas, las cercas de colmenas ahuyentaron en promedio a cerca del 76 % de los elefantes cada año, y entre el 78 % y el 86 % aproximadamente en las temporadas de mayor cosecha. Ese estudio lo hizo Save the Elephants, cuyos investigadores desarrollaron la cerca.
 
 •      Los agricultores ganan tres cosas a la vez: protección de los cultivos, ingresos por miel y polinización.
 
 •      Necesita tierras de cultivo que de verdad linden con zonas de elefantes, una cultura apícola (o ganas de aprender) y suficientes abejas silvestres para que las colmenas se llenen.
 
-•      La especie de abeja importa, sobre todo en Asia: los resultados de los ensayos con abejas africanas no se trasladan automáticamente. Algunos ensayos en Asia mostraron elefantes que cruzaban las cercas y se acostumbraban; otros funcionaron bien (ensayos de campo en Sri Lanka, y un ensayo en Tailandia con abejas melíferas italianas establecidas desde hace mucho, que disuadió a cerca del 64 % de los grupos). Comprueba qué abeja está establecida en el lugar antes de dar nada por hecho.
+•      La especie de abeja importa, sobre todo en Asia: los resultados de los ensayos con abejas africanas no se trasladan automáticamente. Algunos ensayos en Asia mostraron elefantes que cruzaban las cercas y se acostumbraban; otros funcionaron bien (ensayos de campo en Sri Lanka, y un ensayo en Tailandia con abejas melíferas italianas establecidas desde hace mucho, que ahuyentó a cerca del 64 % de los grupos). Compruebe qué abeja está establecida en el lugar antes de dar nada por hecho.
 
 **Cuándo no funciona: la parte honesta**
 
-La sequía y el estrés climático la debilitan: una sequía en 2017 redujo la ocupación de las colmenas en cerca de un 75 %, lo que perjudicó tanto la disuasión como los ingresos por miel, con efectos que duraron años. Las colmenas vacías no funcionan: la disuasión depende de colonias vivas y habitadas.
+La sequía y el estrés climático la debilitan: una sequía en 2017 redujo la ocupación de las colmenas en cerca de un 75 %, lo que perjudicó tanto su efecto sobre los elefantes como los ingresos por miel, con efectos que duraron años. Las colmenas vacías no funcionan: lo que ahuyenta a los elefantes son las colonias vivas.
 
-No es una solución mágica por sí sola. Funciona mejor en los «puntos calientes» de asaltos y combinada con otros elementos disuasorios, como cercas de ají y torres de vigilancia. Los elefantes son inteligentes; ningún elemento disuasorio es permanente, y el mantenimiento constante es imprescindible. A las comunidades sin tradición apícola puede costarles adoptarla.
+No es una solución mágica por sí sola. Funciona mejor en los «puntos calientes» de asaltos y combinada con otras formas de ahuyentarlos, como cercas de ají y torres de vigilancia. Los elefantes son inteligentes; nada los ahuyenta para siempre, y el mantenimiento constante es imprescindible. A las comunidades sin tradición apícola puede costarles adoptarla.
 
 En un ensayo de tres meses en Mozambique, coescrito por la creadora de la cerca, las cercas de colmenas en puntos clave de paso redujeron hasta en un 95 % las posibilidades de que los elefantes salieran del parque, frente a los pasos sin cerca, y fueron el método más eficaz de los probados. Pero todos los tipos de cerca probados también redujeron los cruces, incluidas las cercas de control sin ninguna abeja, y los elefantes se desplazaron a los pasos que quedaron sin cerca. Así que parte de lo que funciona puede ser la cerca más que las abejas, y solo protege donde está.
 
@@ -85,7 +85,7 @@ Una pregunta difícil, respondida con honestidad: ¿podrían todas estas abejas 
 
 Desarrollada por la Dra. Lucy King, del Elephants and Bees Project, una colaboración de Save the Elephants, la Universidad de Oxford y Disney's Animal Kingdom, a partir del saber tradicional de los pastores del norte de Kenia. El manual de construcción se publica gratis.
 
-Para formación y el manual gratuito, Save the Elephants ([savetheelephants.org](http://savetheelephants.org)) tiene un Centro de Convivencia entre Humanos y Elefantes en Sagalla que forma a comunidades y ONG: la mejor puerta de entrada para replicarla.
+Para formación y el manual gratuito, Save the Elephants ([savetheelephants.org](http://savetheelephants.org)) tiene un Centro de Convivencia entre Humanos y Elefantes en Sagalla que enseña a comunidades y a organizaciones sin fines de lucro (ONG): la mejor puerta de entrada para quien quiera hacer lo mismo.
 
 ¿Ha visto un error, o conoce una fuente que se nos escapó? [Cuéntenos](https://www.unamente.org/contact) (página en inglés) y lo comprobaremos.
 
