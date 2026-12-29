@@ -185,6 +185,7 @@ changu-changu-moto-a-mud-brick-stove-that-burns-less-firewood:
   ai_generated: true
   status: current
   alt: "A clay cookstove plastered with mud, built against a wall: a small wood fire burns in one of its two arched openings, and two metal pots sit in rings on top, one steaming. A bundle of sticks lies on the floor beside it."
+  alt_es: "Una cocina de barro revocada, construida contra una pared. En una de sus dos aberturas en arco arde un pequeño fuego de leña. Sobre la cocina hay dos ollas metálicas apoyadas en aros y una de ellas despide vapor. En el suelo hay un manojo de ramas."   # from claude/UnaMente_Entry_ChanguChanguMoto_Castellano_WholePage_2026-12-28 (Daniela approved 18:37); same picture as the English alt, nothing added
 
 farmer-managed-natural-regeneration-niger:
   file: "farmer-managed-natural-regeneration-niger.jpg"
