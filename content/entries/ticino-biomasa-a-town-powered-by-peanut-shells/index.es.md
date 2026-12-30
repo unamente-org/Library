@@ -23,11 +23,11 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-28"
+live_updated_on: "2026-12-29"
 ---
 Ticino es un pueblo pequeño de la zona manisera de Argentina, y el procesamiento del maní deja montañas de cáscara. En lugar de tratar la cáscara como desecho, una empresa local construyó una central que la quema: la cáscara produce vapor, el vapor mueve una turbina, y la turbina genera electricidad, suficiente para muchos más hogares de los que tiene el propio pueblo. Cuando la red nacional de Argentina se apagó en grandes apagones en todo el país, Ticino mantuvo sus luces encendidas.
 
-**De un vistazo** Origen: Ticino, provincia de Córdoba, Argentina · Etapa: una central comercial en marcha desde agosto de 2018 · Escala: unos 5 MW instalados (4,63 MW según la propia empresa); suficiente para unos 8000 hogares, volcada a la red nacional · Licencia: la central es un bien privado; la idea de fondo es abierta.
+**En pocas palabras** Origen: Ticino, provincia de Córdoba, Argentina · Etapa: una central comercial en marcha desde agosto de 2018 · Escala: unos 5 MW instalados (4,63 MW según la propia empresa); suficiente para unos 8000 hogares, volcada a la red nacional · Licencia: la central es un bien privado; la idea de fondo es abierta.
 
 **La historia, y por qué está aquí.** Está entre nuestras historias, y no entre las soluciones, porque se trata de una central industrial de una empresa procesadora de maní, no de una obra de pueblo. Lo que la hace valiosa es la idea central (convertir un residuo de cosecha abundante en el lugar en electricidad fiable) y la resiliencia que trajo consigo. La central tiene una potencia de unos 5 MW; necesita unas 40 000 toneladas de cáscara de maní para producir 3 MW, y alrededor de 1 MW abastece la propia planta manisera de la empresa. Fue de los primeros proyectos de Córdoba adjudicados en RenovAr 2, la licitación nacional de energías renovables de Argentina: ofertó 110 dólares por megavatio hora y tiene un contrato de 20 años para abastecer la red nacional; produce suficiente para unos 8000 hogares, mucho más de lo que usa un pueblo de unos 3000 habitantes. Cuando falló la red nacional, en junio de 2019 y de nuevo el 1 de marzo de 2023, un protocolo pasó a Ticino a un circuito cerrado alimentado por la central, y el pueblo mantuvo la luz.
 

@@ -13,7 +13,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-12-27"
+live_updated_on: "2026-12-29"
 place:
   country: "not stated"
   region: "not stated"
@@ -32,7 +32,7 @@ safety_checked:
 ---
 En las zonas secas de Kenia hay ríos que solo corren en época de lluvias y desaparecen durante meses. Una presa de arena es un muro bajo y resistente que se construye de un lado al otro del cauce de uno de estos ríos estacionales. Cuando el río lleva agua, deposita arena detrás del muro. La arena se acumula y, lo más importante, retiene agua en los espacios entre los granos. Así se forma un depósito subterráneo cubierto de arena del que la comunidad puede sacar agua durante toda la estación seca.
 
-**De un vistazo — Origen** — Sureste de Kenia (Kitui y Makueni). Sand Dams Worldwide (antes Excellent Development) y las propias comunidades difundieron esta práctica · **Etapa** — Implementada a gran escala · **Esfuerzo** — La construcción exige mucho trabajo de la comunidad. Después, el costo de funcionamiento es bajo · **Licencia** — Abierta.
+**En pocas palabras — Origen** — Sureste de Kenia (Kitui y Makueni). Sand Dams Worldwide (antes Excellent Development) y las propias comunidades difundieron esta práctica · **Etapa** — Implementada a gran escala · **Esfuerzo** — La construcción exige mucho trabajo de la comunidad. Después, el costo de funcionamiento es bajo · **Licencia** — Abierta.
 
 {{< safety translated="yes" >}}
 Cómo funciona. Un muro reforzado que cruza el cauce y llega hasta la roca firme del subsuelo retiene la arena gruesa que arrastra el río. Durante una o varias temporadas de lluvias, la arena llena el espacio detrás del muro y el agua ocupa los huecos entre los granos. La cantidad de agua que retiene cada presa varía mucho. Un equipo de investigación hizo mediciones en tres presas de arena del sureste de Kenia y comprobó que, entre las tres, recogieron 7 356 metros cúbicos de agua durante las lluvias de marzo a mayo de 2018. Después se perdió alrededor del 61 % de esa agua por evaporación e infiltración. La arena filtra parte de la suciedad, pero no potabiliza el agua. En un estudio de presas de arena del sureste de Kenia, el agua de los hoyos abiertos excavados en la arena solía estar contaminada con bacterias de origen fecal. El agua de los pozos cubiertos estaba mucho más limpia. Aun así, en ambos casos la turbidez superaba el nivel recomendado por la Organización Mundial de la Salud. Trate el agua antes de beberla. Extráigala de un pozo cubierto o por medio de una tubería en lugar de sacarla de un hoyo abierto. El cloro es menos eficaz en el agua turbia. Según la Organización Mundial de la Salud, el agua turbia requiere una dosis mayor de cloro o un tiempo de contacto más largo. Por eso, siga las instrucciones para agua turbia del producto con cloro que utilice.

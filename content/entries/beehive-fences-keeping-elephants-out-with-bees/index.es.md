@@ -23,11 +23,11 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-28"
+live_updated_on: "2026-12-29"
 ---
 *Los elefantes les tienen miedo a las abejas. Una cerca de colmenas vivas convierte ese miedo en una barrera que además produce miel.*
 
-**De un vistazo**
+**En pocas palabras**
 
 •      Origen: Kenia: la Dra. Lucy King (Save the Elephants / Universidad de Oxford), a partir del saber de los pastores.
 
