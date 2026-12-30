@@ -53,7 +53,11 @@ The valley is dry, and rain alone often isn't enough. Spate irrigation turns a s
 
 **How to build it.** A full free guide is FAO's *Guidelines on spate irrigation*, by Frank van Steenbergen, Philip Lawrence, Abraham Mehari Haile, Maher Salman and Jean-Marc Faurès (2010). Its chapter 4 covers traditional diversions: spurs of riverbed material reinforced with brushwood, and bunds built right across the riverbed. We link it rather than copy it: [Guidelines on spate irrigation](https://www.fao.org/4/i1680e/i1680e00.htm) (archived: <https://web.archive.org/web/20261205214546/https://www.fao.org/4/i1680e/i1680e00.htm>).
 
+{{< safety >}}
+
 **Stay safe in the riverbed.** Stay out of the riverbed and the channels when a flood is coming or water is flowing: spate floods arrive suddenly. Move to higher ground if water rises, and build, inspect or repair only when the danger has passed. The US National Weather Service warns that it is never safe to walk or drive into flood water, and to get to higher ground in a flood (US guidance). Applying this to work in a spate riverbed is our own advice.
+
+{{< /safety >}}
 
 ### What you need
 
@@ -97,7 +101,13 @@ The survey also found that net income from a spate holding was 1.8 to 2.1 times 
 
 ### What keeps it running
 
-The upkeep is the system: the diversions and flood channels are rebuilt after every large flood, by the farmers who share the water. Rebuild only once the flood has passed, never while water is coming or flowing. At Harosha, after the 2010 floods, the local government paid in 2011 to reinforce two of the diversions with gabions, and those two performed better, Castelli and Bresci report. Farmers there asked for gabions for new diversions, because the community can install and maintain them itself. Still in use today, after the war: not known.
+The upkeep is the system: the diversions and flood channels are rebuilt after every large flood, by the farmers who share the water. At Harosha, after the 2010 floods, the local government paid in 2011 to reinforce two of the diversions with gabions, and those two performed better, Castelli and Bresci report. Farmers there asked for gabions for new diversions, because the community can install and maintain them itself. Still in use today, after the war: not known.
+
+{{< safety >}}
+
+Rebuild only once the flood has passed, never while water is coming or flowing.
+
+{{< /safety >}}
 
 ### Where it has been used
 
