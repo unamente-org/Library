@@ -13,7 +13,7 @@ setting: ""
 entry_type: "Technical"
 safety_figures: true   # Verus, 20 November 2026
 published_on: "2026-10-08"
-live_updated_on: "2026-12-27"
+live_updated_on: "2026-12-29"
 place:
   country: "not stated"
   region: "not stated"

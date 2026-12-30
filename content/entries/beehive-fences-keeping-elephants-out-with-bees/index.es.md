@@ -23,7 +23,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []
-live_updated_on: "2026-12-28"
+live_updated_on: "2026-12-29"
 ---
 *Los elefantes les tienen miedo a las abejas. Una cerca de colmenas vivas convierte ese miedo en una barrera que además produce miel.*
 
