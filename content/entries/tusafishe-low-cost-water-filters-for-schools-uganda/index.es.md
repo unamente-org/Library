@@ -30,6 +30,7 @@ place:
   climate: "not stated"
 credits: []
 sources: []   # the entry's Sources line is in the body, in English, unchanged
+live_updated_on: "2026-12-30"
 ---
 Una empresa social ugandesa que fabrica e instala filtros de agua de bajo costo para escuelas y comunidades.
 
