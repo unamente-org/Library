@@ -27,7 +27,7 @@ live_updated_on: "2026-12-28"
 ---
 *Pequeños hoyos cavados a mano en una tierra demasiado dura para que entre la lluvia. Un puñado de estiércol en cada uno. En el Sahel, esto recuperó tierras que todos habían dado por perdidas.*
 
-**De un vistazo**
+**En pocas palabras**
 
 •      Origen: provincia de Yatenga, norte de Burkina Faso: Yacouba Sawadogo (fallecido el 3 de diciembre de 2023), agricultor. Una técnica antigua que él revivió y mejoró.
 
