@@ -68,6 +68,14 @@ disableKinds = ["taxonomy", "term"]
     label = "Tiếng Việt"
     locale = "vi"
     weight = 6
+  # Telugu (Daniela, 30 December 2026, 10:33, via Verus handoff 2026-12-30_1034): Treadle Pump, Growing Rice with Less Water and Beehive Fences,
+  # as in Hindi, labelled not checked until a fluent reader has read each page. PREVIEW ONLY until its pages are passed and on the preview.
+  # Interface strings fall back to English (i18n/te.yaml).
+  [languages.te]
+    title = "UnaMente Library"
+    label = "తెలుగు"
+    locale = "te"
+    weight = 7
   # Further languages are added here, one block each.
   # Right-to-left languages add: direction = "rtl"
 
