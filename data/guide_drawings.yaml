@@ -1,0 +1,31 @@
+# Drawings on guide pages, keyed by the file name Verus passed (Cimiento, 1 January 2027).
+# Same picture rules as data/illustrations.yaml:
+#   file: the copy in assets/illustrations/guides/ (the same name as on E:, so the passed checksum can be compared)
+#   original_file: the file in E:\UnaMente\Website Images\Technical Ilustrations\
+#   ai_generated: true prints "Illustration (AI-generated)" under the picture (Lente's notes: 1, 3 and 4 are Gemini; 2 is drawn in code)
+#   sha256: as Lente read it on E: and Verus checked it (handoffs/2026-12-29_1725); the copy must match before main
+#   alt: Lente's, against Alba's file e. OWED: empty until she writes it. A picture with no alt text stops the build on main.
+AFRAME_1_FRAME_2026-12-30.jpg:
+  file: "AFRAME_1_FRAME_2026-12-30.jpg"
+  original_file: "AFRAME_1_FRAME_2026-12-30.jpg"
+  ai_generated: true
+  sha256: "27ff952a116194ef3db088a336aec7b4a039b562d5a4d84c2489c3933f55dae9"
+  alt: ""
+AFRAME_2_TEST_2026-12-29.png:
+  file: "AFRAME_2_TEST_2026-12-29.png"
+  original_file: "AFRAME_2_TEST_2026-12-29.png"
+  ai_generated: false
+  sha256: "b9513255aa879c7c8a57606f6e5629d5272a23c2b5c603e1d6d7cfad844b0f08"
+  alt: ""
+AFRAME_3_CONTOUR_2026-12-30.jpg:
+  file: "AFRAME_3_CONTOUR_2026-12-30.jpg"
+  original_file: "AFRAME_3_CONTOUR_2026-12-30.jpg"
+  ai_generated: true
+  sha256: "3cc9243b144b800cddb42202afd3cfddd663d4c6c4400266ef317f683528eba3"
+  alt: ""
+AFRAME_4_MEASURE_SLOPE_2026-12-30.jpg:
+  file: "AFRAME_4_MEASURE_SLOPE_2026-12-30.jpg"
+  original_file: "AFRAME_4_MEASURE_SLOPE_2026-12-30.jpg"
+  ai_generated: true
+  sha256: "c815fa5100ff04572d8fa0a611221b7f5bd42ffb1b22a4a78fcebb389894d680"
+  alt: ""

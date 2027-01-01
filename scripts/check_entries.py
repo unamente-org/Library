@@ -112,6 +112,8 @@ for f in sorted(groot.glob("*/index.*.md")):
     if status == "published" and not re.search(r"(?m)^#{2,4} (Sources|Fuentes|Sources|Fontes)\b|^\*\*(Sources|Fuentes|Fontes):?\*\*", body) \
             and not re.search(r"(?m)^sources:\s*\n\s+- ", front):
         issues.append("a published guide needs a Sources section")
+    if re.search(r"^drawings_pending:\s*true\b", front, re.M):
+        print(f"Note: {rel} says drawings_pending: true (preview only; not for main until its drawings and alt text are in).")
     for i in issues: print(f"{rel}: {i}")
     problems += len(issues)
     if f.name == "index.en.md" and gid: guides[gid] = status
