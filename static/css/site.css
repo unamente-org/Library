@@ -265,3 +265,14 @@ p,li,figure{break-inside:avoid;page-break-inside:avoid;orphans:3;widows:3}
 /* CORRECTION 27 December 2026: the print rule that hides site navigation (nav) also hid the book's contents list since 19 December. */
 @media print{.print-book nav.print-contents{display:block!important}}
 :root:lang(vi){--serif:"Noto Sans Vi",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;--sans:"Noto Sans Vi",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+/* Dark-mode contrast fix (Cimiento, 1 January 2027): text with a fixed dark colour was unreadable on the dark background. Light mode unchanged. */
+@media (prefers-color-scheme:dark){.ov-safety{color:#f0a46b}.ov-lane,.manual-url,.hero figcaption{color:var(--muted)}.hero .pic-caption{color:var(--fg)}.testbar{color:#0c130f}}
+/* Sweep fixes (Cimiento, 1 January 2027): boxes with a fixed light background were unreadable in dark mode; a few labels were too faint; long links ran off small screens. */
+.flabel{color:var(--muted)}
+.sections a.pk{color:#ad390a}
+.b.tier-moderate{background:#96621f}
+main{overflow-wrap:anywhere}
+@media (prefers-color-scheme:dark){.mt-disclaimer{background:var(--l2-soft);border-color:var(--l2)}.donate-box{background:var(--l2-soft);border-color:var(--l2-border)}.sections a.pk{color:var(--l2)}.b.tier-moderate{background:var(--moderate)}}
+.fchip[data-value="Moderate"]{--c:#85581b}.fchip[data-value="Limited"]{--c:#555b66}
+.print-choice small{color:var(--muted)}
+@media (prefers-color-scheme:dark){.fchip[data-value="Moderate"]{--c:var(--moderate)}.fchip[data-value="Limited"]{--c:var(--limited)}}
