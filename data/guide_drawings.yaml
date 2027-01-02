@@ -4,28 +4,29 @@
 #   original_file: the file in E:\UnaMente\Website Images\Technical Ilustrations\
 #   ai_generated: true prints "Illustration (AI-generated)" under the picture (Lente's notes: 1, 3 and 4 are Gemini; 2 is drawn in code)
 #   sha256: as Lente read it on E: and Verus checked it (handoffs/2026-12-29_1725); the copy must match before main
-#   alt: Lente's, against Alba's file e. OWED: empty until she writes it. A picture with no alt text stops the build on main.
+#   alt: Lente's, against Alba's file e, word for word from her reply under handoffs/2026-12-29_1725 (1 January 2027, 16:55). A picture with no alt text stops the build.
+# Files copied 1 January 2027 (18:38 Pacific, clock read) from Drive folder "Contour guide drawings (A-frame) passed" (Lente's upload); all four SHA-256 equal the passed values below.
 AFRAME_1_FRAME_2026-12-30.jpg:
   file: "AFRAME_1_FRAME_2026-12-30.jpg"
   original_file: "AFRAME_1_FRAME_2026-12-30.jpg"
   ai_generated: true
   sha256: "27ff952a116194ef3db088a336aec7b4a039b562d5a4d84c2489c3933f55dae9"
-  alt: ""
+  alt: "An A-frame made of two poles joined at the top and a crossbar. Each pole is 2 m long, with the crossbar 1 m from the top and 1 m from the foot, and the feet 2 m apart. A string hangs from the nail at the top, past the crossbar without touching it, to a stone about 15 cm below the bar."
 AFRAME_2_TEST_2026-12-29.png:
   file: "AFRAME_2_TEST_2026-12-29.png"
   original_file: "AFRAME_2_TEST_2026-12-29.png"
   ai_generated: false
   sha256: "b9513255aa879c7c8a57606f6e5629d5272a23c2b5c603e1d6d7cfad844b0f08"
-  alt: ""
+  alt: "Two pictures of the same A-frame standing on two stakes, the second turned around so its feet have swapped places. A black band marks the same foot in both. In the first, the string's crossing is marked on the crossbar. In the second, the string crosses at another place, and a thick mark sits halfway between the two thin marks."
 AFRAME_3_CONTOUR_2026-12-30.jpg:
   file: "AFRAME_3_CONTOUR_2026-12-30.jpg"
   original_file: "AFRAME_3_CONTOUR_2026-12-30.jpg"
   ai_generated: true
   sha256: "3cc9243b144b800cddb42202afd3cfddd663d4c6c4400266ef317f683528eba3"
-  alt: ""
+  alt: "A person stands an A-frame on a grassy hillside, at the end of a row of short stakes that runs level across the slope."
 AFRAME_4_MEASURE_SLOPE_2026-12-30.jpg:
   file: "AFRAME_4_MEASURE_SLOPE_2026-12-30.jpg"
   original_file: "AFRAME_4_MEASURE_SLOPE_2026-12-30.jpg"
   ai_generated: true
   sha256: "c815fa5100ff04572d8fa0a611221b7f5bd42ffb1b22a4a78fcebb389894d680"
-  alt: ""
+  alt: "On a slope, one person holds an A-frame pointing downhill with its upper foot on the ground and the lower foot lifted until the string hangs on the mark. A second person crouches and measures from the lifted foot straight down to the ground: 70 cm. A dashed line shows the 2 m between the feet, and below is 70 ÷ 2 = 35%."

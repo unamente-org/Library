@@ -4,13 +4,12 @@
 # passed by Verus 1 January 2027 12:55 (handoffs/2026-12-29_1725), with the HOLD bracket removed (bracket only), and Alba's
 # 14:12 answer there (ECHO gives 15 cm, so nothing changes). Steps, materials and tools in {{< build >}} boxes (guide rule, Verus
 # 28 December 00:57); no word of the text changed by the markers. The BUILD GUIDE words in Sources stay as text: no template mark exists.
-# PREVIEW ONLY. Not for main until: the four drawing files are in assets/illustrations/guides/ (E: was not connected to this run),
-# Lente's alt text is in data/guide_drawings.yaml, and Daniela has chosen the section name and the box words.
+# PREVIEW ONLY. Drawings and Lente's alt text in since 1 January 2027 (evening check-in; files from Lente's Drive copy, checksums equal to the passed ones).
+# Not for main until: Umbral's full read-back, and Daniela has chosen the section name and the box words.
 id: "how-to-mark-a-contour-line-and-measure-a-slope"
 title: "How to mark a contour line and measure a slope"
 summary: "With two poles, a string and a stone you can find a level line across a field and say how steep the field is."
 status: published
-drawings_pending: true   # PREVIEW ONLY: shows a marked slot for each drawing. Remove when the four files and Lente's alt text are in; then the build checks them.
 safety_figures: true
 sources: []   # the guide's Sources list is in the body
 ---
