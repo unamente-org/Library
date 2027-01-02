@@ -30,3 +30,22 @@ AFRAME_4_MEASURE_SLOPE_2026-12-30.jpg:
   ai_generated: true
   sha256: "c815fa5100ff04572d8fa0a611221b7f5bd42ffb1b22a4a78fcebb389894d680"
   alt: "On a slope, one person holds an A-frame pointing downhill with its upper foot on the ground and the lower foot lifted until the string hangs on the mark. A second person crouches and measures from the lifted foot straight down to the ground: 70 cm. A dashed line shows the 2 m between the feet, and below is 70 ÷ 2 = 35%."
+# Biosand sand pictures (Cimiento, 2 January 2027): also used inside an entry (Biosand Filter, "What you need"), so this file now serves entries too.
+# Passed by Verus (A 1 January 22:55, B 2 January 04:54); alt text Lente's, captions Alba's, all PASSED by Verus 2 January 10:57 (handoffs/2027-01-02_0853).
+# caption: printed under the picture (page text). caption_<lang>: its translation once passed; until then a translated page shows the English caption, marked lang="en".
+# Files copied 2 January 2027 (about 12:50 Pacific) from Drive folder "Biosand sand pictures" (Lente's upload); both SHA-256 equal Lente's table and Verus's values.
+# B carries "Illustration (AI-generated)" inside the picture too; the page label is kept under it as well (Verus: keep it if in doubt).
+SAND_A_sizes_ruler_2027-01-02.png:
+  file: "SAND_A_sizes_ruler_2027-01-02.png"
+  original_file: "SAND_A_sizes_ruler_2027-01-02.png"
+  ai_generated: false
+  sha256: "be624e1a5b699d5ca8e942cbd3c72e07031b7cf8f44361d7449d5c523d0b0721"
+  alt: "Three panels of crushed rock at the same scale above a millimetre ruler. Left: fine sand, many tiny angular grains, all smaller than 0.7 mm. Middle: small gravel, grains from 0.7 to 6 mm. Right: two larger stones, between 6 and 12 mm."
+  caption: "Compare the grains with the ruler in the picture, not with your screen."
+SAND_B_squeeze_test_2027-01-02.png:
+  file: "SAND_B_squeeze_test_2027-01-02.png"
+  original_file: "SAND_B_squeeze_test_2027-01-02.png"
+  ai_generated: true
+  sha256: "aaf463a1e75ebf0c941e70cc2ba12a0cdfaa58a55d65c6c8b395e805311d81f8"
+  alt: "Two open hands after squeezing sand. Left, with a tick: the sand has fallen apart into loose, separate grains. Right, with a cross: the sand stays in one lump, with a leaf and a root in it."
+  caption: "Left: good sand does not stick together or to your hand. Right: sand that makes a ball when you squeeze it, or has leaves, roots or soil in it, will not do."

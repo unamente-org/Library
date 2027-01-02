@@ -1,4 +1,4 @@
-{{- /* A passed drawing on a guide page (Cimiento, 1 January 2027): {{< drawing file="NAME" >}} on its own line.
+{{- /* A passed drawing on a guide page or inside an entry (Cimiento, 1 January 2027; caption added 2 January 2027): {{< drawing file="NAME" >}} on its own line.
      Looks the file up in data/guide_drawings.yaml and the copy in assets/illustrations/guides/.
      Until the file or its alt text is in, the PREVIEW shows a marked slot so the text can be read back;
      the build stops unless the page says drawings_pending: true, which only a preview page may say. */ -}}
@@ -10,7 +10,9 @@
 {{- if and (not .Page.Params.drawings_pending) (or (not $img) (not $alt)) }}{{ errorf "%s: drawing %q has no file in assets/illustrations/guides/ or no alt text. Only a preview page with drawings_pending: true may build like this." .Page.File.Path $name }}{{ end -}}
 {{- if $img -}}
 {{- $r := $img.Resize "750x q80" -}}
-<figure class="guide-drawing"><img src="{{ $r.RelPermalink }}" width="{{ $r.Width }}" height="{{ $r.Height }}" alt="{{ $alt }}" loading="lazy">{{ if $d.ai_generated }}<figcaption>{{ T "ai_caption" }}</figcaption>{{ end }}</figure>
+{{- $cap := (index $d (printf "caption_%s" site.Language.Lang)) | default "" -}}
+{{- $capEN := false -}}{{- if and (not $cap) $d.caption -}}{{- $cap = $d.caption -}}{{- $capEN = ne site.Language.Lang "en" -}}{{- end -}}
+<figure class="guide-drawing"><img src="{{ $r.RelPermalink }}" width="{{ $r.Width }}" height="{{ $r.Height }}" alt="{{ $alt }}" loading="lazy">{{ if or $cap $d.ai_generated }}<figcaption>{{ with $cap }}<span class="pic-caption"{{ if $capEN }} lang="en"{{ end }}>{{ . }}</span>{{ end }}{{ if $d.ai_generated }}{{ if $cap }}<br>{{ end }}{{ T "ai_caption" }}{{ end }}</figcaption>{{ end }}</figure>
 {{- else -}}
 <p class="testnote">PREVIEW ONLY: the drawing {{ $name }} goes here. Its file is not in the library yet{{ if not $alt }}, and its alt text is owed{{ end }}.</p>
 {{- end -}}

@@ -48,8 +48,18 @@ A layer of water, 4 to 6 cm deep, always sits on top of the sand when no water i
 ### What you need
 
 {{< build >}}
-**To build one:** a concrete box cast in a mould, or another container that is waterproof, rustproof and safe for drinking water. Sand and gravel that have been sorted to the right sizes and washed. A diffuser plate so the water you pour does not stir up the top of the sand. A pipe and a clean container with a lid for the filtered water. The steps are in CAWST's construction manual, which is free and linked below.
+**To build one:** a concrete box cast in a mould, or another container that is waterproof, rustproof and safe for drinking water.
+
+**Sand and gravel,** in three sizes, sorted with sieves and washed: fine sand, with grains smaller than 0.7 mm; small gravel, 0.7 to 6 mm; and larger gravel, 6 to 12 mm. Good sand feels rough, you can see its grains, and it does not stick to your hand. Sand that makes a ball when you squeeze it, or has leaves, roots or soil in it, will not do. CAWST says crushed rock is best, and does not recommend river sand or beach sand. Wash the gravel until it is completely clean, but not the fine sand: the last rinse water should still be a little dirty. CAWST has two short videos, in English and Spanish: one on sieving (6 minutes) and one on washing the sand (5 minutes), both linked below.
+
+**A diffuser:** a box or a plate with small holes that sits above the sand without touching it. You pour the water into it and it falls like gentle rain, so it does not stir up the sand or harm the biolayer. The holes are 3 mm wide and 2.5 cm apart. It should fit snugly against the walls and lift out easily. CAWST prefers a box to a plate.
+
+A pipe and a clean container with a lid for the filtered water. The steps are in CAWST's construction manual, which is free and linked below.
 {{< /build >}}
+
+{{< drawing file="SAND_A_sizes_ruler_2027-01-02.png" >}}
+
+{{< drawing file="SAND_B_squeeze_test_2027-01-02.png" >}}
 
 **The cost.** CAWST's 2025 sheet puts it at 12 to 100 US dollars, depending on what the filter body is made of and what labor costs. Its 2009 sheet gave 12 to 40 US dollars for a concrete filter. Neither figure includes training, transport or teaching families to use the filter. After that there is little to buy. CAWST expects a filter to last ten years or more.
 
