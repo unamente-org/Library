@@ -94,8 +94,9 @@ wwk_summarized_by: "Summarized by"
 wwk_stale: "Our search for this page is more than a year old."
 wwk_changes: "Changes to this page"
 wwk_none_yet: "No pages yet. The first one is being researched and checked."
-# Guides (Cimiento, 28 December 2026; Verus 00:57 under handoffs/2026-12-27_2014: preview only). PLACEHOLDER WORDS:
-# the section's name and the box's words are Daniela's to decide when she reads the first guide's text.
+# Guides (Cimiento, 28 December 2026; Verus 00:57 under handoffs/2026-12-27_2014).
+# Daniela, 2 January 2027 12:12, after reading the contour guide on the preview: the name «Guías» is right, and the box
+# ("How to do it: <guide title>") "looks good". So "Guides" / «Guías» and "How to do it" are decided, not placeholders.
 guide_name: "Guides"
 guide_box: "How to do it"
 guide_used_in: "Used in"

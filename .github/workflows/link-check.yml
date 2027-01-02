@@ -1,0 +1,39 @@
+# Monthly test of the outside source links in the English entries (Verus, handoffs/2027-01-01_0745;
+# Daniela's yes, 2 January 2027 12:12). Each address is tried once, a few seconds apart; no page is changed.
+# The table is written to reports/link-check/ on the scaffold (preview) branch only.
+name: Source link check
+on:
+  schedule:
+    - cron: "17 14 3 * *"   # the 3rd of each month, 14:17 UTC (runs only once this file is on main)
+  workflow_dispatch:
+  push:
+    branches: [scaffold]
+    paths: [".github/workflows/link-check.yml", "scripts/check_links.py"]
+permissions:
+  contents: write
+concurrency:
+  group: link-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: scaffold
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test the links
+        run: |
+          mkdir -p reports/link-check
+          python3 scripts/check_links.py --out "reports/link-check/$(date -u +%Y-%m-%d)"
+      - name: Save the table on scaffold
+        run: |
+          git config user.name "Cimiento(UnaMente) link check"
+          git config user.email noreply@unamente.org
+          git add reports/link-check
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "Link check table $(date -u +%Y-%m-%d) (automatic; no page changed)"
+          for i in 1 2 3; do git pull --rebase -q origin scaffold && git push -q origin HEAD:scaffold && break; sleep 10; done
