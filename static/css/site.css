@@ -285,3 +285,12 @@ sup .footnote-ref{text-decoration:none;font-weight:600;padding:0 .1em}
 .guide-drawing{margin:14px 0 4px}.guide-drawing img{max-width:100%;height:auto;display:block}.guide-drawing figcaption{color:var(--muted);font-size:.9em}
 /* Dark-mode contrast fix (Cimiento, 1 January 2027): text with a fixed dark colour was unreadable on the dark background. Light mode unchanged. */
 @media (prefers-color-scheme:dark){.ov-safety{color:#f0a46b}.ov-lane,.manual-url,.hero figcaption{color:var(--muted)}.hero .pic-caption{color:var(--fg)}.testbar{color:#0c130f}}
+/* Sweep fixes (Cimiento, 1 January 2027): boxes with a fixed light background were unreadable in dark mode; a few labels were too faint; long links ran off small screens. */
+.flabel{color:var(--muted)}
+.sections a.pk{color:#ad390a}
+.b.tier-moderate{background:#96621f}
+main{overflow-wrap:anywhere}
+@media (prefers-color-scheme:dark){.mt-disclaimer{background:var(--l2-soft);border-color:var(--l2)}.donate-box{background:var(--l2-soft);border-color:var(--l2-border)}.sections a.pk{color:var(--l2)}.b.tier-moderate{background:var(--moderate)}}
+.fchip[data-value="Moderate"]{--c:#85581b}.fchip[data-value="Limited"]{--c:#555b66}
+.print-choice small{color:var(--muted)}
+@media (prefers-color-scheme:dark){.fchip[data-value="Moderate"]{--c:var(--moderate)}.fchip[data-value="Limited"]{--c:var(--limited)}}
