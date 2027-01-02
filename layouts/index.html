@@ -3,8 +3,12 @@
      each section with its description and its entries; the old front page lives at /browse/. Other languages keep the old page. */ -}}
 {{- if eq site.Language.Lang site.Params.defaultLang }}
 <article class="overview">
-  {{ partial "mt-widget.html" . }}
   <h1>{{ site.Title }}</h1>
+  <form class="front-search" role="search" action="{{ "/browse/" | relURL }}" method="get">
+    <label for="front-q">{{ T "search_label" }}</label>
+    <div class="front-search-row"><input id="front-q" name="q" type="search" autocomplete="off" placeholder="{{ T "search_placeholder" }}" required><button type="submit">{{ T "search_button" | default "Search" }}</button></div>
+  </form>
+  {{ partial "mt-widget.html" . }}
   <section class="intro">{{ partial "content.html" .Content }}</section>
   <p class="ov-browse"><a href="{{ "/browse/" | relURL }}">Browse and filter all entries</a>{{ with site.GetPage "/print" }} · <a class="print-link" href="{{ .RelPermalink }}?print=1">Print the library</a> (<a class="print-link" href="{{ .RelPermalink }}?print=1&amp;sources=0">without sources</a>) · <a class="print-link" href="{{ "/print/manuals/" | relURL }}">Manuals to print</a>{{ end }}</p>
   {{- range (site.GetPage "/overview").RegularPages.ByWeight }}

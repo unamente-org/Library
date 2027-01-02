@@ -303,3 +303,11 @@ main{overflow-wrap:anywhere}
 .gi-card dd{margin:0}
 .gi-card a{overflow-wrap:anywhere}
 .gi-added{font-size:.85rem;margin:.8em 0 0}
+/* Front-page search (Daniela, 2 January 2027): sends the words to Browse, which already searches and filters. */
+.front-search{margin:.5rem 0 1.5rem}
+.front-search label{display:block;font-weight:600;margin-bottom:.35rem}
+.front-search-row{display:flex;gap:.5rem;max-width:36rem}
+.front-search input{flex:1;min-width:0;font:inherit;font-size:1rem;padding:.55rem .7rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg)}
+.front-search button{font:inherit;font-size:1rem;padding:.55rem 1rem;border:0;border-radius:6px;background:var(--accent);color:#fff;cursor:pointer;white-space:nowrap}
+@media (prefers-color-scheme:dark){.front-search button{color:#0c130f}}
+@media print{.front-search{display:none}}
