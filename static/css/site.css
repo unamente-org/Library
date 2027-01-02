@@ -294,3 +294,16 @@ main{overflow-wrap:anywhere}
 .fchip[data-value="Moderate"]{--c:#85581b}.fchip[data-value="Limited"]{--c:#555b66}
 .print-choice small{color:var(--muted)}
 @media (prefers-color-scheme:dark){.fchip[data-value="Moderate"]{--c:var(--moderate)}.fchip[data-value="Limited"]{--c:var(--limited)}}
+/* Good Ideas, Not Yet Tested (handoffs/2027-01-02_1036): a different look from the entry cards, no tier colour, no badge. PREVIEW ONLY. */
+.gi-cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.gi-card{padding:15px 16px 14px;background:var(--surface-2);border:2px dashed var(--muted);border-radius:12px;color:var(--fg);scroll-margin-top:16px}
+.gi-card:target{border-color:var(--accent)}
+.gi-band{display:inline-block;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--fg)}
+.gi-card h2{font-family:var(--serif);font-size:1.25rem;line-height:1.3;margin:.3em 0 .4em}
+.gi-card h2 a{color:var(--heading);text-decoration:none}
+.gi-card h2 a:hover{text-decoration:underline}
+.gi-card dl{margin:0}
+.gi-card dt{font-weight:600;margin-top:.6em}
+.gi-card dd{margin:0}
+.gi-card a{overflow-wrap:anywhere}
+.gi-added{font-size:.85rem;margin:.8em 0 0}

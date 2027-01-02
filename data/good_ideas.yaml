@@ -1,0 +1,14 @@
+# Good Ideas, Not Yet Tested: one card per idea (handoffs/2027-01-02_1036). PREVIEW ONLY until Daniela's yes.
+# These are NOT library entries: no trust badge, not counted, not in library.json or the Solutions lists.
+# Every field is required; the build stops if one is empty. Card text comes only from files Verus has checked.
+# id becomes the card's link anchor (/good-ideas/#<id>). added is YYYY-MM-DD.
+cards:
+  # Verus's card, "ready, from my reading today", written out in handoffs/2027-01-02_1036 (Alba's first-cards file to follow).
+  - id: know-your-trees-from-a-photo
+    title: "Know your trees from a photo"
+    what: "Take a picture of a tree, and this free website estimates its species, its height and how much carbon it holds."
+    who: "Nathanael Buschhaus, Rooted Carbon, Canada"
+    who_url: "https://rootedcarbon.com"
+    unchecked: "Its accuracy. The tests are its maker's own, in one part of New Brunswick, and the site says that outside checking is in progress."
+    careful: "The numbers are estimates. Don't use them to buy or sell carbon credits."
+    added: 2027-01-02

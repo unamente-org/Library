@@ -34,6 +34,10 @@
     <a href="{{ $ssurl }}"{{ if $ss }} aria-current="page"{{ end }}>{{ T "sec_ss" }}</a>
     <a href="{{ with $pkp }}{{ .RelPermalink }}{{ else }}{{ "/preserved-knowledge/" | relURL }}{{ end }}" class="pk"{{ if $pk }} aria-current="page"{{ end }}>{{ T "sec_pk" }}</a>
     <a href="{{ with $camp }}{{ .RelPermalink }}{{ else }}{{ "/calling-all-minds/" | relURL }}{{ end }}"{{ if $cam }} aria-current="page"{{ end }}>{{ T "sec_cam" }}</a>
+    {{- /* Good Ideas, Not Yet Tested (handoffs/2027-01-02_1036): English only for now, so the link shows on English pages only. PREVIEW ONLY until Daniela's yes. */ -}}
+    {{- if eq site.Language.Lang site.Params.defaultLang }}{{ with site.GetPage "/good-ideas" }}
+    <a href="{{ .RelPermalink }}"{{ if eq $.Section "good-ideas" }} aria-current="page"{{ end }}>{{ T "sec_gi" }}</a>
+    {{- end }}{{ end }}
   </nav>
   {{- /* Language switcher, named in words and each language in its own name (Puente's 18 November note, Daniela's example).
        A page with no version in a language links to that language's library home. */ -}}

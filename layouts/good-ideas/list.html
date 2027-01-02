@@ -1,0 +1,36 @@
+{{ define "main" }}
+{{- /* Good Ideas, Not Yet Tested (handoffs/2027-01-02_1036). One page of cards from data/good_ideas.yaml.
+     It must not look like a Solution: no trust badge, its own card look, not counted with the library's entries,
+     not in library.json or the Solutions lists. Each card has a linkable anchor. Every field is required. */ -}}
+{{- $cards := (hugo.Data.good_ideas | default dict).cards | default slice -}}
+{{- $need := slice "id" "title" "what" "who" "who_url" "unchecked" "careful" "added" -}}
+{{- $seen := slice -}}
+{{- range $i, $c := $cards }}
+  {{- range $need }}{{ if not (strings.TrimSpace (string (index $c .))) }}{{ errorf "Good Ideas rule: card %d (%v) in data/good_ideas.yaml has an empty or missing %q. Every field is required." (add $i 1) (index $c "title") . }}{{ end }}{{ end }}
+  {{- if in $seen $c.id }}{{ errorf "Good Ideas rule: two cards share the id %q in data/good_ideas.yaml." $c.id }}{{ end }}
+  {{- if not (findRE `^[a-z0-9]+(-[a-z0-9]+)*$` $c.id) }}{{ errorf "Good Ideas rule: card id %q must be lower-case words joined by hyphens." $c.id }}{{ end }}
+  {{- if not (findRE `^https?://` $c.who_url) }}{{ errorf "Good Ideas rule: card %q needs a full web address (https://...) for who_url." $c.id }}{{ end }}
+  {{- $seen = $seen | append $c.id }}
+{{- end }}
+<article class="cam goodideas">
+  <h1>{{ .Title }}</h1>
+  {{ partial "content.html" .Content }}
+  {{ if $cards }}
+  <ul class="gi-cards">
+    {{- range sort $cards "added" "desc" }}
+    <li class="gi-card" id="{{ .id }}">
+      <span class="gi-band">{{ T "sec_gi" }}</span>
+      <h2><a class="gi-anchor" href="#{{ .id }}">{{ .title }}</a></h2>
+      <dl>
+        <dt>What it is</dt><dd>{{ .what }}</dd>
+        <dt>Who made it</dt><dd><a href="{{ .who_url }}" rel="noopener">{{ .who }}</a></dd>
+        <dt>What nobody has checked yet</dt><dd>{{ .unchecked }}</dd>
+        <dt>Be careful</dt><dd>{{ .careful }}</dd>
+      </dl>
+      <p class="gi-added">Added {{ time.Format "2 January 2006" .added }}</p>
+    </li>
+    {{- end }}
+  </ul>
+  {{ end }}
+</article>
+{{ end }}
