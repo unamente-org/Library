@@ -283,3 +283,5 @@ sup .footnote-ref{text-decoration:none;font-weight:600;padding:0 .1em}
 .guide-box p{margin:0}
 .guide-label{color:var(--muted);margin:6px 0 8px}
 .guide-drawing{margin:14px 0 4px}.guide-drawing img{max-width:100%;height:auto;display:block}.guide-drawing figcaption{color:var(--muted);font-size:.9em}
+/* Dark-mode contrast fix (Cimiento, 1 January 2027): text with a fixed dark colour was unreadable on the dark background. Light mode unchanged. */
+@media (prefers-color-scheme:dark){.ov-safety{color:#f0a46b}.ov-lane,.manual-url,.hero figcaption{color:var(--muted)}.hero .pic-caption{color:var(--fg)}.testbar{color:#0c130f}}
