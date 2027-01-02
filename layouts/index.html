@@ -4,7 +4,7 @@
 {{- if eq site.Language.Lang site.Params.defaultLang }}
 <article class="overview">
   <h1>{{ site.Title }}</h1>
-  <form class="front-search" role="search" action="{{ "/browse/" | relURL }}" method="get">
+  <form class="front-search" role="search" action="{{ "/search/" | relURL }}" method="get">
     <label for="front-q">{{ T "search_label" }}</label>
     <div class="front-search-row"><input id="front-q" name="q" type="search" autocomplete="off" placeholder="{{ T "search_placeholder" }}" required><button type="submit">{{ T "search_button" | default "Search" }}</button></div>
   </form>

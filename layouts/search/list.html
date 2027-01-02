@@ -1,0 +1,38 @@
+{{ define "main" }}
+{{- /* Search across every section (Daniela, 2 January 2027 12:15). Same search code as Browse (static/js/filter.js),
+     same rule: it reads only titles, summaries, keywords and categories, never the whole page, so a word that appears
+     in a "when it does not work" section never brings that page up as an answer. Each result says its section. */ -}}
+{{- $items := slice -}}
+{{- $pub := not site.Params.testBuild -}}
+{{- with site.GetPage "/entries" }}{{ range .RegularPages }}{{ if or (not $pub) (eq .Params.status "published") }}
+  {{- $pk := in (.Params.lane | default slice) "Preserved Knowledge" -}}
+  {{- $items = $items | append (dict "t" .Title "u" .RelPermalink "s" (cond $pk (T "sec_pk") (T "sec_ss")) "cls" (cond $pk "lane2" "")
+      "sum" (.Params.summary | default "")
+      "txt" (printf "%s %s %s %s %s" .Title (.Params.summary | default "") (.Params.problem | default "") (delimit (.Params.keywords | default slice) " ") (delimit (.Params.category | default slice) " "))) -}}
+{{- end }}{{ end }}{{ end -}}
+{{- range $sec := slice (dict "p" "/calling-all-minds" "k" "sec_cam") (dict "p" "/guides" "k" "guide_name") (dict "p" "/what-we-know" "k" "wwk_name") }}
+  {{- with site.GetPage $sec.p }}{{ range .RegularPages }}{{ if or (not $pub) (eq .Params.status "published") }}
+    {{- $items = $items | append (dict "t" .Title "u" .RelPermalink "s" (T $sec.k) "cls" "" "sum" (.Params.summary | default .Description)
+        "txt" (printf "%s %s %s" .Title (.Params.summary | default .Description) (delimit (.Params.keywords | default slice) " "))) -}}
+  {{- end }}{{ end }}{{ end -}}
+{{- end -}}
+{{- /* Good Ideas cards: only where that section's page exists (it is preview-only until Daniela's yes). */ -}}
+{{- with site.GetPage "/good-ideas" }}{{ $gi := . }}{{ range ((hugo.Data.good_ideas | default dict).cards | default slice) }}
+  {{- $items = $items | append (dict "t" .title "u" (printf "%s#%s" $gi.RelPermalink .id) "s" (T "sec_gi") "cls" "" "sum" .what "txt" (printf "%s %s" .title .what)) -}}
+{{- end }}{{ end -}}
+<article>
+  <p class="ov-browse"><a href="{{ "/" | relURL }}">← The library by section</a></p>
+  <h1>{{ .Title }}</h1>
+  <section class="finder" aria-label="{{ .Title }}">
+    <label for="q">{{ T "search_label" }}</label>
+    <input id="q" type="search" autocomplete="off" placeholder="{{ T "search_placeholder" }}">
+    <p id="count" class="count" aria-live="polite" data-of="of" data-noun="pages" data-partial="No page matches every word. Closest matches: "></p>
+  </section>
+  <ul id="cards" class="search-results">
+    {{- range sort $items "t" }}
+    <li class="card search-card {{ .cls }}" data-text="{{ lower .txt }}"><span class="search-sec">{{ .s }}</span> <a href="{{ .u }}">{{ .t }}</a>{{ with .sum }}<br><span class="search-sum">{{ . }}</span>{{ end }}</li>
+    {{- end }}
+  </ul>
+</article>
+<script src="{{ "js/filter.js" | relURL }}" defer></script>
+{{ end }}
